@@ -1,0 +1,71 @@
+# Format v4
+
+Format v4 is PixSeal's experimental physical-channel branch. It was introduced to provide an **absolute public pilot** that can drive geometry recovery without using secret or authenticated payload content as an oracle.
+
+## Design goals
+
+The v4 branch preserves several project-level principles:
+
+- geometry must be recoverable from public evidence;
+- proposal and validation evidence must be separated;
+- negative controls are mandatory;
+- HMAC remains the final authentication criterion;
+- the data channel should not be redesigned when evidence shows geometry is the blocker;
+- private physical corpora are qualification material, not a training set to memorize.
+
+## Current architecture
+
+```text
+physical acquisition
+      ↓
+public pilot / structural geometry
+      ↓
+geometry qualification
+      ↓
+data-plane DCT margins
+      ↓
+soft Hamming
+      ↓
+frame decoding
+      ↓
+HMAC authentication
+```
+
+## Major milestones
+
+- **Build24–30:** pilot search, geometry research, and pilot identity lock
+- **Build31:** first authenticated v4 frame and encoder
+- **Build34:** authenticated MQ projective recovery
+- **Build35:** public projective API/CLI and physical-fixture protocol
+- **Build36:** reliability-aware soft Hamming for the physical channel
+- **Build37:** blind scanner registration and first scanner HMAC PASS
+- **Build38:** smartphone carrier strengthened to robust strength 48
+- **Build39:** blind smartphone projective-registration checkpoint
+- **Build40:** bounded pilot-only residual field
+- **Build41:** blind smartphone basin recovery closes the first staged A/B milestone
+
+## What remains stable through Build41
+
+Build41 does **not** change:
+
+- Format-v4 wire format;
+- locked public pilot identity;
+- 1120-position data partition;
+- Hamming(7,4);
+- whitening/HMAC domains;
+- robust smartphone strength 48;
+- canonical 1632×1632 smartphone carrier;
+- Build40 residual model;
+- frozen Format-v3 core.
+
+## Proposal / held-out discipline
+
+A recurring lesson in v4 research is that maximizing aggregate pilot correlation can overfit geometry. Build41 therefore uses a deterministic 3-way spatial split: two thirds are proposal evidence, while one third remains completely held out until the proposal shortlist is frozen.
+
+Held-out evidence may qualify or rank frozen candidates. It may not generate new geometry.
+
+## Current physical status
+
+The scanner channel is qualified. The smartphone channel has reached its first staged milestone: all three unmarked controls reject and at least one A and one B capture authenticate completely blind.
+
+Build41 does **not** claim complete 6/6 marked-smartphone robustness. See [Smartphone Recovery](Smartphone-Recovery).

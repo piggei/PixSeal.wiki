@@ -1,0 +1,43 @@
+PixSeal Wiki source map
+=======================
+
+Home / Getting Started / Command-Line Reference
+  - README.md
+
+Architecture / Format v3 / Security Model / Geometry Recovery
+  - docs/ALGORITHM.md
+  - docs/V3_FINAL_STATUS.md
+
+Format v4 / Research Methodology
+  - docs/FORMAT_V4_DESIGN.md
+  - docs/RESEARCH_LOG.md
+  - docs/V4_PILOT_CANDIDATE_LOCK.md
+
+Scanner Recovery
+  - docs/V4_BUILD35_PHYSICAL_QUALIFICATION.md
+  - docs/V4_BUILD36_PHYSICAL_CHANNEL.md
+  - docs/V4_BUILD37_BLIND_SCANNER.md
+
+Smartphone Recovery
+  - docs/V4_BUILD38_PHONE_QUALIFICATION.md
+  - docs/V4_BUILD40_PHONE_RESIDUAL.md
+  - docs/V4_BUILD41_PHONE_BASIN.md
+
+Testing and Qualification
+  - docs/RESULTS.md
+  - report_build_41.txt supplied after the complete 59-target all-test run
+
+Development History / Roadmap
+  - HISTORY.md
+  - CHANGELOG.md
+  - TODO.md
+  - docs/RESEARCH_LOG.md
+
+Licensing / Private Corpus Policy
+  - docs/LICENSING.md
+  - LICENSE
+  - NOTICE
+  - docs/PRIVATE_CORPUS.md
+
+The Wiki reorganizes and summarizes these sources for navigation. It is not a
+replacement for the versioned source documentation.

@@ -1,0 +1,65 @@
+# Development History
+
+This page gives a navigable overview of PixSeal's major technical milestones. The source repository keeps the full changelog, detailed history, results, and append-only research log.
+
+## v0.1.0
+
+Initial robust-steganography implementation and first release line.
+
+## v0.2.0 — stable digital baseline
+
+Format v3 became the stable interoperability baseline, with adaptive profiles, authenticated framing, bounded digital geometry recovery, and a broad digital qualification suite.
+
+## v0.3.0 builds 1–22 — physical observability research on v3
+
+This sequence explored local lattice estimation, bounded projective diagnostics, phase refinement, photometric views, reliability decoding, spatial stability, smooth phase fields, blind structural observers, global discrete unwrap, held-out cross-fit, multi-partition stability, and independent cycle anchors.
+
+The cumulative evidence showed that Format-v3 public structure was not sufficiently discriminative for safe absolute-cycle selection on the physical negative control. Build22 closed that research branch rather than adding another threshold/voting layer.
+
+## Build23 — v3 closure and v4 foundation
+
+Format v3 was frozen. Format-v4 pilot development moved into an isolated branch.
+
+## Builds24–30 — public-pilot geometry research
+
+The project established pilot search, image-channel behavior, known-geometry sampling, blind geometry proposals, unknown placement, joint affine/projective recovery, and finally locked the pilot candidate identity.
+
+## Build31 — authenticated Format-v4 frame
+
+The first real v4 encoder/frame arrived without replacing v3 defaults.
+
+## Build32 — corpus governance
+
+The active digital corpus was explicitly frozen by manifest and hash rather than discovered from arbitrary directory contents.
+
+## Builds33–35 — projective recovery and public API
+
+MQ projective ranking observability led to authenticated projective recovery and an explicit projective API/CLI suitable for physical qualification.
+
+## Build36 — soft physical channel
+
+Reliability-aware Hamming decoding was added after geometry qualification.
+
+## Build37 — blind scanner milestone
+
+Blind scanner registration closed the first complete physical Format-v4 path with authenticated marked images and a rejected control.
+
+## Build38 — smartphone strength 48
+
+Physical channel measurements showed that strength 24 was insufficient for smartphone captures even with favorable geometry. Strength 48 was selected as the next experimental carrier level.
+
+## Build39 — blind smartphone projective checkpoint
+
+Large smartphone captures gained bounded downsampling, artwork quadrilateral recovery, and public-pilot projective refinement.
+
+## Build40 — pilot-only residual field
+
+A small bounded smooth residual warp was introduced above the global homography and rejected whenever independent held-out evidence did not support it.
+
+## Build41 — first blind smartphone A/B milestone
+
+The global basin finder was redesigned around a structural artwork anchor, bounded eight-coordinate refinement, proposal-only shortlist construction, held-out qualification, and a diverse two-geometry ensemble.
+
+Result: all three controls reject; `A/angle` and `B/front` authenticate blind.
+
+See [Smartphone Recovery](Smartphone-Recovery) for the current envelope.

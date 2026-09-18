@@ -1,0 +1,1 @@
+PixSeal · current development snapshot `v0.3.0-build41` · stable release baseline `v0.2.0` · source-available for noncommercial use under PolyForm Noncommercial 1.0.0.
