@@ -141,3 +141,16 @@ pixseal v4-diagnose-phone-handoff -in phone.jpg -key "..." -width 1632 -height 1
 ```
 
 Reports Build41/Build43 counts, the unchanged production quorum (two qualified geometries for direct acceptance; three for Build42), and diagnostic-only single-candidate data results for geometries that already passed held-out qualification. `-oracle-quad-json` is comparison-only and never guides blind search.
+
+## `v4-diagnose-phone-refine`
+
+Build48 research-only diagnostic. Accepts `-in`, `-key`, canonical `-width`/`-height`, and optional `-json`. It selects at most two seeds per side-pair rank using proposal score only, performs bounded proposal-only local projective refinement, freezes all refined candidates, then reports pre/post held-out/pilot qualification and diagnostic HMAC for post-qualified candidates. It is not a production fallback.
+
+
+## `v4-diagnose-phone-ranking` (Build49 research)
+
+```bash
+pixseal v4-diagnose-phone-ranking -in phone.jpg -width 1632 -height 1632 -json
+```
+
+Measures proposal-only ranking observables across the fixed Build47 extended bank. The command deliberately accepts no key. Candidate ranks are frozen before held-out/full-pilot qualification is annotated; oracle/error analysis is performed only later by the private lab script.

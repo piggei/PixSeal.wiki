@@ -127,3 +127,12 @@ Build44 remains the qualified smartphone baseline. Build45 targets `B/mild` diag
 ## Build46 research snapshot
 
 The completed Build45 host study shows that B/mild and B/angle are not pure "no geometry" failures: Build43 freezes 32/28 candidates and one candidate in each capture survives held-out qualification. Production still rejects because Build43 requires two qualified geometries for its direct ensemble; Build42 requires three for its bank. Build46 keeps these quorums unchanged and tests the already-qualified singleton only after qualification, with optional post-hoc oracle corner-distance comparison. See [[Build46 Qualified Geometry Handoff|Build46-Qualified-Geometry-Handoff]].
+
+## Build48 research status
+
+B/mild remains the primary unresolved marked capture. Build47 showed no gain from deeper cells on the two production-selected pairs, but all-pair extension exposed a 34.049 px oracle-nearest basin from `top+left` rank 3. Build48 now tests bounded proposal-only local projective refinement of independently selected per-pair seeds. No production phone decoder behavior changes.
+
+
+## Build49 research status
+
+B/mild remains primary. Build48 increased qualified selected seeds but authenticated none, and its closest selected geometry (46.202 -> 44.436 px after refinement) was worse than Build47's unselected 34.049 px all-pair candidate. Build49 therefore studies proposal ranking rather than widening refinement. B/angle remains informational.

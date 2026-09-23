@@ -69,3 +69,12 @@ Build45 formalizes a two-run discipline for the remaining B cases: record the bl
 ### Build46 post-qualification discipline
 
 Build46 may inspect protected data/HMAC only after a Build43 geometry has already been generated, frozen and accepted by held-out public-pilot qualification. That result is diagnostic and cannot feed back into search. Reference geometry is generated only after the blind handoff JSON has been written and is used solely for post-hoc corner distance.
+
+## Build48 ordering
+
+Build48 preserves the strict evidence order: extended structural/public-pilot proposals -> proposal-only per-pair seed selection -> proposal-only local projective refinement -> freeze the complete refined bank -> held-out/full-pilot qualification -> optional diagnostic HMAC -> post-hoc oracle distance. Oracle/key/HMAC evidence cannot select or move geometry.
+
+
+## Build49 ordering
+
+Build49 uses: extended proposal generation -> freeze candidate geometry -> compute proposal-only observables/ranks -> freeze ranks -> annotate held-out/full-pilot qualification -> only after both blind image reports exist, compute the SIFT/reference oracle and post-hoc rank/error statistics. No secret key is accepted by the blind command.

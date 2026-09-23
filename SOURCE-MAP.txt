@@ -25,6 +25,9 @@ Smartphone Recovery
   - docs/V4_BUILD42_PHONE_DATA_LIST.md
   - docs/V4_BUILD43_PHONE_SIDE_PAIR.md
   - docs/V4_BUILD45_PHONE_FAILURE_DECOMPOSITION.md
+  - docs/V4_BUILD46_QUALIFIED_HANDOFF.md
+  - docs/V4_BUILD47_FROZEN_BANK_OBSERVABILITY.md
+  - docs/V4_BUILD48_LOCAL_REFINEMENT.md
 
 Testing and Qualification
   - docs/RESULTS.md
@@ -57,8 +60,24 @@ Build44 deterministic JPEG / Go 1.26 qualification
 
 Build45 phone failure decomposition
   - docs/V4_BUILD45_PHONE_FAILURE_DECOMPOSITION.md
+  - docs/V4_BUILD46_QUALIFIED_HANDOFF.md
+  - docs/V4_BUILD47_FROZEN_BANK_OBSERVABILITY.md
+  - docs/V4_BUILD48_LOCAL_REFINEMENT.md
   - Build45 retained-corpus lab oracle (B/mild and B/angle supplied-geometry HMAC PASS; non-blind evidence)
 
 Build46 qualified geometry handoff
   - docs/V4_BUILD46_QUALIFIED_HANDOFF.md
   - Build45 qualification-host blind matrix supplied 2026-09-23 (B/mild 32 frozen/1 qualified; B/angle 28 frozen/1 qualified)
+
+Build47 corrected frozen bank
+  - docs/V4_BUILD47_FROZEN_BANK_OBSERVABILITY.md
+  - qualification-host three-tier result supplied 2026-09-23
+
+Build48 local projective refinement
+  - docs/V4_BUILD48_LOCAL_REFINEMENT.md
+  - Build47 host evidence: B/mild 34.049 px oracle-nearest basin from side-pair rank 3; B/angle informational
+
+
+Build49 proposal ranking observability
+  source: docs/V4_BUILD49_PROPOSAL_RANKING_OBSERVABILITY.md
+  wiki:   Build49-Proposal-Ranking-Observability.md

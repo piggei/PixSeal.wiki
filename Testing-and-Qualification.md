@@ -125,3 +125,17 @@ make v4-build46-phone-handoff-diagnostic
 ```
 
 It completes blind Build41/43 diagnostics before any SIFT/reference geometry is generated. Optional oracle distances are post-hoc only. No production quorum is changed.
+
+
+## Build47 diagnostic target
+
+Build47 adds no release gate. Build44 remains the latest qualified milestone. Run `make v4-build47-phone-frozen-bank-test` for the source regression and `make v4-build47-phone-frozen-bank-diagnostic` for the private three-tier study: production, selected-pair depth, then all-pair extension. On the qualification host, B/mild remains 59.734 px oracle-nearest through selected-pair depth, then improves to 34.049 px only in the all-pair tier (`top+left`, pair rank 3, cell rank 0); that nearest candidate is not qualified. B/angle remains thousands of pixels from the oracle.
+
+## Build48 diagnostic target
+
+Build48 adds no release gate. Build44 remains the latest qualified milestone. Run `make v4-build48-phone-local-refine-test` for the source regression and `make v4-build48-phone-local-refine-diagnostic` for the private B/mild/B/angle study. Seed selection and local geometry refinement use proposal evidence only; all refined geometries are frozen before held-out qualification. The reference-assisted oracle is computed only after both blind JSON outputs exist.
+
+
+## Build49 diagnostic target
+
+Build49 adds no release gate. Build44 remains the latest qualified milestone. Run `make v4-build49-phone-proposal-ranking-test` for source regressions and `make v4-build49-phone-proposal-ranking-diagnostic` for the private rank/seed-depth/correlation study. The blind Build49 CLI accepts no key and both blind JSON files are fixed before SIFT/reference geometry is created.

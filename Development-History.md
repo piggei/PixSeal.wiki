@@ -90,3 +90,19 @@ Build45 starts from the qualified Build44/Go 1.26 deterministic-JPEG baseline an
 ## Build46 — qualified Build43 singleton handoff
 
 The qualification-host Build45 blind run refined both difficult marked-B failures to the same structural state: many frozen Build43 proposals, exactly one held-out-qualified geometry, and no promoted Build42 bank. This is consistent with the existing production quorums rather than proof of an implementation bug. Build46 therefore leaves the two-geometry Build43 ensemble and three-geometry Build42 bank requirements unchanged, then measures whether the already-qualified singleton can authenticate diagnostically and how far it lies from the isolated reference oracle.
+
+
+## Build47 — frozen candidate bank observability
+
+Build46 ruled out lowering production quorum: both difficult B singletons fail HMAC and are geometrically wrong versus the post-hoc oracle. Build47 preserves the exact Build43 production proposal tier, then extends proposal breadth diagnostically through deeper cells on the same selected side pairs and finally through lower-ranked side pairs. Build43 production remains unchanged.
+
+## Build48 — proposal-only local projective refinement
+
+The corrected Build47 host run established that B/mild is not limited by deeper cells on the two production-selected side pairs: the oracle-nearest error stays 59.734 px. Extending to all six side pairs exposes a closer 34.049 px basin from `top+left`, side-pair rank 3, cell rank 0, but that candidate is still not held-out qualified. B/angle remains a distant false basin.
+
+Build48 therefore keeps production untouched and performs a research-only bounded local projective refinement. At most two seeds per side-pair rank are selected by proposal score only. All refinements use proposal folds only and are frozen before held-out/full-pilot qualification. Diagnostic HMAC is available only after qualification; the SIFT/reference oracle is generated only after blind refinement outputs are fixed. Build44 remains the latest qualified milestone.
+
+
+## Build49 — proposal-ranking observability
+
+Build48 showed that the best known B/mild geometry was being removed by seed ranking before refinement: selected seed error was 46.202 px versus Build47's 34.049 px all-pair candidate. Refinement improved the selected seed only to 44.436 px and no candidate authenticated. Build49 therefore freezes geometry and measures proposal fold agreement, per-tile stability, pair/cell evidence and top-N-per-pair coverage. Build44 remains the latest qualified milestone.

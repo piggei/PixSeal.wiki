@@ -18,7 +18,7 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 ## Current project status
 
-- **Current development snapshot:** `v0.3.0-build46`
+- **Current development snapshot:** `v0.3.0-build49`
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
@@ -29,7 +29,7 @@ Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fall
 
 Build43 final qualification completed on 2026-09-23 with **62 all-test targets**: release baseline PASS, qualification corpus PASS, and four intentionally visible research-only reds. Build44 then closed the Go 1.26 JPEG reproducibility issue: both deterministic JPEG tests and the complete private smartphone physical gate pass under Go 1.26.0.
 
-Build46 is now the active research snapshot while **Build44 remains the latest qualified milestone**. The completed Build45 host study shows one held-out-qualified Build43 candidate in each difficult B capture (32/28 frozen candidates for B/mild/B/angle), but production requires two qualified geometries for the direct ensemble and three for the Build42 bank. Build46 therefore inspects that singleton after qualification without changing any production quorum; an oracle comparison remains strictly post-hoc.
+Build49 is now the active research snapshot while **Build44 remains the latest qualified milestone**. Build48 showed that B/mild local refinement selected 12 proposal-ranked seeds, increased held-out-qualified candidates from 4 to 7, but authenticated none; the closest selected geometry improved only 46.202 -> 44.436 px. Build47 had already exposed a better 34.049 px all-pair candidate, so the immediate bottleneck is now proposal ranking/seed pruning rather than refinement reach. Build49 freezes geometry and measures proposal-only ranking observables across the full extended bank; the CLI accepts no secret key and the oracle remains strictly post-hoc. B/angle remains informational.
 
 ## Core design rule
 
