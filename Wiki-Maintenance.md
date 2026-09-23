@@ -28,9 +28,9 @@ A historical source checkout should remain understandable without depending on t
 - project history summaries;
 - roadmap and FAQ.
 
-## Updating after a new qualified build
+## Updating after a new qualified build or research snapshot
 
-1. update the version/status on `Home.md` and `_Footer.md`;
+1. update the version/status on `Home.md` and `_Footer.md`; for research snapshots, state the current research build separately from the latest qualified milestone;
 2. update the affected technical page rather than adding build notes everywhere;
 3. update `Development-History.md` with the milestone;
 4. update `Testing-and-Qualification.md` with the new official report;

@@ -14,6 +14,8 @@
 ### Physical recovery
 - [Scanner Recovery](Scanner-Recovery)
 - [Smartphone Recovery](Smartphone-Recovery)
+- [Build45 Phone Failure Decomposition](Build45-Phone-Failure-Decomposition)
+- [Build46 Qualified Geometry Handoff](Build46-Qualified-Geometry-Handoff)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)
@@ -27,3 +29,4 @@
 - [Licensing](Licensing)
 - [Private Corpus Policy](Private-Corpus-Policy)
 - [FAQ](FAQ)
+

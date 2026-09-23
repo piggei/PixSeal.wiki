@@ -59,3 +59,13 @@ The source repository keeps an append-only research log so rejected experiments,
 ## 8. Control the build/image-decoder environment
 
 Build43 qualification exposed a non-algorithmic confounder: Go 1.26 replaced `image/jpeg`, changing the raster obtained from identical JPEG bytes. Build44 resolves that confounder with a deterministic project-controlled JPEG decoder and physically qualifies Go 1.26.0. Toolchain changes remain experimental variables and must never be silently mixed with geometry changes.
+
+
+### Build45 oracle separation
+
+Build45 formalizes a two-run discipline for the remaining B cases: record the blind production result first, then—separately—allow a lab-only reference-assisted quadrilateral to test channel survivability. Oracle geometry, SIFT features, payload and HMAC can never create or rank production geometry candidates.
+
+
+### Build46 post-qualification discipline
+
+Build46 may inspect protected data/HMAC only after a Build43 geometry has already been generated, frozen and accepted by held-out public-pilot qualification. That result is diagnostic and cannot feed back into search. Reference geometry is generated only after the blind handoff JSON has been written and is used solely for post-hoc corner distance.

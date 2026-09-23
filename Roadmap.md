@@ -48,3 +48,17 @@ Do not reopen these areas without new evidence:
 - smartphone strength above 48 solely to compensate for registration;
 - HMAC-guided geometry selection;
 - memorization of the private physical corpus.
+
+
+## Active: Build46
+
+1. Inspect the single held-out-qualified Build43 candidate in `B/mild` without changing production quorums.
+2. Test that candidate alone only after freeze + held-out qualification, using the unchanged Build42 list decoder as diagnostic evidence.
+3. Measure post-hoc candidate-to-oracle corner distance only after blind output has been written.
+4. Decide whether the next bounded geometry experiment should find a second independent basin or improve the precision of the surviving basin.
+5. Keep `B/angle` informational while confirming whether it shows the same mechanism.
+
+
+### Build46 — qualified singleton handoff
+
+Build45 is complete as a diagnostic decomposition: B/mild and B/angle each retain exactly one held-out-qualified Build43 candidate, while the reference-assisted oracle authenticates both captures. Build46 keeps all production thresholds frozen and determines whether that singleton itself authenticates after qualification. If it does, the next geometry experiment should seek a second independent qualified basin; if it does not, oracle distance will decide whether the surviving basin needs precision/refinement work.

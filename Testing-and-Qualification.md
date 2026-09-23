@@ -94,4 +94,34 @@ android/arm64
 ios/arm64
 ```
 
-All four reusable-core targets remain part of the Build43 qualification harness; compilation uses Go 1.25.1.
+All four reusable-core targets remain part of the Build44 qualification harness; compilation uses the qualified Go 1.26.0 toolchain. Go 1.25.1 remains only the historical Build43 reference.
+
+
+## Build45 diagnostic targets
+
+Build45 does not add a new physical qualification gate. Build44 remains the latest qualified milestone. The following targets are research-only:
+
+```bash
+make v4-build45-phone-diagnostic
+make v4-build45-phone-oracle-diagnostic
+make v4-build45-phone-study
+```
+
+The first uses only the unchanged production path. The second requires Python OpenCV/SIFT and a private digital marked-B reference; it is explicitly non-production.
+
+
+## Build46 diagnostic target
+
+Build46 adds no release/physical qualification gate. Build44 remains the latest qualified milestone. The source regression is:
+
+```bash
+make v4-build46-phone-handoff-test
+```
+
+The private research target is:
+
+```bash
+make v4-build46-phone-handoff-diagnostic
+```
+
+It completes blind Build41/43 diagnostics before any SIFT/reference geometry is generated. Optional oracle distances are post-hoc only. No production quorum is changed.

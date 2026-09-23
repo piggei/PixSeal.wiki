@@ -75,3 +75,13 @@ See [Portability and Future GUI](Portability-and-Future-GUI).
 ## Qualified image-ingest boundary
 
 Build44 makes JPEG ingest part of the PixSeal implementation contract through `internal/jpeglegacy`. The reusable core remains pure Go and the project is physically qualified with Go 1.26.0 while preserving cross-compilation targets.
+
+
+### Build45 diagnostic boundary
+
+`v4-diagnose-phone` is observability tooling around the unchanged phone decoder. The optional supplied-geometry oracle is a separate diagnostic API and is unreachable from `v4-extract-phone`. OpenCV is used only by an external laboratory helper and is not linked into PixSeal.
+
+
+### Build46 qualified-handoff boundary
+
+Build46 sits outside the production decoder. It observes already-qualified Build43 geometry and the fixed downstream quorum. A diagnostic single-candidate data/HMAC test is permitted only after freeze + held-out qualification. Optional reference geometry is comparison-only. Neither path is reachable from `v4-extract-phone`.

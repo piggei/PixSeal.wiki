@@ -123,3 +123,21 @@ Format-v4 geometry is selected from public structure/pilot evidence only. The pr
 ## Build toolchain note
 
 For Build44, compile/test through `make`. The Makefile selects qualified Go 1.26.0, while PixSeal itself owns JPEG decoding through `internal/jpeglegacy`. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
+
+
+## `v4-diagnose-phone` (Build45 research)
+
+```bash
+pixseal v4-diagnose-phone -in PHONE.jpg -key KEY -width 1632 -height 1632 -json
+```
+
+Reports the stopping stage of the unchanged Build44 production phone path. A lab-only external quadrilateral can be supplied with `-oracle-quad-json FILE -oracle-only`; that mode is diagnostic and never a production fallback.
+
+
+## `v4-diagnose-phone-handoff` (Build46 research)
+
+```bash
+pixseal v4-diagnose-phone-handoff -in phone.jpg -key "..." -width 1632 -height 1632 -json
+```
+
+Reports Build41/Build43 counts, the unchanged production quorum (two qualified geometries for direct acceptance; three for Build42), and diagnostic-only single-candidate data results for geometries that already passed held-out qualification. `-oracle-quad-json` is comparison-only and never guides blind search.

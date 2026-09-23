@@ -80,3 +80,13 @@ The final 62-target qualification report records **Release baseline: PASS** and 
 ## Build44 — deterministic JPEG ingest and Go 1.26 qualification
 
 Build44 moves JPEG rasterization into PixSeal through the pure-Go `internal/jpeglegacy` decoder, preserving the pre-Go-1.26 raster contract independently of the compiler standard library. Public deterministic fixture tests pass under Go 1.26.0, and the unchanged private smartphone matrix also passes: controls 3/3 reject; A/front, A/mild, A/angle and B/front authenticate; B/mild/B-angle remain informational rejects. Go 1.26.0 is therefore promoted as the qualified Build44 toolchain. No Format-v4, ECC/HMAC, strength or geometry retuning is involved.
+
+
+## Build45 — B/mild failure decomposition
+
+Build45 starts from the qualified Build44/Go 1.26 deterministic-JPEG baseline and deliberately changes no production geometry or protected-data rule. It adds structured phone diagnostics plus a strictly isolated reference-assisted supplied-geometry oracle. Preliminary retained-corpus oracle runs authenticate both B/mild and B/angle exactly, moving the next research question decisively to blind geometry acquisition/ranking.
+
+
+## Build46 — qualified Build43 singleton handoff
+
+The qualification-host Build45 blind run refined both difficult marked-B failures to the same structural state: many frozen Build43 proposals, exactly one held-out-qualified geometry, and no promoted Build42 bank. This is consistent with the existing production quorums rather than proof of an implementation bug. Build46 therefore leaves the two-geometry Build43 ensemble and three-geometry Build42 bank requirements unchanged, then measures whether the already-qualified singleton can authenticate diagnostically and how far it lies from the isolated reference oracle.

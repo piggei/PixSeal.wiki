@@ -117,3 +117,13 @@ make v4-build43-phone-physical-test
 ```
 
 Build44 commands select the qualified Go 1.26.0 toolchain through the Makefile. Historical Build41/42/43 gates remain available for regression. The physical images themselves are not distributed. See [Private Corpus Policy](Private-Corpus-Policy).
+
+
+## Build45 research snapshot
+
+Build44 remains the qualified smartphone baseline. Build45 targets `B/mild` diagnostically before any new production tuning. `make v4-build45-phone-diagnostic` records Build41 state, all six Build43 side-pair scores, frozen/qualified counts, Build42 list activity and HMAC outcome. `make v4-build45-phone-oracle-diagnostic` is lab-only and may use SIFT/reference geometry solely to isolate channel capacity. The preliminary oracle authenticates both B/mild and B/angle, so strength/ECC/HMAC are not reopened. See [[Build45 Phone Failure Decomposition|Build45-Phone-Failure-Decomposition]].
+
+
+## Build46 research snapshot
+
+The completed Build45 host study shows that B/mild and B/angle are not pure "no geometry" failures: Build43 freezes 32/28 candidates and one candidate in each capture survives held-out qualification. Production still rejects because Build43 requires two qualified geometries for its direct ensemble; Build42 requires three for its bank. Build46 keeps these quorums unchanged and tests the already-qualified singleton only after qualification, with optional post-hoc oracle corner-distance comparison. See [[Build46 Qualified Geometry Handoff|Build46-Qualified-Geometry-Handoff]].
