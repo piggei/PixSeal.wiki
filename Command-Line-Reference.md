@@ -101,7 +101,7 @@ Run the qualified Build37 blind scanner path. The acquisition must contain the c
 
 ### `v4-extract-phone`
 
-Run the current Build43 smartphone path:
+Run the current Build44 smartphone path (Build43 geometry/data behavior with deterministic JPEG ingest):
 
 ```text
 Build41 structural/global geometry
@@ -122,4 +122,4 @@ Format-v4 geometry is selected from public structure/pilot evidence only. The pr
 
 ## Build toolchain note
 
-For Build43, compile/test through `make`. The Makefile selects Go 1.25.1 because Go 1.26's replacement JPEG decoder changes the raster of the qualified smartphone corpus. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
+For Build44, compile/test through `make`. The Makefile selects qualified Go 1.26.0, while PixSeal itself owns JPEG decoding through `internal/jpeglegacy`. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).

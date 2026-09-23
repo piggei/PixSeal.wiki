@@ -2,7 +2,7 @@
 
 PixSeal development follows qualification evidence rather than a fixed feature checklist.
 
-## Current priorities after Build43
+## Current priorities after Build44
 
 ### Broaden blind smartphone robustness
 
@@ -21,9 +21,9 @@ Future geometry work must preserve:
 - frozen Format-v3 behavior;
 - locked Format-v4 pilot and data-channel definitions.
 
-### Remove the Go 1.25.1 JPEG qualification pin
+### Deterministic JPEG ingest — completed in Build44
 
-Build43 discovered that Go 1.26's replacement `image/jpeg` decoder produces a different raster for the canonical smartphone JPEG corpus and can alter geometry qualification. A later build should define and regression-test a deterministic image-ingest contract across supported platforms/toolchains before Go 1.26+ is promoted for physical JPEG recovery. Do not compensate by tuning geometry specifically to one decoder's raster.
+Build43 discovered that Go 1.26's replacement `image/jpeg` decoder produces a different raster for the canonical smartphone JPEG corpus. Build44 now owns JPEG decoding through a deterministic pure-Go legacy decoder and has physically qualified Go 1.26.0 on the unchanged smartphone matrix. No geometry retuning was used to compensate for the upstream decoder change.
 
 ### Avoid unnecessary carrier changes
 

@@ -23,11 +23,11 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
 - **Scanner path:** blind physical scanner recovery is qualified
-- **Smartphone path:** Build43 adds proposal-only side-pair recovery for `A/front`; with the qualified Go 1.25.1 toolchain the private strength-48 matrix authenticates `A/front`, `A/mild`, `A/angle` and `B/front` while all three controls reject
+- **Smartphone path:** Build43 adds proposal-only side-pair recovery for `A/front`; Build44 freezes JPEG rasterization inside PixSeal and qualifies the same strength-48 matrix on Go 1.26.0: `A/front`, `A/mild`, `A/angle` and `B/front` authenticate while all three controls reject
 
-Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fallback only after Build41 rejects. On the qualified Go 1.25.1 toolchain, `A/front` authenticates through Build43, `A/mild` through the existing Build42 data-list path, and `A/angle` plus `B/front` through the existing direct Build41 path. `B/mild` and `B/angle` remain informational rejects. Go 1.26+ is not qualified for Build43 JPEG physical recovery because its replaced standard-library JPEG decoder produces a different raster for the canonical smartphone corpus.
+Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fallback only after Build41 rejects. Build44 does not retune that algorithm: it introduces project-controlled deterministic JPEG ingest and promotes Go 1.26.0 after the unchanged physical matrix passes. `A/front` authenticates through Build43, `A/mild` through the existing Build42 data-list path, and `A/angle` plus `B/front` through the existing direct Build41 path. `B/mild` and `B/angle` remain informational rejects.
 
-Final Build43 qualification completed on 2026-09-23 with **62 all-test targets**: release baseline PASS, qualification corpus PASS, and four intentionally visible research-only reds. The private smartphone gate also passes with all three controls rejected and all required marked acquisitions authenticated.
+Build43 final qualification completed on 2026-09-23 with **62 all-test targets**: release baseline PASS, qualification corpus PASS, and four intentionally visible research-only reds. Build44 then closed the Go 1.26 JPEG reproducibility issue: both deterministic JPEG tests and the complete private smartphone physical gate pass under Go 1.26.0.
 
 ## Core design rule
 

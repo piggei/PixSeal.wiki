@@ -73,6 +73,10 @@ Build42 leaves Build41 geometry unchanged and adds a bounded post-geometry data 
 
 Build43 adds a bounded geometry fallback only after Build41 rejects. All six unordered side pairs are considered from image structure/public-pilot proposal evidence, candidate diversity is preserved, the bank is frozen before held-out qualification, and the unchanged Build42 decoder/HMAC path handles data. `A/front` now authenticates; controls remain 3/3 reject.
 
-Final qualification also exposed a build-toolchain boundary: Go 1.26 replaced `image/jpeg` and decodes the canonical A/mild JPEG differently enough to alter geometry. Build43 therefore pins Go 1.25.1 for build/test commands and defers deterministic Go 1.26+ JPEG ingest to later work.
+Final qualification also exposed a build-toolchain boundary: Go 1.26 replaced `image/jpeg` and decodes the canonical A/mild JPEG differently enough to alter geometry. Build43 therefore pinned Go 1.25.1 rather than retuning geometry.
 
 The final 62-target qualification report records **Release baseline: PASS** and **Qualification corpus: PASS**. Four historical research targets remain red by design to preserve visibility into known v3/experimental limits; they are not release gates.
+
+## Build44 — deterministic JPEG ingest and Go 1.26 qualification
+
+Build44 moves JPEG rasterization into PixSeal through the pure-Go `internal/jpeglegacy` decoder, preserving the pre-Go-1.26 raster contract independently of the compiler standard library. Public deterministic fixture tests pass under Go 1.26.0, and the unchanged private smartphone matrix also passes: controls 3/3 reject; A/front, A/mild, A/angle and B/front authenticate; B/mild/B-angle remain informational rejects. Go 1.26.0 is therefore promoted as the qualified Build44 toolchain. No Format-v4, ECC/HMAC, strength or geometry retuning is involved.

@@ -58,4 +58,4 @@ The source repository keeps an append-only research log so rejected experiments,
 
 ## 8. Control the build/image-decoder environment
 
-Build43 qualification exposed a non-algorithmic confounder: Go 1.26 replaced `image/jpeg`, changing the raster obtained from identical JPEG bytes. Physical comparisons are therefore run with the pinned Go 1.25.1 toolchain until a deterministic project-controlled ingest path is qualified. Toolchain changes are treated as experimental variables, not silently mixed with geometry changes.
+Build43 qualification exposed a non-algorithmic confounder: Go 1.26 replaced `image/jpeg`, changing the raster obtained from identical JPEG bytes. Build44 resolves that confounder with a deterministic project-controlled JPEG decoder and physically qualifies Go 1.26.0. Toolchain changes remain experimental variables and must never be silently mixed with geometry changes.

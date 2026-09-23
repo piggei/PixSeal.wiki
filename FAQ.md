@@ -22,7 +22,7 @@ Format v4 is an experimental branch designed for stronger blind physical geometr
 
 ## Does smartphone recovery work?
 
-With the qualified Go 1.25.1 toolchain, Build43 authenticates A/front, A/mild, A/angle and B/front while all three unmarked controls reject. B/mild and B/angle remain open research cases.
+Build44 authenticates A/front, A/mild, A/angle and B/front under the qualified Go 1.26.0 toolchain while all three unmarked controls reject. B/mild and B/angle remain open research cases.
 
 ## Why not simply increase embedding strength again?
 
@@ -45,9 +45,9 @@ They are private research/qualification material with separate rights and are in
 The goal is one reusable algorithmic core that can compile for desktop and mobile targets. Current qualification checks Linux/amd64, Windows/amd64, Android/arm64, and iOS/arm64.
 
 
-## Why does Build43 require Go 1.25.1?
+## Why did Build43 require Go 1.25.1, and why does Build44 not?
 
-Go 1.26 replaced the standard-library JPEG decoder. The same canonical smartphone JPEG bytes decode to different Y/Cb/Cr samples under Go 1.26.0, which is enough to change a borderline physical geometry result. Build43 therefore pins Go 1.25.1 rather than retuning the algorithm to a toolchain-specific raster. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
+Go 1.26 replaced the standard-library JPEG decoder. The same canonical smartphone JPEG bytes decode to different Y/Cb/Cr samples, enough to change a borderline physical geometry result. Build43 therefore pinned Go 1.25.1. Build44 fixes the cause by using PixSeal's deterministic `internal/jpeglegacy` decoder, and the complete physical matrix is qualified on Go 1.26.0. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
 
 ## Is there a GUI?
 

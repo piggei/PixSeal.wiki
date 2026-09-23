@@ -6,7 +6,7 @@ Go is an intentional architectural choice for PixSeal, not just an implementatio
 
 The steganography/watermarking engine is kept in a reusable Go package so the same implementation can be compiled for multiple target platforms instead of maintaining separate algorithm ports.
 
-Build43 qualification checks the reusable core, using the qualified Go 1.25.1 toolchain, on:
+Build44 qualification checks the reusable core, using the qualified Go 1.26.0 toolchain, on:
 
 ```text
 linux/amd64
@@ -18,11 +18,9 @@ ios/arm64
 All four targets pass.
 
 
-## Build43 toolchain qualification
+## Build44 toolchain qualification
 
-Source portability and physical JPEG reproducibility are separate concerns. The Go core still cross-compiles for Linux, Windows, Android and iOS, but Build43 physical JPEG qualification is pinned to **Go 1.25.1**. Go 1.26 replaced `image/jpeg` and produces a different decoded raster for the canonical smartphone corpus; that difference changes the A/mild geometry outcome.
-
-The Makefile therefore selects Go 1.25.1 explicitly. A later build should define a project-controlled deterministic image-ingest contract before promoting Go 1.26+ for physical JPEG recovery. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
+Source portability and physical JPEG reproducibility remain separate concerns. Build44 resolves the latter by owning JPEG decoding through `internal/jpeglegacy`; Go 1.26.0 is now physically qualified on the canonical smartphone matrix. The Makefile and Windows build script select Go 1.26.0 explicitly. The core continues to cross-compile for Linux, Windows, Android and iOS. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
 
 ## Desktop CLI
 

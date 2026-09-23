@@ -1,10 +1,18 @@
 # Testing and Qualification
 
-PixSeal distinguishes **release baseline**, **qualification corpus**, and **research suites**. Some historical research targets deliberately map known v3 limits and can remain red without invalidating the qualified release baseline.
+## Build44 qualification status
 
-## Build43 qualification status
+Build44 closes the JPEG/toolchain reproducibility issue found during Build43. The repository now selects **Go 1.26.0** and routes JPEG input through PixSeal's deterministic `internal/jpeglegacy` decoder.
 
-The Build43 private smartphone physical gate has been reproduced with the qualified **Go 1.25.1** toolchain:
+Public deterministic-ingest qualification:
+
+```text
+make v4-build44-go126-jpeg-compat-test
+TestDeterministicLegacyJPEGFixture               PASS
+TestOpenImageUsesDeterministicLegacyJPEGDecoder PASS
+```
+
+Private strength-48 smartphone physical qualification on Go 1.26.0:
 
 ```text
 controls=3/3
@@ -12,33 +20,25 @@ A/front=1/1
 A/mild=1/1
 A/angle=1/1
 B/front=1/1
-Build43 physical gate: PASS
+Build44 Go 1.26 physical gate: PASS
 ```
 
-`A/front` is the new Build43 recovery. `A/mild` remains the Build42 qualified-bank/list-decoder recovery; `A/angle` and `B/front` remain direct Build41 passes. B/mild/B-angle are informational rejects.
+`B/mild` and `B/angle` remain informational rejects. No geometry, Format-v4, ECC/HMAC or strength changes were required to obtain this qualification.
 
-The final complete Build43 qualification run was executed on 2026-09-23 from the final source package with **Go 1.25.1** selected by the repository and ImageMagick 7.1.2-18 available. The report executed **62 targets** and completed with:
-
-```text
-Release baseline: PASS
-Qualification corpus: PASS
-Research suites: ATTENTION (4 experimental targets failed)
-Overall: FAIL (4 targets failed)
-```
-
-The four remaining red targets are research-only diagnostics (`geometry-test`, `affine-test`, `composition-test`, and `lattice-test`). `perspective-test` passes. The release/qualification status is therefore green even though the aggregate research run retains `Overall: FAIL` to keep experimental limits visible.
-
-## Qualified toolchain gate
-
-All repository Makefile Go commands select **Go 1.25.1**. `make build` always rebuilds `dist/pixseal`, preventing a stale Go 1.26 binary from being silently reused. `make all-test` records both the host Go version and the selected qualified Go version in the report.
+The preferred commands are now:
 
 ```sh
 make toolchain-check
-make v4-build43-phone-physical-test
-make all-test ALL_TEST_REPORT=report_build_43.txt
+make v4-build44-jpeg-compat-test
+make v4-build44-phone-physical-test
+make all-test ALL_TEST_REPORT=report_build_44.txt
 ```
 
-Go 1.26+ is not qualified for Build43 JPEG physical recovery; see [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
+`make build` always rebuilds `dist/pixseal` with Go 1.26.0. The historical `v4-build44-go126-*` names remain available as explicit qualification regressions.
+
+## Build43 historical qualification
+
+Build43 was qualified with Go 1.25.1 because the Go 1.26 standard-library JPEG decoder changed the canonical physical raster. Its final 62-target report recorded release baseline PASS and qualification corpus PASS, with four historical research-only reds. Build44 preserves that watermark behavior while removing the toolchain JPEG dependency.
 
 ## Key Build43 gates
 

@@ -63,7 +63,7 @@ Format v3 is the frozen interoperability baseline. Its on-image format and produ
 
 Format v4 is an experimental branch created specifically because physical registration required an absolute public geometric observable that Format v3 did not provide strongly enough.
 
-The v4 branch has progressed from pilot design to authenticated framing, projective recovery, scanner recovery, smartphone channel strengthening, residual correction, Build41 blind smartphone basin recovery, Build42 post-geometry list decoding, and Build43 side-pair geometry fallback.
+The v4 branch has progressed from pilot design to authenticated framing, projective recovery, scanner recovery, smartphone channel strengthening, residual correction, Build41 blind smartphone basin recovery, Build42 post-geometry list decoding, Build43 side-pair geometry fallback, and Build44 deterministic JPEG ingest.
 
 ## Portability boundary
 
@@ -74,4 +74,4 @@ See [Portability and Future GUI](Portability-and-Future-GUI).
 
 ## Qualified image-ingest boundary
 
-The algorithmic core is portable, but Build43 JPEG physical qualification currently depends on Go 1.25.1. Go 1.26 replaced the standard-library JPEG decoder and can produce a different raster from identical JPEG bytes. The build system therefore pins the qualified toolchain until PixSeal defines a deterministic image-ingest contract.
+Build44 makes JPEG ingest part of the PixSeal implementation contract through `internal/jpeglegacy`. The reusable core remains pure Go and the project is physically qualified with Go 1.26.0 while preserving cross-compilation targets.

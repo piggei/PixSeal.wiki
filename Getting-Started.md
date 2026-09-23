@@ -4,13 +4,13 @@ PixSeal is a command-line robust-steganography tool written in Go. The stable us
 
 ## Build from source
 
-Build43 is qualified with **Go 1.25.1**. Use the repository Makefile:
+Build44 is qualified with **Go 1.26.0**. Use the repository Makefile:
 
 ```sh
 make
 ```
 
-The Makefile explicitly selects `GOTOOLCHAIN=go1.25.1`, verifies the selected toolchain, and always rebuilds `dist/pixseal`. This avoids accidentally reusing a binary compiled with Go 1.26+.
+The Makefile explicitly selects `GOTOOLCHAIN=go1.26.0`, verifies the selected toolchain, and always rebuilds `dist/pixseal`. JPEG decoding is project-controlled through `internal/jpeglegacy`, so physical recovery no longer depends on the standard-library `image/jpeg` implementation.
 
 To verify the selected toolchain:
 
@@ -24,7 +24,7 @@ If you deliberately invoke Go directly, use:
 GOTOOLCHAIN=go1.25.1 go build -o pixseal ./cmd/pixseal
 ```
 
-Go 1.26 replaced `image/jpeg`; the canonical smartphone JPEG corpus decodes to different pixels under Go 1.26.0 and is not a qualified Build43 physical toolchain. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
+Go 1.26 replaced `image/jpeg`; this broke Build43 reproducibility when the standard library performed the decode. Build44 resolves that issue with deterministic project-controlled JPEG ingest and is physically qualified on Go 1.26.0. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
 
 The Go program itself has no external runtime dependencies. ImageMagick and GNU `timeout` are required only by the shell robustness suites.
 

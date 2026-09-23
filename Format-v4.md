@@ -46,9 +46,9 @@ HMAC authentication
 - **Build42:** qualified-bank/list data recovery closes A/mild after geometry qualification
 - **Build43:** proposal-only side-pair fallback closes A/front
 
-## What remains stable through Build43
+## What remains stable through Build44
 
-Build43 does **not** change:
+Build43/44 do **not** change:
 
 - Format-v4 wire format;
 - locked public pilot identity;
@@ -70,9 +70,9 @@ Held-out evidence may qualify or rank frozen candidates. It may not generate new
 
 The scanner channel is qualified. The smartphone channel has reached its first staged milestone: all three unmarked controls reject and at least one A and one B capture authenticate completely blind.
 
-Build43 does **not** claim complete 6/6 marked-smartphone robustness. A/front, A/mild, A/angle and B/front authenticate with the qualified Go 1.25.1 toolchain; B/mild/B-angle remain open. See [Smartphone Recovery](Smartphone-Recovery).
+Build44 does **not** claim complete 6/6 marked-smartphone robustness. A/front, A/mild, A/angle and B/front authenticate with qualified Go 1.26.0; B/mild/B-angle remain open. See [Smartphone Recovery](Smartphone-Recovery).
 
 
-## Build43 toolchain boundary
+## Build44 deterministic ingest
 
-Build43 physical JPEG qualification is pinned to Go 1.25.1 because Go 1.26 replaced `image/jpeg` and changes the raster of the canonical smartphone JPEG corpus. This is an input-decoder reproducibility boundary, not a Format-v4 change. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
+Build43 physical JPEG qualification was pinned to Go 1.25.1 because Go 1.26 replaced `image/jpeg` and changed the raster of the canonical smartphone JPEG corpus. Build44 resolves that input-decoder boundary with project-controlled deterministic JPEG ingest and qualifies Go 1.26.0. This is not a Format-v4 change. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).

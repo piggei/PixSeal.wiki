@@ -59,3 +59,18 @@ Build43 therefore does not retune geometry to compensate for Go 1.26's different
 ## Why this matters for portability
 
 PixSeal's Go core still cross-compiles for Linux, Windows, Android and iOS. However, source portability does not automatically guarantee bit-identical image decoding across standard-library versions. Physical qualification therefore includes the image decoder/toolchain as part of the reproducible environment until PixSeal owns a stable ingest contract.
+
+## Build44 resolution and qualification
+
+Build44 removes the standard-library JPEG dependency from the physical path. JPEG bytes are decoded by PixSeal's vendored pure-Go `internal/jpeglegacy` package, derived from the pre-Go-1.26 decoder family and protected by deterministic fixture hashes.
+
+On the Surface/WSL2 qualification host, both explicit Go 1.26 tests passed:
+
+```text
+make v4-build44-go126-jpeg-compat-test      PASS
+make v4-build44-go126-phone-physical-test  PASS
+```
+
+The private physical matrix remained unchanged: controls 3/3 reject; A/front, A/mild, A/angle and B/front authenticate; B/mild/B-angle remain informational rejects. Therefore **Go 1.26.0 is the qualified Build44 toolchain**. Normal `make build` and `make all-test` now select Go 1.26.0.
+
+Go 1.25.1 remains documented only as the historical Build43 qualification reference.
