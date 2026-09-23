@@ -1,0 +1,61 @@
+# Go Toolchain and JPEG Reproducibility
+
+## Qualified Build43 toolchain
+
+PixSeal v0.3.0-build43 is physically qualified with **Go 1.25.1**.
+
+Use the repository commands normally:
+
+```sh
+make
+make v4-build43-phone-physical-test
+make all-test ALL_TEST_REPORT=report_build_43.txt
+```
+
+The Makefile selects `GOTOOLCHAIN=go1.25.1`, verifies the toolchain, and always rebuilds `dist/pixseal` before a build-dependent physical gate. This prevents a stale executable compiled with a different Go release from being silently reused.
+
+On Windows, `build-windows.bat` also selects Go 1.25.1. The final Build43 report was produced on a host running Go 1.26.0 while the repository selected Go 1.25.1 for qualification, confirming that host and qualified toolchains are cleanly separated.
+
+## What changed in Go 1.26
+
+Go 1.26 replaced the standard-library JPEG encoder and decoder with new implementations. The official release notes warn that code expecting bit-for-bit JPEG encoder/decoder output may need to be updated:
+
+https://go.dev/doc/go1.26#image/jpeg
+
+That change is observable in PixSeal's physical corpus.
+
+For the canonical private `phone-a-mild.jpg` (source SHA-256 `e2993c77aef3ec917d564b674f1250072bb786dcd69cb0e7f6719d51cffe0403`), identical JPEG bytes decode to different Y/Cb/Cr planes:
+
+```text
+Go 1.25.1
+Y  e7635474904ae14d0ed2a2fcae6ef2305993120cfe050e13ce5df3b0d9fc541e
+Cb dd2b5afb6ecca2a013bbb2414dacf2f379cc9b886af424d39cf38319f63544f6
+Cr ce188a4c30f6e827f50b15cfd277f7702aa633112ee2f6458289459b2a8d9e23
+
+Go 1.26.0
+Y  21bf5b4092e030629e9f6c78f89a7292abeeeb4de0f5af7f63cb7aa088f7ab6d
+Cb 865839f3869d6a2943a122e21d23000732ecea5b79f563e8ace3ed0c3ec6dc9e
+Cr 687fdd7ce7b7a768593a3641721d783a019dfc72d85681fb8d2de7b66b329eec
+```
+
+The raster difference is small in visual terms but sufficient to change the public-structure/pilot geometry scores of the borderline A/mild acquisition. The same Build43 source on the same host:
+
+```text
+Go 1.26.0  → A/mild geometry/HMAC FAIL
+Go 1.25.1  → A/mild HMAC PASS (v4-b38-phone-a)
+```
+
+## Interpretation
+
+This is an **input-decoder/toolchain reproducibility issue**, not evidence that Format-v4, Hamming/ECC, HMAC, or the Build43 side-pair model is wrong.
+
+Build43 therefore does not retune geometry to compensate for Go 1.26's different JPEG raster. The qualified policy is instead:
+
+- build/test with Go 1.25.1;
+- keep the watermark/data format unchanged;
+- treat Go 1.26+ JPEG physical recovery as unqualified;
+- solve deterministic image ingest in a later build with dedicated cross-toolchain/platform raster fixtures.
+
+## Why this matters for portability
+
+PixSeal's Go core still cross-compiles for Linux, Windows, Android and iOS. However, source portability does not automatically guarantee bit-identical image decoding across standard-library versions. Physical qualification therefore includes the image decoder/toolchain as part of the reproducible environment until PixSeal owns a stable ingest contract.

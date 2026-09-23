@@ -16,7 +16,7 @@ This avoids turning authentication into a search oracle.
 
 A high aggregate pilot score can still represent a slightly wrong geometry. PixSeal therefore separates evidence used to **create** candidates from evidence used to **validate** them.
 
-Build41 makes this especially explicit: two thirds of the public pilot generate and refine the shortlist, while one third is never sampled until the shortlist is frozen.
+Build41 makes this especially explicit: two thirds of the public pilot generate and refine the shortlist, while one third is never sampled until the shortlist is frozen. Build43 preserves the same rule for its side-pair fallback: the complete candidate bank is frozen before held-out evidence is read.
 
 ## 3. Negative controls are first-class qualification data
 
@@ -54,3 +54,8 @@ New smartphone work must not regress the already-qualified scanner path, frozen 
 ## 7. Record negative results
 
 The source repository keeps an append-only research log so rejected experiments, threshold decisions, and dead ends are not silently repeated in later builds.
+
+
+## 8. Control the build/image-decoder environment
+
+Build43 qualification exposed a non-algorithmic confounder: Go 1.26 replaced `image/jpeg`, changing the raster obtained from identical JPEG bytes. Physical comparisons are therefore run with the pinned Go 1.25.1 toolchain until a deterministic project-controlled ingest path is qualified. Toolchain changes are treated as experimental variables, not silently mixed with geometry changes.

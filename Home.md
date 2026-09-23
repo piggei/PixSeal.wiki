@@ -13,19 +13,21 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 - **New to PixSeal?** Read [Getting Started](Getting-Started).
 - **Want the technical model?** Read [Architecture](Architecture), [Format v3](Format-v3), and [Format v4](Format-v4).
 - **Interested in physical recovery?** See [Scanner Recovery](Scanner-Recovery) and [Smartphone Recovery](Smartphone-Recovery).
-- **Want to understand the qualification claims?** Read [Testing and Qualification](Testing-and-Qualification) and [Research Methodology](Research-Methodology).
+- **Want to understand the qualification claims?** Read [Testing and Qualification](Testing-and-Qualification), [Research Methodology](Research-Methodology), and [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
 - **Planning to reuse the code?** Read [Licensing](Licensing) first.
 
 ## Current project status
 
-- **Current development snapshot:** `v0.3.0-build41`
+- **Current development snapshot:** `v0.3.0-build43`
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
 - **Scanner path:** blind physical scanner recovery is qualified
-- **Smartphone path:** the first staged blind-smartphone A/B milestone is qualified on the private strength-48 corpus
+- **Smartphone path:** Build43 adds proposal-only side-pair recovery for `A/front`; with the qualified Go 1.25.1 toolchain the private strength-48 matrix authenticates `A/front`, `A/mild`, `A/angle` and `B/front` while all three controls reject
 
-Build41 blindly authenticates one A capture and one B capture from the existing physical smartphone corpus while all three unmarked controls reject. The remaining smartphone envelope is intentionally documented rather than hidden: one additional A capture reaches data decoding but fails final authentication, while three marked captures remain outside the accepted geometry basin.
+Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fallback only after Build41 rejects. On the qualified Go 1.25.1 toolchain, `A/front` authenticates through Build43, `A/mild` through the existing Build42 data-list path, and `A/angle` plus `B/front` through the existing direct Build41 path. `B/mild` and `B/angle` remain informational rejects. Go 1.26+ is not qualified for Build43 JPEG physical recovery because its replaced standard-library JPEG decoder produces a different raster for the canonical smartphone corpus.
+
+Final Build43 qualification completed on 2026-09-23 with **62 all-test targets**: release baseline PASS, qualification corpus PASS, and four intentionally visible research-only reds. The private smartphone gate also passes with all three controls rejected and all required marked acquisitions authenticated.
 
 ## Core design rule
 

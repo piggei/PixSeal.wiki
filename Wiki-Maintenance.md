@@ -35,7 +35,8 @@ A historical source checkout should remain understandable without depending on t
 3. update `Development-History.md` with the milestone;
 4. update `Testing-and-Qualification.md` with the new official report;
 5. update `Roadmap.md` to reflect the new limiting stage;
-6. preserve the distinction between qualified facts and open research.
+6. update the Go/toolchain compatibility page when the qualified compiler/image-decoder boundary changes;
+7. preserve the distinction between qualified facts and open research.
 
 ## Git workflow
 

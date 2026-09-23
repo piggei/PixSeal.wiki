@@ -48,6 +48,13 @@ Smartphone captures require projective recovery and tolerate larger acquisition 
 10. optional Build40 residual correction;
 11. unchanged soft-Hamming and HMAC decoding.
 
+
+## Build43 side-pair fallback
+
+If Build41 rejects the global basin, Build43 evaluates all six unordered artwork side pairs using visible structure and public-pilot proposal evidence. It preserves angular/offset/fine/complement diversity, freezes a bounded bank (maximum 32), and only then applies the unchanged held-out qualification. Qualified candidates feed the unchanged Build42 data/list decoder.
+
+No secret key, protected payload, ECC result, or HMAC participates in side-pair generation/ranking.
+
 ## Why ensemble diversity matters
 
 Two near-identical geometric hypotheses do not provide useful uncertainty coverage. Build41 requires the two ensemble members to be separated by at least:
@@ -62,4 +69,4 @@ The goal is to bracket remaining sub-pixel registration uncertainty rather than 
 
 Build40 adds a strictly bounded smooth quadratic residual field on top of the global projective solution. It is fitted from proposal-only pilot controls, validated on held-out pilot tiles, and capped at six canonical pixels.
 
-Build41 retains this layer unchanged. In the two current smartphone physical PASS cases the residual is attempted but **not applied**, because held-out evidence does not justify it.
+Build41 retains this layer unchanged. In its original two smartphone milestone PASS cases the residual was attempted but **not applied**, because held-out evidence did not justify it. Build42/43 preserve the same residual fallback ordering.

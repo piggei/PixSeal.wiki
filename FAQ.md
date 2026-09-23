@@ -22,7 +22,7 @@ Format v4 is an experimental branch designed for stronger blind physical geometr
 
 ## Does smartphone recovery work?
 
-Build41 reaches the first staged physical milestone on the private strength-48 corpus: all three unmarked controls reject, one A capture authenticates, and one B capture authenticates. It does not yet recover all six marked captures.
+With the qualified Go 1.25.1 toolchain, Build43 authenticates A/front, A/mild, A/angle and B/front while all three unmarked controls reject. B/mild and B/angle remain open research cases.
 
 ## Why not simply increase embedding strength again?
 
@@ -34,7 +34,7 @@ Using authentication to search geometry would turn the protected frame into an o
 
 ## Why are some `all-test` targets red?
 
-Four historical research suites deliberately expose known limits of older v3 geometry recovery. In Build41 the release baseline and qualification corpus are green, while those research targets remain flagged for attention.
+Four historical research suites deliberately expose known limits of older v3 geometry recovery. They are historical v3 research limits rather than Build43 smartphone regressions; the release/qualification summary reports them separately.
 
 ## Why are the physical images not in the repository?
 
@@ -43,6 +43,11 @@ They are private research/qualification material with separate rights and are in
 ## Why Go?
 
 The goal is one reusable algorithmic core that can compile for desktop and mobile targets. Current qualification checks Linux/amd64, Windows/amd64, Android/arm64, and iOS/arm64.
+
+
+## Why does Build43 require Go 1.25.1?
+
+Go 1.26 replaced the standard-library JPEG decoder. The same canonical smartphone JPEG bytes decode to different Y/Cb/Cr samples under Go 1.26.0, which is enough to change a borderline physical geometry result. Build43 therefore pins Go 1.25.1 rather than retuning the algorithm to a toolchain-specific raster. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
 
 ## Is there a GUI?
 

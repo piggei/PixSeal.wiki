@@ -66,44 +66,54 @@ The held-out fold is not sampled during boundary refinement, shape fitting, phas
 11. optionally attempt the unchanged Build40 residual;
 12. decode the unchanged protected channel and authenticate with HMAC.
 
+## Build42: qualified-bank / list-decoder data recovery
+
+Build42 does not reopen geometry. When Build41 has already qualified a geometry bank but the normal two-geometry soft decoder fails authentication, Build42 keeps the frozen qualified bank, evaluates deterministic three-geometry data ensembles, and applies a bounded Hamming list decoder. HMAC remains final authentication and never participates in geometry search.
+
+On the qualified Go 1.25.1 toolchain this closes `A/mild`, while `A/angle` and `B/front` remain direct Build41 passes.
+
+## Build43: side-pair fallback for A/front
+
+Build43 runs only after Build41 geometry rejection. It models the artwork as four sides, evaluates all six unordered side pairs, preserves multiple offset/angular/fine/complement basins, freezes at most 32 proposal-only candidates, and only then exposes the frozen bank to the unchanged held-out qualification and Build42 data decoder.
+
+This closes the `A/front` geometry gap without changing Format-v4, strength 48, pilot identity, ECC, whitening, HMAC, or Build42 data recovery.
+
 ## Current private strength-48 matrix
 
-| Capture | Basin | Ensemble | Data decode | HMAC |
-|---|---:|---:|---:|---:|
-| control/front | no | 0 | no | REJECT |
-| control/mild | no | 0 | no | REJECT |
-| control/angle | no | 0 | no | REJECT |
-| A/front | no | 0 | no | FAIL |
-| A/mild | yes | 2 | yes | FAIL |
-| A/angle | yes | 2 | yes | **PASS — `v4-b38-phone-a`** |
-| B/front | yes | 2 | yes | **PASS — `v4-b38-phone-b`** |
-| B/mild | no | 0 | no | FAIL |
-| B/angle | no | 0 | no | FAIL |
+Qualified Build43 result with **Go 1.25.1**:
 
-The Build40 residual was attempted on A/mild, A/angle, and B/front but was not applied because held-out residual evidence did not justify it.
+| Capture | Qualified path | HMAC |
+|---|---|---:|
+| control/front | reject before authenticated data | **REJECT** |
+| control/mild | reject before authenticated data | **REJECT** |
+| control/angle | reject before authenticated data | **REJECT** |
+| A/front | Build43 side-pair geometry → Build42 data path | **PASS — `v4-b38-phone-a`** |
+| A/mild | Build41 geometry → Build42 qualified-bank/list decoder | **PASS — `v4-b38-phone-a`** |
+| A/angle | direct Build41 path | **PASS — `v4-b38-phone-a`** |
+| B/front | direct Build41 path | **PASS — `v4-b38-phone-b`** |
+| B/mild | informational reject | REJECT |
+| B/angle | informational reject | REJECT |
 
-## What Build41 proves
+The required Build43 physical gate is therefore controls 3/3 reject plus PASS for A/front, A/mild, A/angle and B/front. B/mild/B-angle remain research cases.
 
-Build41 satisfies the first staged smartphone milestone:
+## Go 1.26 JPEG compatibility boundary
 
-- all three controls reject;
-- at least one A capture authenticates blind;
-- at least one B capture authenticates blind.
+Go 1.26 replaced the standard-library JPEG decoder. During final Build43 qualification, the exact same canonical `phone-a-mild.jpg` bytes decoded to different Y/Cb/Cr samples under Go 1.26.0 than under Go 1.25.1. That upstream raster difference is enough to change the public geometry result. Rebuilding the same Build43 source with Go 1.25.1 restores the qualified A/mild HMAC PASS.
 
-It does **not** claim 6/6 marked robustness. Future work must broaden the accepted basin while preserving all three control rejections and the existing A/B physical PASS cases.
+Build43 therefore pins all Makefile build/test commands to **Go 1.25.1** rather than retuning geometry around a toolchain-specific raster. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
 
 ## Public and private gates
 
-Public synthetic gate:
+Build43 public synthetic gate:
 
 ```sh
-make v4-build41-phone-basin-test
+make v4-build43-phone-side-pair-test
 ```
 
 Opt-in private physical gate:
 
 ```sh
-make v4-build41-phone-physical-test
+make v4-build43-phone-physical-test
 ```
 
-The physical images themselves are not distributed. See [Private Corpus Policy](Private-Corpus-Policy).
+Both commands select the qualified Go 1.25.1 toolchain through the Makefile. Historical Build41/42 gates remain available for regression. The physical images themselves are not distributed. See [Private Corpus Policy](Private-Corpus-Policy).

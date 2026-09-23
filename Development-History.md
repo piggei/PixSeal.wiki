@@ -63,3 +63,16 @@ The global basin finder was redesigned around a structural artwork anchor, bound
 Result: all three controls reject; `A/angle` and `B/front` authenticate blind.
 
 See [Smartphone Recovery](Smartphone-Recovery) for the current envelope.
+
+
+## Build42 — qualified-bank/list data recovery
+
+Build42 leaves Build41 geometry unchanged and adds a bounded post-geometry data fallback over the already-qualified bank. On the qualified Go 1.25.1 path, `A/mild` authenticates while `A/angle` and `B/front` remain direct Build41 passes.
+
+## Build43 — proposal-only side-pair smartphone recovery
+
+Build43 adds a bounded geometry fallback only after Build41 rejects. All six unordered side pairs are considered from image structure/public-pilot proposal evidence, candidate diversity is preserved, the bank is frozen before held-out qualification, and the unchanged Build42 decoder/HMAC path handles data. `A/front` now authenticates; controls remain 3/3 reject.
+
+Final qualification also exposed a build-toolchain boundary: Go 1.26 replaced `image/jpeg` and decodes the canonical A/mild JPEG differently enough to alter geometry. Build43 therefore pins Go 1.25.1 for build/test commands and defers deterministic Go 1.26+ JPEG ingest to later work.
+
+The final 62-target qualification report records **Release baseline: PASS** and **Qualification corpus: PASS**. Four historical research targets remain red by design to preserve visibility into known v3/experimental limits; they are not release gates.

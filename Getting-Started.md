@@ -4,17 +4,29 @@ PixSeal is a command-line robust-steganography tool written in Go. The stable us
 
 ## Build from source
 
-```sh
-go build -o pixseal ./cmd/pixseal
-```
-
-or:
+Build43 is qualified with **Go 1.25.1**. Use the repository Makefile:
 
 ```sh
 make
 ```
 
-`make` builds only. The Go program itself has no external runtime dependencies. ImageMagick and GNU `timeout` are required only by the shell robustness suites.
+The Makefile explicitly selects `GOTOOLCHAIN=go1.25.1`, verifies the selected toolchain, and always rebuilds `dist/pixseal`. This avoids accidentally reusing a binary compiled with Go 1.26+.
+
+To verify the selected toolchain:
+
+```sh
+make toolchain-check
+```
+
+If you deliberately invoke Go directly, use:
+
+```sh
+GOTOOLCHAIN=go1.25.1 go build -o pixseal ./cmd/pixseal
+```
+
+Go 1.26 replaced `image/jpeg`; the canonical smartphone JPEG corpus decodes to different pixels under Go 1.26.0 and is not a qualified Build43 physical toolchain. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
+
+The Go program itself has no external runtime dependencies. ImageMagick and GNU `timeout` are required only by the shell robustness suites.
 
 ## Embed a message with Format v3
 

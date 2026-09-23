@@ -1,1 +1,1 @@
-PixSeal · current development snapshot `v0.3.0-build41` · stable release baseline `v0.2.0` · source-available for noncommercial use under PolyForm Noncommercial 1.0.0.
+PixSeal · current development snapshot `v0.3.0-build43` · stable release baseline `v0.2.0` · Build43 final qualification: release baseline PASS / qualification corpus PASS with Go 1.25.1 · source-available for noncommercial use under PolyForm Noncommercial 1.0.0.

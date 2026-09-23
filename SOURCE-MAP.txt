@@ -22,10 +22,14 @@ Smartphone Recovery
   - docs/V4_BUILD38_PHONE_QUALIFICATION.md
   - docs/V4_BUILD40_PHONE_RESIDUAL.md
   - docs/V4_BUILD41_PHONE_BASIN.md
+  - docs/V4_BUILD42_PHONE_DATA_LIST.md
+  - docs/V4_BUILD43_PHONE_SIDE_PAIR.md
 
 Testing and Qualification
   - docs/RESULTS.md
-  - report_build_41.txt supplied after the complete 59-target all-test run
+  - report_build_42.txt (historical complete Build42 all-test report)
+  - report_build_43_final.txt (final 62-target Build43 qualification report)
+  - Build43 private physical gate result (controls 3/3 reject; A/front, A/mild, A/angle, B/front authenticate)
 
 Development History / Roadmap
   - HISTORY.md
@@ -41,3 +45,7 @@ Licensing / Private Corpus Policy
 
 The Wiki reorganizes and summarizes these sources for navigation. It is not a
 replacement for the versioned source documentation.
+
+Go Toolchain and JPEG Reproducibility
+  - docs/GO_TOOLCHAIN_COMPATIBILITY.md
+  - Makefile / build-windows.bat

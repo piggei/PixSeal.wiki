@@ -17,6 +17,7 @@
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)
+- [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility)
 - [Research Methodology](Research-Methodology)
 
 ### Project

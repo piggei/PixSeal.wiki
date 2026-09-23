@@ -2,29 +2,32 @@
 
 PixSeal development follows qualification evidence rather than a fixed feature checklist.
 
-## Current priorities after Build41
+## Current priorities after Build43
 
 ### Broaden blind smartphone robustness
 
-Build41 closes the first staged milestone but not the full smartphone envelope. Current open cases are:
+Build43 closes `A/front` while preserving the qualified A/mild/A-angle/B-front paths and all three control rejections. The remaining marked research cases are:
 
-- `A/front`: geometry basin not accepted;
-- `A/mild`: geometry/data decode reached, HMAC still fails;
-- `B/mild`: geometry basin not accepted;
-- `B/angle`: geometry basin not accepted.
+- `B/mild`;
+- `B/angle`.
 
-Future work should improve only the limiting stage while preserving:
+Future geometry work must preserve:
 
 - all three control rejections;
-- current `A/angle` HMAC PASS;
-- current `B/front` HMAC PASS;
+- `A/front` Build43 HMAC PASS;
+- `A/mild` Build42 HMAC PASS;
+- `A/angle` and `B/front` Build41 HMAC PASS;
 - Build37 scanner qualification;
 - frozen Format-v3 behavior;
 - locked Format-v4 pilot and data-channel definitions.
 
+### Remove the Go 1.25.1 JPEG qualification pin
+
+Build43 discovered that Go 1.26's replacement `image/jpeg` decoder produces a different raster for the canonical smartphone JPEG corpus and can alter geometry qualification. A later build should define and regression-test a deterministic image-ingest contract across supported platforms/toolchains before Go 1.26+ is promoted for physical JPEG recovery. Do not compensate by tuning geometry specifically to one decoder's raster.
+
 ### Avoid unnecessary carrier changes
 
-Current evidence does not justify increasing smartphone strength above 48 or redesigning the data channel. Several reference-assisted diagnostics and the Build41 physical PASS cases show that usable signal already survives.
+Current evidence does not justify increasing smartphone strength above 48 or redesigning the data channel. Several reference-assisted diagnostics and the Build41–43 physical PASS cases show that usable signal already survives.
 
 ### Maintain portability
 

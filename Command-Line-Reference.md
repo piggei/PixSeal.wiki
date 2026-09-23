@@ -101,16 +101,15 @@ Run the qualified Build37 blind scanner path. The acquisition must contain the c
 
 ### `v4-extract-phone`
 
-Run the Build41 blind smartphone path:
+Run the current Build43 smartphone path:
 
 ```text
-structural artwork boundary
-  → bounded projective basin
-  → frozen proposal shortlist
+Build41 structural/global geometry
+  → if rejected: Build43 side-pair proposal bank
+  → FREEZE
   → held-out pilot qualification
-  → diverse two-geometry ensemble
-  → optional Build40 residual
-  → soft-Hamming
+  → direct data decode / Build42 qualified-bank list fallback
+  → optional Build40 residual fallback
   → HMAC
 ```
 
@@ -119,3 +118,8 @@ The complete artwork and visible paper are part of the input contract.
 ## Important experimental rule
 
 Format-v4 geometry is selected from public structure/pilot evidence only. The protected frame, secret key, ECC result, and HMAC do not participate in geometry ranking.
+
+
+## Build toolchain note
+
+For Build43, compile/test through `make`. The Makefile selects Go 1.25.1 because Go 1.26's replacement JPEG decoder changes the raster of the qualified smartphone corpus. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).

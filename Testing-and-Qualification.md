@@ -1,66 +1,61 @@
 # Testing and Qualification
 
-PixSeal distinguishes **release baseline**, **qualification corpus**, and **research suites**. This distinction matters because some research targets intentionally map known limitations and may remain red without invalidating the qualified release baseline.
+PixSeal distinguishes **release baseline**, **qualification corpus**, and **research suites**. Some historical research targets deliberately map known v3 limits and can remain red without invalidating the qualified release baseline.
 
-## Build41 all-test result
+## Build43 qualification status
 
-The complete Build41 `make all-test` run executed **59 targets**.
+The Build43 private smartphone physical gate has been reproduced with the qualified **Go 1.25.1** toolchain:
 
 ```text
-Release baseline:      PASS
-Qualification corpus:  PASS
-Research suites:       ATTENTION (4 experimental targets failed)
-Overall:               FAIL (4 targets failed)
+controls=3/3
+A/front=1/1
+A/mild=1/1
+A/angle=1/1
+B/front=1/1
+Build43 physical gate: PASS
 ```
 
-The four red targets are historical research suites:
+`A/front` is the new Build43 recovery. `A/mild` remains the Build42 qualified-bank/list-decoder recovery; `A/angle` and `B/front` remain direct Build41 passes. B/mild/B-angle are informational rejects.
+
+The final complete Build43 qualification run was executed on 2026-09-23 from the final source package with **Go 1.25.1** selected by the repository and ImageMagick 7.1.2-18 available. The report executed **62 targets** and completed with:
 
 ```text
-geometry-test
-affine-test
-composition-test
-lattice-test
+Release baseline: PASS
+Qualification corpus: PASS
+Research suites: ATTENTION (4 experimental targets failed)
+Overall: FAIL (4 targets failed)
 ```
 
-They are not Build41 regressions. The current Format-v4 progression through Build41 remains green.
+The four remaining red targets are research-only diagnostics (`geometry-test`, `affine-test`, `composition-test`, and `lattice-test`). `perspective-test` passes. The release/qualification status is therefore green even though the aggregate research run retains `Overall: FAIL` to keep experimental limits visible.
 
-## Key Build41 qualification gates
+## Qualified toolchain gate
+
+All repository Makefile Go commands select **Go 1.25.1**. `make build` always rebuilds `dist/pixseal`, preventing a stale Go 1.26 binary from being silently reused. `make all-test` records both the host Go version and the selected qualified Go version in the report.
+
+```sh
+make toolchain-check
+make v4-build43-phone-physical-test
+make all-test ALL_TEST_REPORT=report_build_43.txt
+```
+
+Go 1.26+ is not qualified for Build43 JPEG physical recovery; see [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).
+
+## Key Build43 gates
 
 ```text
+toolchain-check                           Go 1.25.1
 version-check                              PASS
 vet                                        PASS
 release-unit                               PASS
 v3-freeze-check                            PASS
 v4-pilot-lock-check                        PASS
-corpus-manifest-check                      PASS
-v4-build34-projective-frame-corpus-test    PASS
-v4-build35-projective-api-test             PASS
-v4-build36-soft-channel-test               PASS
 v4-build37-scanner-registration-test       PASS
-v4-build38-phone-channel-test              PASS
-v4-build39-phone-registration-test         PASS
-v4-build40-phone-residual-test             PASS
 v4-build41-phone-basin-test                PASS
-v4-frame-test                              PASS
-v4-frame-corpus-test                       PASS
-perspective-test                           PASS
+v4-build42-phone-data-test                 PASS
+v4-build43-phone-side-pair-test            PASS
+v4-build43-phone-physical-test              PASS
 core-target-check                          PASS
 ```
-
-## Baseline robustness
-
-The Build41 report records `deep-test` as:
-
-```text
-66 passed
-0 failed
-0 timeouts
-33 skipped
-```
-
-The ~200 MP HQ source is intentionally skipped by bounded tests whose configured image budget is lower. A SKIP is not counted as a PASS.
-
-`extreme-test` also passes as a target. Its internal failures are expected because it deliberately maps the point at which transformations become unrecoverable.
 
 ## Historical research reds
 
@@ -70,15 +65,15 @@ The older v3 research geometry suite still exposes image/profile-dependent bound
 
 ### `affine-test`
 
-The current report has only two failures, both LQ `sheary8`; corresponding MQ cases pass.
+The final Build43 report keeps this research target red; its failures remain outside the release and qualification gates.
 
 ### `composition-test`
 
-The LQ composed anisotropic-scale + rotation case fails while the corresponding MQ case passes.
+The final Build43 report keeps this research target red; it remains a non-gating diagnostic of composed-transform limits.
 
 ### `lattice-test`
 
-Three LQ cases fail while all four MQ cases pass.
+The final Build43 report keeps this research target red; it remains a non-gating diagnostic of direct-lattice limits.
 
 These targets remain useful diagnostics. They should not be “fixed” indiscriminately while Format-v4 physical work remains the active research objective.
 
@@ -99,4 +94,4 @@ android/arm64
 ios/arm64
 ```
 
-All four pass in the Build41 qualification report.
+All four reusable-core targets remain part of the Build43 qualification harness; compilation uses Go 1.25.1.
