@@ -17,7 +17,6 @@ historical print-scan acquisitions
 private generated fixtures
 Format-v4 physical acquisitions
 Format-v4 smartphone acquisitions
-Build-specific ignored diagnostics such as `v4-phone private/build48-diagnostics/`
 ```
 
 The public source tree contains scripts and manifests needed to reproduce tests locally, not the acquisition bytes themselves.

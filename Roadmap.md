@@ -50,7 +50,7 @@ Do not reopen these areas without new evidence:
 - memorization of the private physical corpus.
 
 
-## Active: Build49
+## Active: Build46
 
 1. Inspect the single held-out-qualified Build43 candidate in `B/mild` without changing production quorums.
 2. Test that candidate alone only after freeze + held-out qualification, using the unchanged Build42 list decoder as diagnostic evidence.
@@ -62,17 +62,3 @@ Do not reopen these areas without new evidence:
 ### Build46 — qualified singleton handoff
 
 Build45 is complete as a diagnostic decomposition: B/mild and B/angle each retain exactly one held-out-qualified Build43 candidate, while the reference-assisted oracle authenticates both captures. Build46 keeps all production thresholds frozen and determines whether that singleton itself authenticates after qualification. If it does, the next geometry experiment should seek a second independent qualified basin; if it does not, oracle distance will decide whether the surviving basin needs precision/refinement work.
-
-
-### Build47 — frozen candidate bank observability
-
-Observe three deterministic Build47 proposal tiers without changing production: exact Build43 production, deeper cells on the same selected side pairs, then lower-ranked side pairs. B/mild remains primary; B/angle informational. Improvement in tier 2 points to cell-depth pruning; improvement only in tier 3 points to side-pair ranking; no improvement points to basin generation/refinement.
-
-### Build48 — proposal-only local projective refinement
-
-Use the corrected Build47 extended bank only as a proposal source. Select at most two seeds per side-pair rank using proposal score, run bounded eight-coordinate local refinement on proposal folds, freeze the refined bank, then evaluate held-out/full-pilot qualification. B/mild is primary: determine whether the 34.049 px all-pair basin can converge toward a few-pixel mapping and authenticate without weakening gates. B/angle remains informational.
-
-
-### Build49 — proposal-ranking observability
-
-Freeze the Build47 extended bank and measure public proposal-only observables/ranks for every candidate. Determine where the B/mild oracle-nearest candidate falls under raw proposal and under top 2/4/6/8 per-pair selection, and whether fold agreement/tile consistency/pair or cell scores rank it materially better. No key or oracle may participate in blind ranking.

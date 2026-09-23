@@ -16,9 +16,6 @@
 - [Smartphone Recovery](Smartphone-Recovery)
 - [Build45 Phone Failure Decomposition](Build45-Phone-Failure-Decomposition)
 - [Build46 Qualified Geometry Handoff](Build46-Qualified-Geometry-Handoff)
-- [Build47 Frozen Candidate Bank](Build47-Frozen-Candidate-Bank)
-- [Build48 Local Refinement](Build48-Local-Projective-Refinement)
-- [Build49 Proposal Ranking Observability](Build49-Proposal-Ranking-Observability)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)

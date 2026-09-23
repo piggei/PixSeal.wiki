@@ -1,6 +1,6 @@
 # Build45 Phone Failure Decomposition
 
-Build45 is a completed diagnostic checkpoint. Build44 remains the latest qualified smartphone milestone; Build49 is the current research snapshot.
+Build45 is a completed diagnostic checkpoint. Build44 remains the latest qualified smartphone milestone; Build46 is the current research snapshot.
 
 No production watermark or decoder rule changes in Build45. Format-v4, strength 48, the locked public pilot, data mapping, Hamming/ECC, whitening/HMAC, Build37 scanner recovery, Build42 data/list recovery, Build43 side-pair geometry and Build44 deterministic JPEG ingest are frozen while the remaining `B/mild` failure is decomposed.
 

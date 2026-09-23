@@ -85,12 +85,3 @@ Build44 makes JPEG ingest part of the PixSeal implementation contract through `i
 ### Build46 qualified-handoff boundary
 
 Build46 sits outside the production decoder. It observes already-qualified Build43 geometry and the fixed downstream quorum. A diagnostic single-candidate data/HMAC test is permitted only after freeze + held-out qualification. Optional reference geometry is comparison-only. Neither path is reachable from `v4-extract-phone`.
-
-### Build48 diagnostic separation
-
-Build48 reuses the Build47 extended proposal bank only in research tooling. At most two seeds per side-pair rank are selected by proposal score and refined using proposal folds. The complete refined bank is frozen before held-out/full-pilot evidence is read. HMAC is diagnostic only after qualification; SIFT/reference geometry is post-hoc only and remains outside the production dependency graph.
-
-
-### Build49 diagnostic separation
-
-Build49 does not move geometry. It computes only public/proposal-fold observables over a fixed extended bank. The CLI accepts no secret key. Held-out/full-pilot values are annotations after proposal ranks are frozen, and SIFT/reference error is computed later by the lab script only.

@@ -70,7 +70,3 @@ The goal is to bracket remaining sub-pixel registration uncertainty rather than 
 Build40 adds a strictly bounded smooth quadratic residual field on top of the global projective solution. It is fitted from proposal-only pilot controls, validated on held-out pilot tiles, and capped at six canonical pixels.
 
 Build41 retains this layer unchanged. In its original two smartphone milestone PASS cases the residual was attempted but **not applied**, because held-out evidence did not justify it. Build42/43 preserve the same residual fallback ordering.
-
-## Build48 local refinement research
-
-The corrected Build47 host result finds a materially closer B/mild basin only in side-pair rank 3 (`top+left`), but the candidate still fails held-out qualification. Build48 tests whether proposal-only local projective refinement can improve such independently selected lower-ranked basins before freeze. This is research-only and does not change the Build43 production pair count or 32-candidate cap.
