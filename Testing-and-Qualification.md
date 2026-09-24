@@ -1,11 +1,22 @@
-## Build64 production-candidate physical gate
+## Build64 qualified physical gate — PASS
 
 ```sh
 make v4-build64-phone-recovery-test
 make v4-build64-phone-physical-test
 ```
 
-Build64 is not qualified until the complete retained nine-photo matrix passes. Controls must exercise the fallback and reject; A/front, A/mild, A/angle and B/front must authenticate through their existing Build44 paths without reaching Build64; B/mild must authenticate exact `v4-b38-phone-b` through Build64; B/angle must exercise Build64 and remain rejected. Go 1.26.0 is required.
+The complete retained nine-photo matrix passes under Go 1.26.0. Controls front/mild/angle exercise the fallback and reject; A/front, A/mild, A/angle and B/front authenticate through their existing historical paths without reaching Build64; B/mild authenticates exact `v4-b38-phone-b` through Build64; B/angle exercises Build64 and remains rejected. Build64 supersedes Build44 as the qualified smartphone physical-recovery baseline.
+
+```text
+controls 3/3 reject
+A/front PASS (historical Build43 path; Build64 not attempted)
+A/mild PASS (historical path; Build64 not attempted)
+A/angle PASS (direct; Build64 not attempted)
+B/front PASS (direct; Build64 not attempted)
+B/mild PASS (Build64 deep recovery; bank 937 / qualified 935 / authenticated true)
+B/angle REJECT (Build64 bank 6198 / qualified 0 / authenticated false)
+Build64 qualified physical gate: PASS
+```
 
 ## Build63 private research gate
 
@@ -22,7 +33,7 @@ Build59 closed as `third-pair-qualified-gain` on the Go 1.26.0 host: B/mild 180 
 
 # Testing and Qualification
 
-## Build44 qualification status
+## Build44 historical qualification status
 
 Build44 closes the JPEG/toolchain reproducibility issue found during Build43. The repository now selects **Go 1.26.0** and routes JPEG input through PixSeal's deterministic `internal/jpeglegacy` decoder.
 
@@ -121,7 +132,7 @@ All four reusable-core targets remain part of the Build44 qualification harness;
 
 ## Build45 diagnostic targets
 
-Build45 does not add a new physical qualification gate. Build44 remains the latest qualified milestone. The following targets are research-only:
+Build45 does not add a new physical qualification gate. At this research checkpoint, Build44 was the latest qualified milestone. The following targets are research-only:
 
 ```bash
 make v4-build45-phone-diagnostic
@@ -134,7 +145,7 @@ The first uses only the unchanged production path. The second requires Python Op
 
 ## Build46 diagnostic target
 
-Build46 adds no release/physical qualification gate. Build44 remains the latest qualified milestone. The source regression is:
+Build46 adds no release/physical qualification gate. At this research checkpoint, Build44 was the latest qualified milestone. The source regression is:
 
 ```bash
 make v4-build46-phone-handoff-test
@@ -151,26 +162,26 @@ It completes blind Build41/43 diagnostics before any SIFT/reference geometry is 
 
 ## Build47 diagnostic target
 
-Build47 adds no release gate. Build44 remains the latest qualified milestone. Run `make v4-build47-phone-frozen-bank-test` for the source regression and `make v4-build47-phone-frozen-bank-diagnostic` for the private three-tier study: production, selected-pair depth, then all-pair extension. On the qualification host, B/mild remains 59.734 px oracle-nearest through selected-pair depth, then improves to 34.049 px only in the all-pair tier (`top+left`, pair rank 3, cell rank 0); that nearest candidate is not qualified. B/angle remains thousands of pixels from the oracle.
+Build47 adds no release gate. At this research checkpoint, Build44 was the latest qualified milestone. Run `make v4-build47-phone-frozen-bank-test` for the source regression and `make v4-build47-phone-frozen-bank-diagnostic` for the private three-tier study: production, selected-pair depth, then all-pair extension. On the qualification host, B/mild remains 59.734 px oracle-nearest through selected-pair depth, then improves to 34.049 px only in the all-pair tier (`top+left`, pair rank 3, cell rank 0); that nearest candidate is not qualified. B/angle remains thousands of pixels from the oracle.
 
 ## Build48 diagnostic target
 
-Build48 adds no release gate. Build44 remains the latest qualified milestone. Run `make v4-build48-phone-local-refine-test` for the source regression and `make v4-build48-phone-local-refine-diagnostic` for the private B/mild/B/angle study. Seed selection and local geometry refinement use proposal evidence only; all refined geometries are frozen before held-out qualification. The reference-assisted oracle is computed only after both blind JSON outputs exist.
+Build48 adds no release gate. At this research checkpoint, Build44 was the latest qualified milestone. Run `make v4-build48-phone-local-refine-test` for the source regression and `make v4-build48-phone-local-refine-diagnostic` for the private B/mild/B/angle study. Seed selection and local geometry refinement use proposal evidence only; all refined geometries are frozen before held-out qualification. The reference-assisted oracle is computed only after both blind JSON outputs exist.
 
 
 ## Build49 diagnostic target
 
-Build49 adds no release gate. Build44 remains the latest qualified milestone. Run `make v4-build49-phone-proposal-ranking-test` for source regressions and `make v4-build49-phone-proposal-ranking-diagnostic` for the private rank/seed-depth/correlation study. The blind Build49 CLI accepts no key and both blind JSON files are fixed before SIFT/reference geometry is created.
+Build49 adds no release gate. At this research checkpoint, Build44 was the latest qualified milestone. Run `make v4-build49-phone-proposal-ranking-test` for source regressions and `make v4-build49-phone-proposal-ranking-diagnostic` for the private rank/seed-depth/correlation study. The blind Build49 CLI accepts no key and both blind JSON files are fixed before SIFT/reference geometry is created.
 
 
 ## Build50 diagnostic target
 
-Build50 adds no release or qualification gate. Build44 remains the latest qualified milestone. Run `make v4-build50-phone-top4-refine-test` for source regressions and `make v4-build50-phone-top4-refine-diagnostic` for the private nested top2/top4 refinement study. Blind selection/refinement uses proposal evidence only; all refined geometries are frozen before held-out qualification, diagnostic HMAC is post-qualification only, and SIFT/reference geometry is created only after both blind outputs exist.
+Build50 adds no release or qualification gate. At this research checkpoint, Build44 was the latest qualified milestone. Run `make v4-build50-phone-top4-refine-test` for source regressions and `make v4-build50-phone-top4-refine-diagnostic` for the private nested top2/top4 refinement study. Blind selection/refinement uses proposal evidence only; all refined geometries are frozen before held-out qualification, diagnostic HMAC is post-qualification only, and SIFT/reference geometry is created only after both blind outputs exist.
 
 
 ## Build51 completed diagnostic
 
-Build51 adds no release or qualification gate. The qualification-host run classifies B/mild `optimizer-opportunity`: the target seed is 34.049 px, the ordinary refinement ends at 43.168 px, and stencil point `corner-2-x +2` improves proposal by +0.006966 while post-hoc oracle error improves by 1.607 px to 32.442 px. B/angle has no better-both point and remains `proposal-surface-misaligned`. Build44 remains the latest qualified milestone.
+Build51 adds no release or qualification gate. The qualification-host run classifies B/mild `optimizer-opportunity`: the target seed is 34.049 px, the ordinary refinement ends at 43.168 px, and stencil point `corner-2-x +2` improves proposal by +0.006966 while post-hoc oracle error improves by 1.607 px to 32.442 px. B/angle has no better-both point and remains `proposal-surface-misaligned`. At this research checkpoint, Build44 was the latest qualified milestone.
 
 ## Build52 completed diagnostic
 
@@ -206,11 +217,11 @@ The diagnostic evaluates all 16 independent +/-1 px siblings from each frozen Bu
 
 ## Build55 qualified research result
 
-The Go 1.26.0 Build55 host diagnostic closes B/mild as `sibling-qualified-gain`: target candidate 10 retains 91 proposal-improving siblings, the best qualified sibling improves post-hoc oracle error `30.539 -> 29.778 px` while proposal improves `0.257772 -> 0.266832`, and HMAC remains false. B/angle remains `sibling-not-triggered`. Complete-bank counts are 93 frozen / 76 qualified / 0 authenticated siblings on B/mild and 106 / 0 / 0 on B/angle. Build44 remains the production qualification baseline.
+The Go 1.26.0 Build55 host diagnostic closes B/mild as `sibling-qualified-gain`: target candidate 10 retains 91 proposal-improving siblings, the best qualified sibling improves post-hoc oracle error `30.539 -> 29.778 px` while proposal improves `0.257772 -> 0.266832`, and HMAC remains false. B/angle remains `sibling-not-triggered`. Complete-bank counts are 93 frozen / 76 qualified / 0 authenticated siblings on B/mild and 106 / 0 / 0 on B/angle. At this research checkpoint, Build44 was the production qualification baseline.
 
 ## Build56 qualified research result
 
-The qualification-host Build56 diagnostic closes B/mild as `sibling-pair-qualified-gain`: target candidate 10 retains 65 second-pair states and the best qualified state improves post-hoc oracle error `29.778 -> 28.514 px` while proposal rises `0.266832 -> 0.273793`; HMAC remains false. Complete-bank counts are 68 / 51 / 0 frozen-qualified-authenticated second-pair states on B/mild and 176 / 0 / 0 on B/angle. The B/angle target remains `sibling-pair-not-triggered`. Build44 remains the production qualification baseline.
+The qualification-host Build56 diagnostic closes B/mild as `sibling-pair-qualified-gain`: target candidate 10 retains 65 second-pair states and the best qualified state improves post-hoc oracle error `29.778 -> 28.514 px` while proposal rises `0.266832 -> 0.273793`; HMAC remains false. Complete-bank counts are 68 / 51 / 0 frozen-qualified-authenticated second-pair states on B/mild and 176 / 0 / 0 on B/angle. The B/angle target remains `sibling-pair-not-triggered`. At this research checkpoint, Build44 was the production qualification baseline.
 
 ## Build57 research gate
 

@@ -1,6 +1,6 @@
 # Build58 — Second-Pair Continuation Sibling Stencil
 
-Build58 is a **research-only optimizer diagnostic**. Build44 remains the latest qualified production milestone. No production path changes.
+Build58 is a **research-only optimizer diagnostic**. At this research checkpoint, Build44 was the latest qualified production milestone. No production path changes.
 
 ## Evidence entering Build58
 

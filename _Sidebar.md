@@ -33,7 +33,7 @@
 - [Build61 — Post-Third-Pair Sibling Stencil](Build61-Third-Pair-Sibling-Stencil)
 - [Build62 — Fourth-Pair Escape](Build62-Fourth-Pair-Escape)
 - [Build63 — Fourth-Pair Continuation](Build63-Fourth-Pair-Continuation)
-- [Build64 — Deep Recovery Candidate](Build64-Deep-Recovery-Production-Candidate)
+- [Build64 — Deep Recovery Qualified Baseline](Build64-Deep-Recovery-Qualified-Baseline)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)

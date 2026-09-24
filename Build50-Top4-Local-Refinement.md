@@ -1,6 +1,6 @@
 # Build50 Top-4 Local Refinement
 
-Build50 is a completed diagnostic checkpoint. **Build44 remains the latest qualified milestone; Build55 is the current research snapshot.** Production Build43/42 behavior is unchanged.
+Build50 is a completed diagnostic checkpoint. **At that checkpoint, Build44 was the latest qualified milestone; Build55 was the active research snapshot at that checkpoint.** Production Build43/42 behavior is unchanged.
 
 ## Evidence entering Build50
 

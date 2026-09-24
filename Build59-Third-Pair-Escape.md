@@ -1,6 +1,6 @@
 # Build59 — Third Pair Escape
 
-Build59 is a completed research-only host study. Build44 remains the latest qualified production milestone.
+Build59 is a completed research-only host study. At this research checkpoint, Build44 was the latest qualified production milestone.
 
 The qualified Build58 host artifact closes B/mild as `second-pair-sibling-qualified-gain`: the complete B/mild bank contains 275 sibling states, 271 qualified and 0 authenticated. Target candidate 10 improves from its exact Build57 parent at 26.968 px to a qualified Build58 sibling at 26.149 px while proposal rises from 0.276536 to 0.285435. B/angle contains 542 sibling states, 0 qualified and 0 authenticated.
 

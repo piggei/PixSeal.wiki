@@ -1,4 +1,4 @@
-> Current development snapshot: **v0.3.0-build64** production candidate. Latest qualified production milestone: **v0.3.0-build44**.
+> Current development snapshot: **v0.3.0-build64**. Latest qualified production milestone: **v0.3.0-build64**.
 
 # PixSeal
 
@@ -25,13 +25,13 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
 - **Scanner path:** blind physical scanner recovery is qualified
-- **Smartphone path:** Build43 adds proposal-only side-pair recovery for `A/front`; Build44 freezes JPEG rasterization inside PixSeal and qualifies the same strength-48 matrix on Go 1.26.0: `A/front`, `A/mild`, `A/angle` and `B/front` authenticate while all three controls reject
+- **Smartphone path:** Build64 is the qualified Go 1.26.0 baseline. It preserves the Build44-qualified `A/front`, `A/mild`, `A/angle` and `B/front` paths, adds authenticated `B/mild` deep recovery, keeps all three controls rejected, and keeps `B/angle` rejected.
 
-Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fallback only after Build41 rejects. Build44 does not retune that algorithm: it introduces project-controlled deterministic JPEG ingest and promotes Go 1.26.0 after the unchanged physical matrix passes. `A/front` authenticates through Build43, `A/mild` through the existing Build42 data-list path, and `A/angle` plus `B/front` through the existing direct Build41 path. `B/mild` and `B/angle` remain informational rejects.
+Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fallback only after Build41 rejects. Build44 does not retune that algorithm: it introduces project-controlled deterministic JPEG ingest and promotes Go 1.26.0 after the historical matrix passes. Build64 preserves those paths and adds the qualified deep fallback: `A/front` authenticates through Build43, `A/mild` through the existing Build42 data-list path, `A/angle` plus `B/front` through the existing direct Build41 path, `B/mild` through Build64, and `B/angle` remains rejected.
 
 Build43 final qualification completed on 2026-09-23 with **62 all-test targets**: release baseline PASS, qualification corpus PASS, and four intentionally visible research-only reds. Build44 then closed the Go 1.26 JPEG reproducibility issue: both deterministic JPEG tests and the complete private smartphone physical gate pass under Go 1.26.0.
 
-Build63 is closed as `fourth-pair-continuation-recovery`: B/mild freezes 937 continuation states, 935 qualify and exactly one authenticates; the HMAC-positive state has proposal 0.302815, validation 0.240486 and post-hoc oracle error 28.868 px. B/angle freezes 6198 states with 0 qualified/authenticated. **Build64 is now the active production candidate**: it preserves all Build44 paths first and adds the exact Build63-derived deep bank only as a final fallback. Build44 remains the latest qualified milestone until the complete Build64 physical matrix passes.
+Build63 is closed as `fourth-pair-continuation-recovery`: B/mild freezes 937 continuation states, 935 qualify and exactly one authenticates; the HMAC-positive state has proposal 0.302815, validation 0.240486 and post-hoc oracle error 28.868 px. B/angle freezes 6198 states with 0 qualified/authenticated. **Build64 is now the qualified production baseline**: the complete nine-photo gate passed under Go 1.26.0, preserving every historical Build44 PASS path, authenticating B/mild through the deep fallback and keeping B/angle plus all controls rejected.
 
 ## Core design rule
 

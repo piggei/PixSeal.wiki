@@ -1,6 +1,6 @@
 # Build46 Qualified Geometry Handoff
 
-Build55 is the current **research snapshot**. Build44 remains the latest qualified smartphone milestone.
+Build55 was the active research snapshot at that checkpoint. At this research checkpoint, Build44 was the latest qualified smartphone milestone.
 
 Build46 changes no production decoder rule. It studies the exact state exposed by the Build45 qualification-host run: both remaining marked-B failures freeze many Build43 candidates, but only one candidate per image survives held-out qualification.
 

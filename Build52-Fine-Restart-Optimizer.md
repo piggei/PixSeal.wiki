@@ -1,6 +1,6 @@
 # Build52 Fine Restart Optimizer
 
-Build55 is the current **research snapshot**. **Build44 remains the latest qualified milestone.** It changes no production decoder behavior.
+Build55 was the active research snapshot at that checkpoint. **At this research checkpoint, Build44 was the latest qualified milestone.** It changes no production decoder behavior.
 
 ## Why Build52 exists
 

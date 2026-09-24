@@ -1,1 +1,1 @@
-PixSeal · current development snapshot `v0.3.0-build64` · stable release baseline `v0.2.0` · Build44 qualification: deterministic JPEG ingest + Go 1.26.0 physical matrix PASS · source-available for noncommercial use under PolyForm Noncommercial 1.0.0.
+PixSeal · current development snapshot `v0.3.0-build64` · stable release baseline `v0.2.0` · Build64 qualification: Go 1.26.0 nine-photo smartphone physical matrix PASS · source-available for noncommercial use under PolyForm Noncommercial 1.0.0.

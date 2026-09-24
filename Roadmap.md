@@ -1,18 +1,17 @@
-## Current — Build64
+## Current — after Build64 qualification
 
-Qualify the Build64 deep-recovery production candidate on the complete retained nine-photo corpus. Build63 is closed as `fourth-pair-continuation-recovery`: B/mild 937/935/1 frozen-qualified-authenticated, B/angle 6198/0/0. Build64 must preserve every existing Build44 PASS without invoking the fallback, recover B/mild through the new fallback, and keep all controls plus B/angle rejected. Build44 remains the production baseline until that matrix passes.
+Build64 is the qualified smartphone physical-recovery baseline. The complete retained nine-photo gate passed under Go 1.26.0: all historical Build44 PASS paths remain unchanged, B/mild authenticates through the deep fallback, and all controls plus B/angle remain rejected. New physical-channel experiments should start from this frozen baseline rather than retuning the qualified path.
 
 # Roadmap
 
 PixSeal development follows qualification evidence rather than a fixed feature checklist.
 
-## Current priorities after Build44
+## Current priorities after Build64
 
 ### Broaden blind smartphone robustness
 
-Build43 closes `A/front` while preserving the qualified A/mild/A-angle/B-front paths and all three control rejections. The remaining marked research cases are:
+Build43 closes `A/front` while preserving the qualified A/mild/A-angle/B-front paths and all three control rejections. Build64 closes retained `B/mild` with authenticated deep recovery. The remaining marked smartphone research case is:
 
-- `B/mild`;
 - `B/angle`.
 
 Future geometry work must preserve:
@@ -54,9 +53,9 @@ Do not reopen these areas without new evidence:
 - memorization of the private physical corpus.
 
 
-## Current Build64 question
+## Build64 qualification — completed
 
-Can the blind recovery demonstrated by Build63 be promoted as a final production fallback without regressing the qualified matrix? Build64 must leave the existing Build41/43, Build42 and residual paths first and unchanged; freeze the complete deep geometry bank before qualification/HMAC; recover B/mild exactly; keep B/angle and all controls rejected; and preserve every existing A/front/A/mild/A/angle/B/front PASS without invoking the new fallback. See [[Build64 Deep Recovery Candidate|Build64-Deep-Recovery-Production-Candidate]].
+The Build63 blind recovery has been promoted as the final additive Build64 fallback without regressing the historical matrix. The complete nine-photo gate passed: controls reject; A/front/A/mild/A/angle/B/front preserve their previous authenticated paths; B/mild authenticates through Build64; and B/angle remains rejected. See [[Build64 Deep Recovery Qualified Baseline|Build64-Deep-Recovery-Qualified-Baseline]].
 
 ## Historical: Build58
 
@@ -66,7 +65,7 @@ Can the blind recovery demonstrated by Build63 be promoted as a final production
 4. Continue **every retained Build56 second-pair state** with the established bounded 1 px proposal-only coordinate descent for at most eight passes.
 5. Retain every accepted proposal-improving intermediate rather than privileging the endpoint.
 6. Freeze the complete B/mild+B/angle second-pair + continuation bank before held-out/full-pilot qualification; keep HMAC downstream and SIFT/reference oracle post-hoc.
-7. Use B/mild as the primary gate and B/angle as informational. Do not promote any Build58 result directly; a production candidate must separately re-pass the full Build44 physical gate.
+7. Use B/mild as the primary historical research gate and B/angle as informational. At that checkpoint, any promoted production candidate still had to re-pass the full Build44-derived physical gate; Build64 later did so successfully.
 
 
 ### Build46 — qualified singleton handoff

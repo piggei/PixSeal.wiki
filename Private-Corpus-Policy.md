@@ -97,6 +97,6 @@ Build61 private outputs belong under `v4-phone private/build61-diagnostics/` and
 
 Build62 private outputs belong under `v4-phone private/build62-diagnostics/` and must never be packaged with public source releases.
 
-## Build64 private candidate matrix
+## Build64 private qualified matrix
 
-Build64 reuses the complete retained Build38 nine-photo corpus. Candidate-gate logs and `build64-phone-matrix.tsv/.md` belong under `v4-phone private/build64-diagnostics/` and must not be included in source or release archives.
+Build64 reuses the complete retained Build38 nine-photo corpus. Qualification-gate logs and `build64-phone-matrix.tsv/.md` belong under `v4-phone private/build64-diagnostics/` and must not be included in source or release archives. The gate passed and promoted Build64 to the qualified smartphone baseline.

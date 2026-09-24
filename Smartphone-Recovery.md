@@ -1,8 +1,8 @@
-## Build64 production-candidate status
+## Build64 qualified production status
 
-Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix must pass before Build64 can replace Build44.
+Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix passed under Go 1.26.0, so Build64 now replaces Build44 as the qualified smartphone baseline.
 
-See [Build64 — Deep Recovery Production Candidate](Build64-Deep-Recovery-Production-Candidate).
+See [Build64 — Deep Recovery Qualified Baseline](Build64-Deep-Recovery-Qualified-Baseline).
 
 ## Build63 research status
 
@@ -127,7 +127,7 @@ Build44 commands select the qualified Go 1.26.0 toolchain through the Makefile. 
 
 ## Build45 research snapshot
 
-Build44 remains the qualified smartphone baseline. Build45 targets `B/mild` diagnostically before any new production tuning. `make v4-build45-phone-diagnostic` records Build41 state, all six Build43 side-pair scores, frozen/qualified counts, Build42 list activity and HMAC outcome. `make v4-build45-phone-oracle-diagnostic` is lab-only and may use SIFT/reference geometry solely to isolate channel capacity. The preliminary oracle authenticates both B/mild and B/angle, so strength/ECC/HMAC are not reopened. See [[Build45 Phone Failure Decomposition|Build45-Phone-Failure-Decomposition]].
+At this research checkpoint, Build44 was the qualified smartphone baseline. Build45 targets `B/mild` diagnostically before any new production tuning. `make v4-build45-phone-diagnostic` records Build41 state, all six Build43 side-pair scores, frozen/qualified counts, Build42 list activity and HMAC outcome. `make v4-build45-phone-oracle-diagnostic` is lab-only and may use SIFT/reference geometry solely to isolate channel capacity. The preliminary oracle authenticates both B/mild and B/angle, so strength/ECC/HMAC are not reopened. See [[Build45 Phone Failure Decomposition|Build45-Phone-Failure-Decomposition]].
 
 
 ## Build46 research snapshot
@@ -155,7 +155,7 @@ Build51 closes B/mild as `optimizer-opportunity`. On the 34.049 px target seed, 
 
 ## Build52 research result
 
-The qualified Go 1.26.0 host closes Build52. B/mild is `optimizer-partial-gain`: the 34.049 px seed has a retained best-oracle state at 31.747 px and a retained held-out-qualified state at 32.442 px, but no state authenticates. B/angle is `optimizer-no-gain`. Build44 remains the latest qualified milestone. See [[Build52 Fine Restart Optimizer|Build52-Fine-Restart-Optimizer]].
+The qualified Go 1.26.0 host closes Build52. B/mild is `optimizer-partial-gain`: the 34.049 px seed has a retained best-oracle state at 31.747 px and a retained held-out-qualified state at 32.442 px, but no state authenticates. B/angle is `optimizer-no-gain`. At this research checkpoint, Build44 was the latest qualified milestone. See [[Build52 Fine Restart Optimizer|Build52-Fine-Restart-Optimizer]].
 
 ## Build53 research result
 
@@ -179,7 +179,7 @@ The qualified Go 1.26.0 host result confirms that coordinate order still hides u
 
 A post-hoc design probe around the exact 29.778 px Build55 sibling finds no proposal-improving independent +/-1 px single-coordinate move, so it is coordinate-local under the Build55 stencil. The same frozen state nevertheless exposes five proposal-improving coupled +/-1 px two-coordinate moves; one retained probe state reaches about 28.514 px while remaining qualified, with HMAC still false.
 
-Build56 turns that observation into a generic blind diagnostic. Every frozen Build55 sibling is first tested against all 16 independent +/-1 px moves using proposal only. Only proposal-local siblings receive the 112-combination coupled pair stencil, retaining at most eight states by proposal. The full bank is frozen before qualification/HMAC and reference geometry remains post-hoc. Build44 remains the latest qualified production milestone.
+Build56 turns that observation into a generic blind diagnostic. Every frozen Build55 sibling is first tested against all 16 independent +/-1 px moves using proposal only. Only proposal-local siblings receive the 112-combination coupled pair stencil, retaining at most eight states by proposal. The full bank is frozen before qualification/HMAC and reference geometry remains post-hoc. At this research checkpoint, Build44 was the latest qualified production milestone.
 
 ## Build56 qualified result
 
@@ -187,10 +187,10 @@ The qualification-host Build56 artifact confirms `sibling-pair-qualified-gain` o
 
 ## Build57 — continuation after the second pair escape
 
-Build57 does not select the 28.514 px B/mild state using oracle or qualification. It reproduces the complete Build56 blind bank and continues **every retained second-pair state** with bounded 1 px proposal-only coordinate descent for at most eight passes, retaining every accepted intermediate. The complete continuation bank is frozen before held-out/full-pilot qualification and diagnostic HMAC; SIFT/reference geometry remains post-hoc. Build44 remains the latest qualified production milestone.
+Build57 does not select the 28.514 px B/mild state using oracle or qualification. It reproduces the complete Build56 blind bank and continues **every retained second-pair state** with bounded 1 px proposal-only coordinate descent for at most eight passes, retaining every accepted intermediate. The complete continuation bank is frozen before held-out/full-pilot qualification and diagnostic HMAC; SIFT/reference geometry remains post-hoc. At this research checkpoint, Build44 was the latest qualified production milestone.
 
 
 
 ## Build58 — sibling stencil after second-pair continuation
 
-The qualified Build57 host artifact improves B/mild further to a 26.968 px qualified intermediate but still produces no HMAC. Build58 does not select that state. It evaluates all 16 independent +/-1 px coordinate siblings from every retained Build57 continuation state against the identical parent, freezes the complete bank, and only then applies qualification/HMAC. SIFT/reference geometry remains post-hoc. Build44 remains the latest qualified production milestone.
+The qualified Build57 host artifact improves B/mild further to a 26.968 px qualified intermediate but still produces no HMAC. Build58 does not select that state. It evaluates all 16 independent +/-1 px coordinate siblings from every retained Build57 continuation state against the identical parent, freezes the complete bank, and only then applies qualification/HMAC. SIFT/reference geometry remains post-hoc. At this research checkpoint, Build44 was the latest qualified production milestone.

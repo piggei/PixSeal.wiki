@@ -1,6 +1,6 @@
 # Build51 Local Proposal Surface
 
-Build51 is a **completed research checkpoint**. **Build44 remains the latest qualified milestone.** Production Build43/42 behavior is unchanged.
+Build51 is a **completed research checkpoint**. **At this research checkpoint, Build44 was the latest qualified milestone.** Production Build43/42 behavior is unchanged.
 
 ## Evidence entering Build51
 

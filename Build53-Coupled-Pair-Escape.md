@@ -1,6 +1,6 @@
 # Build53 Coupled Pair Escape
 
-Build53 is a completed **research checkpoint**. **Build44 remains the latest qualified milestone.** It changes no production decoder behavior.
+Build53 is a completed **research checkpoint**. **At this research checkpoint, Build44 was the latest qualified milestone.** It changes no production decoder behavior.
 
 ## Why Build53 exists
 

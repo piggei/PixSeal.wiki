@@ -1,6 +1,6 @@
 # Build54 Post-Pair Continuation
 
-Build54 is a completed **research-only optimizer diagnostic**. **Build44 remains the latest qualified milestone.** It changed no production decoder behavior.
+Build54 is a completed **research-only optimizer diagnostic**. **At this research checkpoint, Build44 was the latest qualified milestone.** It changed no production decoder behavior.
 
 ## Why Build54 exists
 

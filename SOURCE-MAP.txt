@@ -43,7 +43,7 @@ Smartphone Recovery
   - docs/V4_BUILD61_THIRD_PAIR_SIBLING_STENCIL.md
   - docs/V4_BUILD62_FOURTH_PAIR_ESCAPE.md
   - docs/V4_BUILD63_FOURTH_PAIR_CONTINUATION.md
-  - docs/V4_BUILD64_PHONE_RECOVERY_CANDIDATE.md
+  - docs/V4_BUILD64_PHONE_RECOVERY_QUALIFIED.md
 
 Testing and Qualification
   - docs/RESULTS.md
@@ -157,6 +157,21 @@ Build60 post-third-pair continuation
 Build61 post-third-pair sibling stencil
   source: docs/V4_BUILD61_THIRD_PAIR_SIBLING_STENCIL.md
   wiki:   Build61-Third-Pair-Sibling-Stencil.md
-  evidence: qualified-host Build60 result; Build61 host qualification pending
+  evidence: qualified-host Build61 result; B/mild third-pair-sibling-qualified-gain at 24.614 px, HMAC false; B/angle 0/1902 qualified
 
-Build62-Fourth-Pair-Escape.md -> docs/V4_BUILD62_FOURTH_PAIR_ESCAPE.md
+
+
+Build62 fourth pair escape
+  source: docs/V4_BUILD62_FOURTH_PAIR_ESCAPE.md
+  wiki:   Build62-Fourth-Pair-Escape.md
+  evidence: qualified-host Build62 result; B/mild fourth-pair-qualified-gain at 24.056 px, HMAC false; B/angle 0/3746 qualified
+
+Build63 fourth-pair continuation
+  source: docs/V4_BUILD63_FOURTH_PAIR_CONTINUATION.md
+  wiki:   Build63-Fourth-Pair-Continuation.md
+  evidence: qualified-host Build63 result; B/mild 937 states / 935 qualified / 1 HMAC authenticated; B/angle 6198 / 0 / 0
+
+Build64 qualified deep recovery baseline
+  source: docs/V4_BUILD64_PHONE_RECOVERY_QUALIFIED.md
+  wiki:   Build64-Deep-Recovery-Qualified-Baseline.md
+  evidence: complete retained nine-photo Go 1.26.0 physical matrix PASS; B/mild authenticates through Build64; B/angle and all controls reject

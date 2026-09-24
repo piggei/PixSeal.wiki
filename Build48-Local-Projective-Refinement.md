@@ -1,6 +1,6 @@
 # Format-v4 Build48 — proposal-only local projective refinement
 
-Build48 is a completed research checkpoint. **Build44 remains the latest qualified production milestone.** Production Build43/42 behavior is unchanged.
+Build48 is a completed research checkpoint. **At this research checkpoint, Build44 was the latest qualified production milestone.** Production Build43/42 behavior is unchanged.
 
 ## Evidence entering Build48
 
