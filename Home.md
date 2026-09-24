@@ -1,4 +1,4 @@
-> Current research snapshot: **v0.3.0-build60**. Latest qualified production milestone: **v0.3.0-build44**.
+> Current development snapshot: **v0.3.0-build64** production candidate. Latest qualified production milestone: **v0.3.0-build44**.
 
 # PixSeal
 
@@ -20,7 +20,7 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 ## Current project status
 
-- **Current development snapshot:** `v0.3.0-build60`
+- **Current development snapshot:** `v0.3.0-build64`
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
@@ -31,7 +31,7 @@ Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fall
 
 Build43 final qualification completed on 2026-09-23 with **62 all-test targets**: release baseline PASS, qualification corpus PASS, and four intentionally visible research-only reds. Build44 then closed the Go 1.26 JPEG reproducibility issue: both deterministic JPEG tests and the complete private smartphone physical gate pass under Go 1.26.0.
 
-Build60 is now the active research snapshot while **Build44 remains the latest qualified milestone**. Build59 is closed on the qualification host as `third-pair-qualified-gain`: B/mild freezes 180 third-pair states, 175 qualified and 0 authenticated; target candidate 10 reaches 25.407 px from its exact 27.071 px Build58 sibling parent while proposal also improves. B/angle target candidate 18 remains `third-pair-not-triggered`; its complete Build59 bank contains 914 third-pair states and none qualifies. Build60 now continues every frozen Build59 third-pair state with bounded proposal-only 1 px coordinate descent, retaining every accepted intermediate. Qualification/HMAC remain downstream and SIFT/reference geometry remains post-hoc.
+Build63 is closed as `fourth-pair-continuation-recovery`: B/mild freezes 937 continuation states, 935 qualify and exactly one authenticates; the HMAC-positive state has proposal 0.302815, validation 0.240486 and post-hoc oracle error 28.868 px. B/angle freezes 6198 states with 0 qualified/authenticated. **Build64 is now the active production candidate**: it preserves all Build44 paths first and adds the exact Build63-derived deep bank only as a final fallback. Build44 remains the latest qualified milestone until the complete Build64 physical matrix passes.
 
 ## Core design rule
 

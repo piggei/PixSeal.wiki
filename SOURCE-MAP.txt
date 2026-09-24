@@ -34,6 +34,16 @@ Smartphone Recovery
   - docs/V4_BUILD52_FINE_RESTART.md
   - docs/V4_BUILD53_PAIR_ESCAPE.md
   - docs/V4_BUILD54_PAIR_CONTINUATION.md
+  - docs/V4_BUILD55_SIBLING_STENCIL.md
+  - docs/V4_BUILD56_SIBLING_PAIR_ESCAPE.md
+  - docs/V4_BUILD57_SECOND_PAIR_CONTINUATION.md
+  - docs/V4_BUILD58_SECOND_PAIR_SIBLING_STENCIL.md
+  - docs/V4_BUILD59_THIRD_PAIR_ESCAPE.md
+  - docs/V4_BUILD60_THIRD_PAIR_CONTINUATION.md
+  - docs/V4_BUILD61_THIRD_PAIR_SIBLING_STENCIL.md
+  - docs/V4_BUILD62_FOURTH_PAIR_ESCAPE.md
+  - docs/V4_BUILD63_FOURTH_PAIR_CONTINUATION.md
+  - docs/V4_BUILD64_PHONE_RECOVERY_CANDIDATE.md
 
 Testing and Qualification
   - docs/RESULTS.md
@@ -142,4 +152,11 @@ Build59 third pair escape
 Build60 post-third-pair continuation
   source: docs/V4_BUILD60_THIRD_PAIR_CONTINUATION.md
   wiki:   Build60-Third-Pair-Continuation.md
-  evidence: qualified-host Build59 result; Build60 host qualification pending
+  evidence: qualified-host Build60 result; B/mild third-pair-continuation-qualified-gain at 25.150 px, HMAC false; B/angle full bank 2/1467 qualified, 0 HMAC
+
+Build61 post-third-pair sibling stencil
+  source: docs/V4_BUILD61_THIRD_PAIR_SIBLING_STENCIL.md
+  wiki:   Build61-Third-Pair-Sibling-Stencil.md
+  evidence: qualified-host Build60 result; Build61 host qualification pending
+
+Build62-Fourth-Pair-Escape.md -> docs/V4_BUILD62_FOURTH_PAIR_ESCAPE.md

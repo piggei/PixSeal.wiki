@@ -1,3 +1,15 @@
+## Build64 — deep phone recovery production candidate
+
+Build63 produced the first blind HMAC-authenticated B/mild state: 937 final continuation states, 935 qualified and one authenticated; B/angle produced 6198 states with none qualified. Build64 stops the optimizer-only diagnostic expansion and promotes the exact Build63-derived search family only as an additive final fallback. Build44 remains qualified until the complete Build64 physical matrix passes.
+
+## Build63 — post-fourth-pair continuation
+
+Build62 closes B/mild as `fourth-pair-qualified-gain`: 492 fourth-pair states, 491 qualified, 0 HMAC; the best qualified target state reaches 24.056 px from its exact 25.641 px parent. B/angle freezes 3746 fourth-pair states with 0 qualified and 0 HMAC. Build63 reproduces the full Build62 bank and continues every retained fourth-pair state with bounded 1px proposal-only coordinate descent while preserving all accepted intermediates. Qualification, HMAC and oracle remain after the complete geometry freeze. Build44 remains the production baseline.
+
+## Build61 — post-third-pair continuation sibling stencil
+
+Build60 closes B/mild as `third-pair-continuation-qualified-gain`: 406 continuation states, 397 qualified, 0 HMAC, best qualified 25.150 px. B/angle target remains not triggered, but 2/1467 non-target continuation states pass qualification around 5665 px and remain unauthenticated. Build61 reproduces the full Build60 bank and evaluates every independent +/-1 px sibling from every continuation state against the identical parent, with complete freeze before qualification/HMAC and explicit whole-bank leakage reporting. Build44 remains the production baseline.
+
 ## Build60 — post-third-pair continuation
 
 Build59 closes B/mild as `third-pair-qualified-gain`: 180 third-pair states, 175 qualified, 0 HMAC; target candidate 10 reaches 25.407 px from its exact 27.071 px Build58 sibling parent. B/angle target remains not triggered and its full third-pair bank contains no qualified state. Build60 reproduces the complete Build59 blind bank and continues every retained third-pair state with bounded 1 px proposal-only coordinate descent, retaining every accepted intermediate before qualification/HMAC. Build44 remains the production baseline.

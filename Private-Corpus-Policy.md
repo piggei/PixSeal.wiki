@@ -92,3 +92,11 @@ Build58 outputs under `v4-phone private/build58-diagnostics/` remain private. Bo
 Build59 private outputs belong under `v4-phone private/build59-diagnostics/` and must never be packaged with public source releases.
 
 Build60 private outputs belong under `v4-phone private/build60-diagnostics/` and must never be packaged with public source releases.
+
+Build61 private outputs belong under `v4-phone private/build61-diagnostics/` and must never be packaged with public source releases.
+
+Build62 private outputs belong under `v4-phone private/build62-diagnostics/` and must never be packaged with public source releases.
+
+## Build64 private candidate matrix
+
+Build64 reuses the complete retained Build38 nine-photo corpus. Candidate-gate logs and `build64-phone-matrix.tsv/.md` belong under `v4-phone private/build64-diagnostics/` and must not be included in source or release archives.

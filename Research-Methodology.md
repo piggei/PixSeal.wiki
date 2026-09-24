@@ -103,3 +103,18 @@ Build53 uses: corrected Build47 extended proposals -> unchanged raw-proposal top
 Build59 preserves the established freeze barrier: all one-coordinate locality probes and coupled pair generation/ranking are proposal-only; qualification, HMAC and oracle are post-freeze annotations.
 
 Build60 preserves the established freeze barrier: every third-pair continuation is generated, accepted and retained using proposal only; qualification, HMAC and oracle remain post-freeze annotations.
+
+
+Build61 preserves the established freeze barrier: every post-third-pair sibling is generated and retained using proposal only from an identical frozen Build60 continuation parent; qualification, HMAC and oracle remain post-freeze annotations. Because Build60 first produced two non-target B/angle qualified continuation states, Build61 additionally treats whole-bank qualification rate as a control against search-expansion leakage.
+
+## Build62 ordering
+
+Build62 uses: complete frozen Build61 sibling bank -> proposal-only +/-1 px locality probe -> only for proposal-local siblings, bounded coupled two-coordinate +/-1 px fourth-pair escape -> proposal-only retention -> freeze complete B/mild+B/angle bank -> held-out/full-pilot qualification -> diagnostic HMAC only for qualified states -> SIFT/reference oracle post-hoc.
+
+## Build63 ordering and recovery result
+
+Build63 uses: complete frozen Build62 fourth-pair bank -> proposal-only 1 px coordinate-descent continuation from every retained fourth-pair state -> retain every accepted intermediate -> freeze the complete B/mild+B/angle continuation bank -> held-out/full-pilot qualification -> diagnostic HMAC only for qualified states -> SIFT/reference oracle post-hoc. The qualified host run produced the first authenticated B/mild recovery: 937 continuation states, 935 qualified, 1 HMAC-positive. B/angle remained 0/6198 qualified/HMAC. The HMAC-positive state was not the oracle-minimum state, reinforcing that oracle error is measurement only and never a selector.
+
+## Build64 promotion ordering
+
+Build64 is not another oracle-driven optimizer step. It preserves all qualified Build44 smartphone paths first. Only after those paths fail does the final fallback regenerate the bounded Build63-derived bank using public structure/proposal evidence only. The complete bank is frozen before any qualification or key-dependent work. Held-out/full-pilot qualification creates the eligible decode subset; the unchanged list decoder/HMAC is then attempted in deterministic bank order. A Build64 production promotion requires the full nine-photo physical matrix: controls reject, all previously required Build44 passes remain authenticated without invoking Build64, B/mild authenticates through Build64, and B/angle remains rejected. Until that gate passes, Build44 remains the qualified baseline.

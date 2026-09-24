@@ -1,6 +1,6 @@
-## Current — Build60
+## Current — Build64
 
-Run the post-third-pair continuation study on the qualified Go 1.26.0 host. Build59 is closed as `third-pair-qualified-gain` with a best qualified B/mild target state at 25.407 px and no HMAC. Build60 is optimizer-only: reproduce the complete Build59 blind bank and continue every retained third-pair state with bounded proposal-only 1 px coordinate descent, retaining every accepted intermediate. Build44 remains the production baseline.
+Qualify the Build64 deep-recovery production candidate on the complete retained nine-photo corpus. Build63 is closed as `fourth-pair-continuation-recovery`: B/mild 937/935/1 frozen-qualified-authenticated, B/angle 6198/0/0. Build64 must preserve every existing Build44 PASS without invoking the fallback, recover B/mild through the new fallback, and keep all controls plus B/angle rejected. Build44 remains the production baseline until that matrix passes.
 
 # Roadmap
 
@@ -54,9 +54,9 @@ Do not reopen these areas without new evidence:
 - memorization of the private physical corpus.
 
 
-## Current Build60 question
+## Current Build64 question
 
-Build59 has crossed a third proposal-local barrier without changing the score. Build60 asks whether ordinary 1 px proposal ascent after **every** retained third-pair escape exposes additional useful qualified geometry, as happened after the first and second pair escapes. No oracle, qualification or HMAC signal may guide continuation generation or retention. See [[Build60 Post-Third-Pair Continuation|Build60-Third-Pair-Continuation]].
+Can the blind recovery demonstrated by Build63 be promoted as a final production fallback without regressing the qualified matrix? Build64 must leave the existing Build41/43, Build42 and residual paths first and unchanged; freeze the complete deep geometry bank before qualification/HMAC; recover B/mild exactly; keep B/angle and all controls rejected; and preserve every existing A/front/A/mild/A/angle/B/front PASS without invoking the new fallback. See [[Build64 Deep Recovery Candidate|Build64-Deep-Recovery-Production-Candidate]].
 
 ## Historical: Build58
 

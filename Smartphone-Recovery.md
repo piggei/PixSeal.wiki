@@ -1,6 +1,12 @@
-## Build60 research status
+## Build64 production-candidate status
 
-Build59 qualified-host result: B/mild 180 third-pair states / 175 qualified / 0 HMAC; target best qualified third-pair state 25.407 px. B/angle target candidate 18 remains not triggered; its complete third-pair bank contains 914 states and 0 qualified. Build60 continues every retained third-pair state with bounded proposal-only 1 px coordinate descent and retains every accepted intermediate before qualification/HMAC.
+Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix must pass before Build64 can replace Build44.
+
+See [Build64 — Deep Recovery Production Candidate](Build64-Deep-Recovery-Production-Candidate).
+
+## Build63 research status
+
+Build62 qualified-host result: B/mild freezes 492 fourth-pair states, 491 qualified and 0 HMAC; the best qualified target state reaches 24.056 px from its exact 25.641 px parent. B/angle freezes 3746 fourth-pair states with 0 qualified and 0 HMAC. Build63 continues every retained Build62 fourth-pair state with bounded proposal-only 1px coordinate descent, freezes the complete banks before qualification/HMAC and keeps oracle post-hoc.
 
 ## Why smartphone strength is 48
 

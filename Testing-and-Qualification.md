@@ -1,11 +1,20 @@
-## Build60 private research gate
+## Build64 production-candidate physical gate
 
-```bash
-make v4-build60-phone-third-pair-continuation-test
-make v4-build60-phone-third-pair-continuation-diagnostic
+```sh
+make v4-build64-phone-recovery-test
+make v4-build64-phone-physical-test
 ```
 
-Build60 is not a production qualification. The diagnostic freezes both complete continuation banks before qualification/HMAC and creates SIFT/reference oracle data only afterwards.
+Build64 is not qualified until the complete retained nine-photo matrix passes. Controls must exercise the fallback and reject; A/front, A/mild, A/angle and B/front must authenticate through their existing Build44 paths without reaching Build64; B/mild must authenticate exact `v4-b38-phone-b` through Build64; B/angle must exercise Build64 and remain rejected. Go 1.26.0 is required.
+
+## Build63 private research gate
+
+```sh
+make v4-build63-phone-fourth-pair-continuation-test
+make v4-build63-phone-fourth-pair-continuation-diagnostic
+```
+
+Build63 is not a production qualification. The diagnostic freezes both complete fourth-pair banks before qualification/HMAC and creates SIFT/reference oracle data only afterwards. The summary reports whole-bank fourth-pair qualification/HMAC counts because Build60 previously demonstrated rare non-target B/angle qualification leakage under expanded banks.
 
 ## Build59 completed research gate
 

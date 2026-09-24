@@ -104,3 +104,7 @@ Build50 reuses only research-only Build47/48 components. The existing proposal s
 ### Build51 diagnostic separation
 
 Build51 adds observability around the existing Build41 local-refinement objective without altering that objective. Top4 seed selection remains the unchanged raw proposal ranking. The exact coordinate-descent attempts and a fixed local stencil are generated using proposal folds only; the complete geometry set is frozen before held-out validation is annotated. Full-pilot/HMAC remains limited to original/final seed states, and SIFT/reference geometry stays outside the PixSeal dependency graph and is used only by the private post-hoc report.
+
+### Build64 production-candidate boundary
+
+Build63 is the first research snapshot to recover B/mild with an authenticated HMAC-positive state while preserving the proposal-only geometry barrier. Build64 promotes that mechanism only as an **additive final smartphone fallback**. Every previously qualified Build44 path runs first and returns before Build64. When those paths fail, Build64 regenerates the bounded Build63-derived proposal-only bank, freezes the entire bank, applies held-out/full-pilot qualification, and only then attempts the unchanged protected-frame decoder and HMAC in deterministic bank order. Secret key, payload, ECC and HMAC cannot create, move, rank or retain Build64 geometry. Build44 remains the qualified production baseline until the complete Build64 physical matrix passes.

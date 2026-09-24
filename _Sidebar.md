@@ -30,6 +30,10 @@
 - [Build58 Second-Pair Sibling Stencil](Build58-Second-Pair-Sibling-Stencil)
 - [Build59 — Third Pair Escape](Build59-Third-Pair-Escape)
 - [Build60 — Post-Third-Pair Continuation](Build60-Third-Pair-Continuation)
+- [Build61 — Post-Third-Pair Sibling Stencil](Build61-Third-Pair-Sibling-Stencil)
+- [Build62 — Fourth-Pair Escape](Build62-Fourth-Pair-Escape)
+- [Build63 — Fourth-Pair Continuation](Build63-Fourth-Pair-Continuation)
+- [Build64 — Deep Recovery Candidate](Build64-Deep-Recovery-Production-Candidate)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)

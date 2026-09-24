@@ -1,3 +1,19 @@
+## Build64 phone recovery telemetry
+
+`v4-extract-phone` now contains the Build64 production-candidate fallback after all Build44-qualified paths. When reached it emits `build64-recovery:` telemetry with seeds, geometry evaluations, frozen bank size, qualified count, decode/list work and authentication status. The deep geometry bank is proposal-only and frozen before qualification/HMAC.
+
+## `v4-diagnose-phone-fourth-pair-escape`
+
+Research-only Build63 command: `v4-diagnose-phone-fourth-pair-continue`. Reproduces the complete Build62 blind bank, continues every retained fourth-pair state with bounded proposal-only 1px coordinate descent, and retains every accepted intermediate. The full geometry bank is frozen before qualification/HMAC; oracle geometry is not accepted by the command.
+
+## `v4-diagnose-phone-third-pair-sibling`
+
+Research-only Build61 command. Reproduces the complete Build60 blind bank and evaluates all independent +/-1 px coordinate siblings from every retained post-third-pair continuation state against the identical frozen parent. Only proposal-improving siblings are retained. The full geometry bank is frozen before qualification/HMAC; oracle geometry is not accepted by the command.
+
+```sh
+pixseal v4-diagnose-phone-third-pair-sibling -in phone.jpg -key "a long secret" -width 1632 -height 1632 -json
+```
+
 ## `v4-diagnose-phone-third-pair-continue`
 
 Research-only Build60 command. Reproduces the complete Build59 blind bank and continues every retained third-pair state with bounded proposal-only 1 px coordinate descent, retaining every accepted intermediate. The full geometry bank is frozen before qualification/HMAC; oracle geometry is not accepted by the command.
