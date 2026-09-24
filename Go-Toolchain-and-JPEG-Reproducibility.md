@@ -4,7 +4,7 @@
 
 PixSeal v0.3.0-build43 is physically qualified with **Go 1.25.1**.
 
-Use the repository commands normally:
+To reproduce the historical Build43 source snapshot, use:
 
 ```sh
 make
@@ -12,9 +12,9 @@ make v4-build43-phone-physical-test
 make all-test ALL_TEST_REPORT=report_build_43.txt
 ```
 
-The Makefile selects `GOTOOLCHAIN=go1.25.1`, verifies the toolchain, and always rebuilds `dist/pixseal` before a build-dependent physical gate. This prevents a stale executable compiled with a different Go release from being silently reused.
+The **Build43 snapshot Makefile** selected `GOTOOLCHAIN=go1.25.1`, verified the toolchain, and always rebuilt `dist/pixseal` before a build-dependent physical gate. This prevented a stale executable compiled with a different Go release from being silently reused. The current Build44+ source selects Go 1.26.0 instead.
 
-On Windows, `build-windows.bat` also selects Go 1.25.1. The final Build43 report was produced on a host running Go 1.26.0 while the repository selected Go 1.25.1 for qualification, confirming that host and qualified toolchains are cleanly separated.
+In the Build43 snapshot, `build-windows.bat` also selected Go 1.25.1. The final Build43 report was produced on a host running Go 1.26.0 while the repository selected Go 1.25.1 for qualification, confirming that host and qualified toolchains are cleanly separated.
 
 ## What changed in Go 1.26
 

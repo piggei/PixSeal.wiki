@@ -25,6 +25,15 @@ Smartphone Recovery
   - docs/V4_BUILD42_PHONE_DATA_LIST.md
   - docs/V4_BUILD43_PHONE_SIDE_PAIR.md
   - docs/V4_BUILD45_PHONE_FAILURE_DECOMPOSITION.md
+  - docs/V4_BUILD46_QUALIFIED_HANDOFF.md
+  - docs/V4_BUILD47_FROZEN_BANK_OBSERVABILITY.md
+  - docs/V4_BUILD48_LOCAL_REFINEMENT.md
+  - docs/V4_BUILD49_PROPOSAL_RANKING_OBSERVABILITY.md
+  - docs/V4_BUILD50_TOP4_REFINEMENT.md
+  - docs/V4_BUILD51_LOCAL_SURFACE.md
+  - docs/V4_BUILD52_FINE_RESTART.md
+  - docs/V4_BUILD53_PAIR_ESCAPE.md
+  - docs/V4_BUILD54_PAIR_CONTINUATION.md
 
 Testing and Qualification
   - docs/RESULTS.md
@@ -62,3 +71,44 @@ Build45 phone failure decomposition
 Build46 qualified geometry handoff
   - docs/V4_BUILD46_QUALIFIED_HANDOFF.md
   - Build45 qualification-host blind matrix supplied 2026-09-23 (B/mild 32 frozen/1 qualified; B/angle 28 frozen/1 qualified)
+
+Build47 corrected frozen bank
+  - docs/V4_BUILD47_FROZEN_BANK_OBSERVABILITY.md
+  - qualification-host three-tier result supplied 2026-09-23
+
+Build48 local projective refinement
+  source: docs/V4_BUILD48_LOCAL_REFINEMENT.md
+  wiki:   Build48-Local-Projective-Refinement.md
+  evidence: Build47 host B/mild 34.049 px all-pair basin; B/angle informational
+
+Build49 proposal ranking observability
+  source: docs/V4_BUILD49_PROPOSAL_RANKING_OBSERVABILITY.md
+  wiki:   Build49-Proposal-Ranking-Observability.md
+  evidence: Build48 qualification-host seed-selection result supplied 2026-09-23
+
+Build50 top-4 local refinement
+  source: docs/V4_BUILD50_TOP4_REFINEMENT.md
+  wiki:   Build50-Top4-Local-Refinement.md
+  evidence: Build49 qualification-host proposal ranks supplied 2026-09-23
+
+Build51 local proposal surface
+  source: docs/V4_BUILD51_LOCAL_SURFACE.md
+  wiki:   Build51-Local-Proposal-Surface.md
+  evidence: Build51 qualification-host trajectory/stencil result supplied 2026-09-24
+
+
+Build52 fine restart optimizer
+  source: docs/V4_BUILD52_FINE_RESTART.md
+  wiki:   Build52-Fine-Restart-Optimizer.md
+  evidence: Build52 qualification-host fine-restart result supplied 2026-09-24
+
+
+Build53 coupled pair escape
+  source: docs/V4_BUILD53_PAIR_ESCAPE.md
+  wiki:   Build53-Coupled-Pair-Escape.md
+  evidence: Build53 qualification-host pair-qualified-gain result supplied 2026-09-24
+
+Build54 post-pair continuation
+  source: docs/V4_BUILD54_PAIR_CONTINUATION.md
+  wiki:   Build54-Post-Pair-Continuation.md
+  evidence: Build53 qualification-host result plus local proposal-only design preflight; host qualification pending

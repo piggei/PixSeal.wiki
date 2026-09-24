@@ -85,3 +85,22 @@ Build44 makes JPEG ingest part of the PixSeal implementation contract through `i
 ### Build46 qualified-handoff boundary
 
 Build46 sits outside the production decoder. It observes already-qualified Build43 geometry and the fixed downstream quorum. A diagnostic single-candidate data/HMAC test is permitted only after freeze + held-out qualification. Optional reference geometry is comparison-only. Neither path is reachable from `v4-extract-phone`.
+
+### Build48 diagnostic separation
+
+Build48 reuses the Build47 extended proposal bank only in research tooling. At most two seeds per side-pair rank are selected by proposal score and refined using proposal folds. The complete refined bank is frozen before held-out/full-pilot evidence is read. HMAC is diagnostic only after qualification; SIFT/reference geometry is post-hoc only and remains outside the production dependency graph.
+
+
+### Build49 diagnostic separation
+
+Build49 does not move geometry. It computes only public/proposal-fold observables over a fixed extended bank. The CLI accepts no secret key. Held-out/full-pilot values are annotations after proposal ranks are frozen, and SIFT/reference error is computed later by the lab script only.
+
+
+### Build50 diagnostic separation
+
+Build50 reuses only research-only Build47/48 components. The existing proposal score selects at most four seeds per side-pair and the Build48 local refinement uses proposal folds only. `seed_rank_within_pair` lets the lab report compare top2/top4 nested subsets without a second search. Held-out/full-pilot values cannot create or move geometry; HMAC is post-qualification; SIFT/reference geometry remains outside the PixSeal production dependency graph.
+
+
+### Build51 diagnostic separation
+
+Build51 adds observability around the existing Build41 local-refinement objective without altering that objective. Top4 seed selection remains the unchanged raw proposal ranking. The exact coordinate-descent attempts and a fixed local stencil are generated using proposal folds only; the complete geometry set is frozen before held-out validation is annotated. Full-pilot/HMAC remains limited to original/final seed states, and SIFT/reference geometry stays outside the PixSeal dependency graph and is used only by the private post-hoc report.

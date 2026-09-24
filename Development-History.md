@@ -1,5 +1,10 @@
 # Development History
 
+## Build54 — post-pair continuation
+
+Build53 qualification confirms four qualified pair escapes on B/mild, best post-hoc 31.842 px, with no HMAC; B/angle target does not trigger. Build54 keeps Build53 frozen and continues every retained pair state with bounded proposal-only 1 px coordinate descent while retaining every accepted intermediate. Build44 remains the qualified production baseline.
+
+
 This page gives a navigable overview of PixSeal's major technical milestones. The source repository keeps the full changelog, detailed history, results, and append-only research log.
 
 ## v0.1.0
@@ -90,3 +95,38 @@ Build45 starts from the qualified Build44/Go 1.26 deterministic-JPEG baseline an
 ## Build46 — qualified Build43 singleton handoff
 
 The qualification-host Build45 blind run refined both difficult marked-B failures to the same structural state: many frozen Build43 proposals, exactly one held-out-qualified geometry, and no promoted Build42 bank. This is consistent with the existing production quorums rather than proof of an implementation bug. Build46 therefore leaves the two-geometry Build43 ensemble and three-geometry Build42 bank requirements unchanged, then measures whether the already-qualified singleton can authenticate diagnostically and how far it lies from the isolated reference oracle.
+
+
+## Build47 — frozen candidate bank observability
+
+Build46 ruled out lowering production quorum: both difficult B singletons fail HMAC and are geometrically wrong versus the post-hoc oracle. Build47 preserves the exact Build43 production proposal tier, then extends proposal breadth diagnostically through deeper cells on the same selected side pairs and finally through lower-ranked side pairs. Build43 production remains unchanged.
+
+## Build48 — proposal-only local projective refinement
+
+The corrected Build47 host run established that B/mild is not limited by deeper cells on the two production-selected side pairs: the oracle-nearest error stays 59.734 px. Extending to all six side pairs exposes a closer 34.049 px basin from `top+left`, side-pair rank 3, cell rank 0, but that candidate is still not held-out qualified. B/angle remains a distant false basin.
+
+Build48 therefore keeps production untouched and performs a research-only bounded local projective refinement. At most two seeds per side-pair rank are selected by proposal score only. All refinements use proposal folds only and are frozen before held-out/full-pilot qualification. Diagnostic HMAC is available only after qualification; the SIFT/reference oracle is generated only after blind refinement outputs are fixed. Build44 remains the latest qualified milestone.
+
+
+## Build49 — proposal-ranking observability
+
+Build48 showed that the best known B/mild geometry was being removed by seed ranking before refinement: selected seed error was 46.202 px versus Build47's 34.049 px all-pair candidate. Refinement improved the selected seed only to 44.436 px and no candidate authenticated. Build49 therefore freezes geometry and measures proposal fold agreement, per-tile stability, pair/cell evidence and top-N-per-pair coverage. Build44 remains the latest qualified milestone.
+
+
+## Build50 — top-4-per-pair local refinement
+
+Build49 resolved the immediate seed-selection question: the B/mild 34.049 px oracle-nearest candidate is raw-proposal rank 3 within its side pair, while fold-min/balanced/tile-consistency alternatives rank it worse. Build50 therefore preserves the proposal score and changes only the research seed depth from Build48 top2 to top4. The local refinement algorithm, held-out qualification, Build42/HMAC and production Build43 path remain unchanged. Build44 remains the latest qualified milestone.
+
+
+## Build51 — local proposal-surface observability
+
+The completed host study classifies B/mild as `optimizer-opportunity`. Its 34.049 px target seed ends at 43.168 px under the standard coarse-to-fine refinement, but the local stencil contains `corner-2-x +2`, which improves both the frozen proposal score (+0.006966) and independent post-hoc oracle error (-1.607 px, to 32.442 px). B/angle has no equivalent better-both state and remains a distant `proposal-surface-misaligned` false basin. Build51 therefore closes the immediate score-vs-optimizer question in favor of testing optimizer scheduling first.
+
+## Build52 — fine restart optimizer
+
+Build52 keeps the same top4 seed bank and proposal score. For each untouched seed it runs the unchanged coarse-to-fine baseline plus an independent `2 -> 1 px` proposal-only restart and retains every accepted intermediate state. The complete state bank is frozen before held-out/full-pilot qualification; key/HMAC and reference/oracle evidence remain downstream. Build52 is research-only and Build44 remains the latest qualified milestone.
+
+
+## Build53 — coupled pair escape at coordinate-local roots
+
+The qualified Build52 run closes as `optimizer-partial-gain` on B/mild and `optimizer-no-gain` on B/angle. Build53 keeps the same top4 seed bank and proposal score but expands the optimizer neighborhood only at proposal-defined 1 px coordinate-local roots. Each retained 2 px root is first tested with all individual +/-1 px moves; only if none improves proposal are all 112 coupled two-coordinate +/-1 px combinations evaluated. Up to eight pair states are retained by proposal rank. Qualification/HMAC and SIFT/reference remain strictly downstream. Build53 is research-only; Build44 remains the latest qualified milestone.

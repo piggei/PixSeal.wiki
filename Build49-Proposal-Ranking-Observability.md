@@ -1,6 +1,6 @@
 # Build49 Proposal Ranking Observability
 
-Build49 is the current research snapshot. **Build44 remains the latest qualified milestone.** Production Build43/42 behavior is unchanged.
+Build49 is a completed diagnostic checkpoint. **Build44 remains the latest qualified milestone; Build54 is the current research snapshot.** Production Build43/42 behavior is unchanged.
 
 ## Evidence entering Build49
 
@@ -43,3 +43,12 @@ Private output belongs under `v4-phone private/build49-diagnostics/` and is neve
 ## Decision gate
 
 If the B/mild oracle-nearest candidate enters at proposal top 4/6/8, seed-depth pruning is plausible. If another proposal-only observable ranks it materially better than raw proposal, that observable can be tested prospectively in a later build against controls and all qualified PASS cases. If no measured public observable improves ranking, the next experiment must change the geometric observable rather than simply widen search/refinement.
+
+
+## Qualification-host result — 2026-09-23
+
+For `B/mild`, the oracle-nearest candidate is index 67 at **34.049 px** mean corner error, from `top+left`, side-pair rank 3, all-pair-extension, cell rank 0. It is raw-proposal rank 17 globally but **rank 3 within its side pair**. The same candidate is fold-min rank 7, balanced-fold rank 12 and tile-consistency rank 13 within the pair. Thus none of the measured alternative observables improves on the unchanged raw proposal score for retaining the best known basin.
+
+For `B/angle`, the oracle-nearest candidate remains **5448.391 px** from the reference (`top+bottom`, pair rank 5, all-pair-extension, cell rank 0), despite raw-proposal rank 3 within its pair. It remains informational.
+
+The justified next experiment is Build50: retain blind top4 seeds per side pair under the existing proposal score and apply the same proposal-only local refinement as Build48.

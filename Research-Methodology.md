@@ -69,3 +69,32 @@ Build45 formalizes a two-run discipline for the remaining B cases: record the bl
 ### Build46 post-qualification discipline
 
 Build46 may inspect protected data/HMAC only after a Build43 geometry has already been generated, frozen and accepted by held-out public-pilot qualification. That result is diagnostic and cannot feed back into search. Reference geometry is generated only after the blind handoff JSON has been written and is used solely for post-hoc corner distance.
+
+## Build48 ordering
+
+Build48 preserves the strict evidence order: extended structural/public-pilot proposals -> proposal-only per-pair seed selection -> proposal-only local projective refinement -> freeze the complete refined bank -> held-out/full-pilot qualification -> optional diagnostic HMAC -> post-hoc oracle distance. Oracle/key/HMAC evidence cannot select or move geometry.
+
+
+## Build49 ordering
+
+Build49 uses: extended proposal generation -> freeze candidate geometry -> compute proposal-only observables/ranks -> freeze ranks -> annotate held-out/full-pilot qualification -> only after both blind image reports exist, compute the SIFT/reference oracle and post-hoc rank/error statistics. No secret key is accepted by the blind command.
+
+
+## Build50 ordering
+
+Build50 uses: corrected Build47 extended proposals -> unchanged raw-proposal rank within each side pair -> blind top4 seed retention -> proposal-only local projective refinement -> freeze complete refined bank -> held-out/full-pilot qualification -> diagnostic HMAC only for qualified candidates -> only after both blind reports exist, SIFT/reference oracle and top2/top4 post-hoc error comparison. Build48 remains frozen at top2.
+
+
+## Build51 ordering
+
+Build51 uses: corrected Build47 extended proposals -> unchanged raw-proposal top4 selection per side pair -> proposal-only exact coordinate-descent trace + deterministic local stencil -> freeze every generated geometry -> annotate held-out validation -> full-pilot qualification/HMAC only on original/final seed states -> only after both blind reports exist, generate SIFT/reference oracle geometry and compute local error/correlation summaries. Oracle/key/payload/ECC/HMAC evidence cannot create, rank or move geometry.
+
+
+## Build52 ordering
+
+Build52 uses: corrected Build47 extended proposals -> unchanged raw-proposal top4 selection per side pair -> generate the unchanged Build41 coarse-to-fine endpoint plus an independent proposal-only `2 -> 1 px` restart from every untouched seed -> retain every accepted restart intermediate state -> freeze the complete baseline/restart geometry bank -> annotate held-out/full-pilot qualification -> diagnostic HMAC only for qualified frozen states -> only after both blind reports exist, generate SIFT/reference oracle geometry and compute post-hoc error/classification. Oracle/key/payload/ECC/HMAC evidence cannot create, rank, move or retain geometry.
+
+
+## Build53 ordering
+
+Build53 uses: corrected Build47 extended proposals -> unchanged raw-proposal top4 selection per side pair -> proposal-only 2 px accepted-state root path -> complete +/-1 px single-coordinate locality probe at every root -> only for roots with zero single-coordinate proposal improvements, evaluate all 112 coupled +/-1 px two-coordinate combinations -> retain at most the top 8 proposal-improving pair states per root by proposal score -> freeze the complete root/pair geometry bank -> annotate held-out/full-pilot qualification -> diagnostic HMAC only for qualified frozen states -> only after both blind reports exist, generate SIFT/reference oracle geometry and compute post-hoc error/classification. Oracle/key/payload/ECC/HMAC evidence cannot create, trigger, rank, move or retain geometry.

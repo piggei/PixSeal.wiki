@@ -141,3 +141,64 @@ pixseal v4-diagnose-phone-handoff -in phone.jpg -key "..." -width 1632 -height 1
 ```
 
 Reports Build41/Build43 counts, the unchanged production quorum (two qualified geometries for direct acceptance; three for Build42), and diagnostic-only single-candidate data results for geometries that already passed held-out qualification. `-oracle-quad-json` is comparison-only and never guides blind search.
+
+## `v4-diagnose-phone-refine`
+
+Build48 research-only diagnostic. Accepts `-in`, `-key`, canonical `-width`/`-height`, and optional `-json`. It selects at most two seeds per side-pair rank using proposal score only, performs bounded proposal-only local projective refinement, freezes all refined candidates, then reports pre/post held-out/pilot qualification and diagnostic HMAC for post-qualified candidates. It is not a production fallback.
+
+
+## `v4-diagnose-phone-ranking` (Build49 research)
+
+```bash
+pixseal v4-diagnose-phone-ranking -in phone.jpg -width 1632 -height 1632 -json
+```
+
+Measures proposal-only ranking observables across the fixed Build47 extended bank. The command deliberately accepts no key. Candidate ranks are frozen before held-out/full-pilot qualification is annotated; oracle/error analysis is performed only later by the private lab script.
+
+
+## `v4-diagnose-phone-refine4` (Build50 research)
+
+```bash
+pixseal v4-diagnose-phone-refine4 -in phone.jpg -key "..." -width 1632 -height 1632 -json
+```
+
+Selects up to four seeds per side-pair using the unchanged raw proposal score and applies the same proposal-only local projective refinement as Build48. The refined bank is frozen before held-out/full-pilot qualification; the key is used only for diagnostic HMAC after qualification. The command never uses SIFT/reference geometry. The private Build50 script generates the oracle only after both blind JSON files exist.
+
+
+## `v4-diagnose-phone-surface` (Build51 research)
+
+```bash
+pixseal v4-diagnose-phone-surface -in phone.jpg -key "..." -width 1632 -height 1632 -json
+```
+
+Selects the same blind top4-per-side-pair seeds as Build50, records every actually evaluated proposal-only Build41 coordinate-descent move, and samples a fixed local proposal stencil around each unrefined seed. All generated geometry is frozen before held-out validation annotation. Full-pilot qualification and diagnostic HMAC are evaluated only on original/final seed states. The command accepts no reference/oracle geometry; the private Build51 script generates SIFT/reference geometry only after both blind JSON files exist.
+
+
+## `v4-diagnose-phone-restart` (Build52 research)
+
+```bash
+pixseal v4-diagnose-phone-restart -in phone.jpg -key "..." -width 1632 -height 1632 -json
+```
+
+Uses the exact Build50/51 blind top4 seed bank and unchanged proposal score. For every untouched seed it reports the ordinary Build41 coarse-to-fine endpoint plus an independent proposal-only `2 px -> 1 px` fine restart, retaining the seed and every accepted intermediate restart state. The complete state bank is frozen before held-out/full-pilot qualification; HMAC is diagnostic and post-qualification only. The command accepts no SIFT/reference geometry. The private Build52 script creates the oracle only after both blind restart JSON files exist.
+
+
+## `v4-diagnose-phone-pair-escape` (Build53 research)
+
+```bash
+pixseal v4-diagnose-phone-pair-escape -in phone.jpg -key "..." -width 1632 -height 1632 -json
+```
+
+Uses the unchanged Build50/51/52 blind top4 seed bank and Build41 proposal score. For every seed it retains the proposal-only 2 px accepted-state roots, probes each root with the complete +/-1 px single-coordinate stencil, and runs the 112-combination coupled +/-1 px two-coordinate stencil only when the root has zero single-coordinate proposal improvements. At most eight proposal-improving pair states per root are retained by proposal rank alone. The complete bank is frozen before held-out/full-pilot qualification; HMAC is diagnostic and post-qualification only. The command accepts no SIFT/reference geometry; the private Build53 script creates the oracle only after both blind pair-escape JSON files exist.
+
+
+## Build54 post-pair continuation diagnostic
+
+```bash
+pixseal v4-diagnose-phone-pair-continue \
+  -in phone-b-mild.jpg \
+  -key "PixSeal-v4-TestKey-2026" \
+  -width 1632 -height 1632 -json
+```
+
+This research-only command reproduces the frozen Build53 pair bank and continues every retained pair state with bounded 1 px proposal-only coordinate descent, retaining every accepted intermediate before held-out qualification or diagnostic HMAC. Reference/oracle geometry is not accepted by the command.

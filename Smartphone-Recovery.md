@@ -127,3 +127,35 @@ Build44 remains the qualified smartphone baseline. Build45 targets `B/mild` diag
 ## Build46 research snapshot
 
 The completed Build45 host study shows that B/mild and B/angle are not pure "no geometry" failures: Build43 freezes 32/28 candidates and one candidate in each capture survives held-out qualification. Production still rejects because Build43 requires two qualified geometries for its direct ensemble; Build42 requires three for its bank. Build46 keeps these quorums unchanged and tests the already-qualified singleton only after qualification, with optional post-hoc oracle corner-distance comparison. See [[Build46 Qualified Geometry Handoff|Build46-Qualified-Geometry-Handoff]].
+
+## Build48 research status
+
+B/mild remains the primary unresolved marked capture. Build47 showed no gain from deeper cells on the two production-selected pairs, but all-pair extension exposed a 34.049 px oracle-nearest basin from `top+left` rank 3. Build48 now tests bounded proposal-only local projective refinement of independently selected per-pair seeds. No production phone decoder behavior changes.
+
+
+## Build49 research status
+
+B/mild remains primary. Build48 increased qualified selected seeds but authenticated none, and its closest selected geometry (46.202 -> 44.436 px after refinement) was worse than Build47's unselected 34.049 px all-pair candidate. Build49 therefore studies proposal ranking rather than widening refinement. B/angle remains informational.
+
+
+## Build50 research status
+
+B/mild remains primary. Build49 shows its best known 34.049 px basin is raw-proposal rank 3 within `top+left`, so Build48's top2 seed selector excluded it by one rank. Build50 keeps the same proposal score and tests top4-per-pair local refinement. The top2 and top4 summaries are nested subsets of one blind run. B/angle remains informational because its nearest generated geometry is still ~5.45 kpx from the oracle.
+
+
+## Build51 research result
+
+Build51 closes B/mild as `optimizer-opportunity`. On the 34.049 px target seed, the ordinary coarse-to-fine path ends at 43.168 px after 9 accepted proposal-improving moves, of which only 2 improve oracle error and 7 worsen it. The fixed stencil nevertheless contains `corner-2-x +2`, which raises proposal by `+0.006966` and lowers post-hoc oracle error by `1.607 px` to 32.442 px. The standard schedule misses that exact state because coarse accepted moves change the seed before the 2 px stage. B/angle has no better-both stencil point and remains `proposal-surface-misaligned` / informational.
+
+## Build52 research result
+
+The qualified Go 1.26.0 host closes Build52. B/mild is `optimizer-partial-gain`: the 34.049 px seed has a retained best-oracle state at 31.747 px and a retained held-out-qualified state at 32.442 px, but no state authenticates. B/angle is `optimizer-no-gain`. Build44 remains the latest qualified milestone. See [[Build52 Fine Restart Optimizer|Build52-Fine-Restart-Optimizer]].
+
+## Build53 research status
+
+B/mild remains primary. Build53 keeps the same top4 seeds and proposal score, retains proposal-only 2 px roots, and identifies roots with no proposal-improving individual +/-1 px move. Only those proposal-defined coordinate-local roots receive a bounded coupled +/-1 px two-coordinate scan (112 combinations, top 8 proposal-improving states retained). The complete geometry bank is frozen before held-out/full-pilot qualification; HMAC remains downstream and SIFT/reference geometry remains post-hoc. See [[Build53 Coupled Pair Escape|Build53-Coupled-Pair-Escape]].
+
+
+## Build54: post-pair accepted-state continuation
+
+The qualified Build53 host run confirms `pair-qualified-gain` for B/mild: four coupled proposal-improving pair states remain qualified and the best post-hoc pair state reaches 31.842 px, but HMAC remains false. The B/angle target is `pair-not-triggered`. Build54 continues every retained pair state with bounded 1 px proposal-only coordinate descent and keeps every accepted intermediate. The whole continuation bank is frozen before qualification/HMAC; SIFT/reference remains post-hoc. See [Build54 Post-Pair Continuation](Build54-Post-Pair-Continuation).

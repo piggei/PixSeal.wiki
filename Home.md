@@ -18,7 +18,7 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 ## Current project status
 
-- **Current development snapshot:** `v0.3.0-build46`
+- **Current development snapshot:** `v0.3.0-build54`
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
@@ -29,7 +29,7 @@ Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fall
 
 Build43 final qualification completed on 2026-09-23 with **62 all-test targets**: release baseline PASS, qualification corpus PASS, and four intentionally visible research-only reds. Build44 then closed the Go 1.26 JPEG reproducibility issue: both deterministic JPEG tests and the complete private smartphone physical gate pass under Go 1.26.0.
 
-Build46 is now the active research snapshot while **Build44 remains the latest qualified milestone**. The completed Build45 host study shows one held-out-qualified Build43 candidate in each difficult B capture (32/28 frozen candidates for B/mild/B/angle), but production requires two qualified geometries for the direct ensemble and three for the Build42 bank. Build46 therefore inspects that singleton after qualification without changing any production quorum; an oracle comparison remains strictly post-hoc.
+Build54 is now the active research snapshot while **Build44 remains the latest qualified milestone**. Build53 is closed on the Go 1.26.0 qualification host: B/mild is `pair-qualified-gain`, with four qualified coupled pair states and a best post-hoc pair geometry at 31.842 px but no HMAC; the B/angle target is `pair-not-triggered`. Build54 reproduces the same blind pair bank, continues every retained pair state with bounded proposal-only 1 px coordinate descent, and retains every accepted intermediate. Geometry remains frozen before qualification/HMAC and SIFT/reference remains post-hoc.
 
 ## Core design rule
 
