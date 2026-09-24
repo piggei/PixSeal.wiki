@@ -24,6 +24,12 @@
 - [Build52 Fine Restart Optimizer](Build52-Fine-Restart-Optimizer)
 - [Build53 Coupled Pair Escape](Build53-Coupled-Pair-Escape)
 - [Build54 Post-Pair Continuation](Build54-Post-Pair-Continuation)
+- [Build55 Continuation Sibling Stencil](Build55-Continuation-Sibling-Stencil)
+- [Build56 Sibling Pair Escape](Build56-Sibling-Pair-Escape)
+- [Build57 Second-Pair Continuation](Build57-Second-Pair-Continuation)
+- [Build58 Second-Pair Sibling Stencil](Build58-Second-Pair-Sibling-Stencil)
+- [Build59 — Third Pair Escape](Build59-Third-Pair-Escape)
+- [Build60 — Post-Third-Pair Continuation](Build60-Third-Pair-Continuation)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)

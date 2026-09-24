@@ -111,4 +111,35 @@ Build53 coupled pair escape
 Build54 post-pair continuation
   source: docs/V4_BUILD54_PAIR_CONTINUATION.md
   wiki:   Build54-Post-Pair-Continuation.md
-  evidence: Build53 qualification-host result plus local proposal-only design preflight; host qualification pending
+  evidence: Build54 qualification-host continuation-qualified-gain result supplied 2026-09-24
+
+Build55 continuation sibling stencil
+  source: docs/V4_BUILD55_SIBLING_STENCIL.md
+  wiki:   Build55-Continuation-Sibling-Stencil.md
+  evidence: Build55 qualification-host sibling-qualified-gain result supplied 2026-09-24
+
+
+Build56 sibling pair escape
+  source: docs/V4_BUILD56_SIBLING_PAIR_ESCAPE.md
+  wiki:   Build56-Sibling-Pair-Escape.md
+  evidence: qualified-host Build56 result; B/mild sibling-pair-qualified-gain at 28.514 px, HMAC false
+
+Build57 second-pair continuation
+  source: docs/V4_BUILD57_SECOND_PAIR_CONTINUATION.md
+  wiki:   Build57-Second-Pair-Continuation.md
+  evidence: qualified-host Build57 result; B/mild second-pair-continuation-qualified-gain at 26.968 px, HMAC false
+
+Build58 second-pair sibling stencil
+  source: docs/V4_BUILD58_SECOND_PAIR_SIBLING_STENCIL.md
+  wiki:   Build58-Second-Pair-Sibling-Stencil.md
+  evidence: qualified-host Build58 result; B/mild second-pair-sibling-qualified-gain at 26.149 px, HMAC false
+
+Build59 third pair escape
+  source: docs/V4_BUILD59_THIRD_PAIR_ESCAPE.md
+  wiki:   Build59-Third-Pair-Escape.md
+  evidence: qualified-host Build59 result; B/mild third-pair-qualified-gain at 25.407 px, HMAC false
+
+Build60 post-third-pair continuation
+  source: docs/V4_BUILD60_THIRD_PAIR_CONTINUATION.md
+  wiki:   Build60-Third-Pair-Continuation.md
+  evidence: qualified-host Build59 result; Build60 host qualification pending

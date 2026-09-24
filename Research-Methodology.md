@@ -98,3 +98,8 @@ Build52 uses: corrected Build47 extended proposals -> unchanged raw-proposal top
 ## Build53 ordering
 
 Build53 uses: corrected Build47 extended proposals -> unchanged raw-proposal top4 selection per side pair -> proposal-only 2 px accepted-state root path -> complete +/-1 px single-coordinate locality probe at every root -> only for roots with zero single-coordinate proposal improvements, evaluate all 112 coupled +/-1 px two-coordinate combinations -> retain at most the top 8 proposal-improving pair states per root by proposal score -> freeze the complete root/pair geometry bank -> annotate held-out/full-pilot qualification -> diagnostic HMAC only for qualified frozen states -> only after both blind reports exist, generate SIFT/reference oracle geometry and compute post-hoc error/classification. Oracle/key/payload/ECC/HMAC evidence cannot create, trigger, rank, move or retain geometry.
+
+
+Build59 preserves the established freeze barrier: all one-coordinate locality probes and coupled pair generation/ranking are proposal-only; qualification, HMAC and oracle are post-freeze annotations.
+
+Build60 preserves the established freeze barrier: every third-pair continuation is generated, accepted and retained using proposal only; qualification, HMAC and oracle remain post-freeze annotations.

@@ -1,6 +1,6 @@
 # Build54 Post-Pair Continuation
 
-Build54 is the current **research snapshot**. **Build44 remains the latest qualified milestone.** It changes no production decoder behavior.
+Build54 is a completed **research-only optimizer diagnostic**. **Build44 remains the latest qualified milestone.** It changed no production decoder behavior.
 
 ## Why Build54 exists
 
@@ -8,7 +8,7 @@ The qualified Build53 host run confirms `pair-qualified-gain` on B/mild. Candida
 
 Build53 proves that a coupled move can cross the first coordinate-local barrier, but it treats each pair state as an endpoint. Build54 asks what happens if ordinary proposal-only refinement resumes after that escape.
 
-A local deterministic design preflight, explicitly not qualification evidence, continues all four retained B/mild pair states. Pair rank 1 admits multiple ordinary 1 px proposal improvements; retaining intermediates exposes a held-out-qualified state near 30.539 px before later proposal ascent moves away from the oracle again. No preflight continuation state authenticates.
+The qualified Go 1.26.0 host run confirms that behavior: B/mild retains 34 continuation states, and pair-rank-1 continuation reaches a held-out-qualified state at 30.539 px before later proposal ascent moves away from the oracle again. No continuation state authenticates. The B/angle target remains `continuation-not-triggered`.
 
 ## Blind algorithm
 
@@ -60,3 +60,11 @@ Post-hoc labels are:
 - `continuation-not-triggered`: the target candidate has no pair branch.
 
 No Build54 label changes production. Even a recovery would require a separate production candidate and the complete unchanged Build44 physical gate.
+
+
+## Qualification-host result — 2026-09-24
+
+- **B/mild:** candidate 10 retains one coordinate-local root, four Build53 pair states and 34 continuation states. The best qualified continuation is pair-rank-1 state 7 at **30.539 px**, improving its 32.447 px parent by 1.908 px. Proposal is `0.257772`, validation is `0.110310`, and HMAC remains false. Classification: `continuation-qualified-gain`.
+- **B/angle:** the target candidate has no Build53 pair branch, so continuation is not triggered. Classification: `continuation-not-triggered`.
+
+The B/mild trajectory exposes coordinate-order bias: proposal continues to rise after the 30.539 px state while oracle error worsens. A post-hoc design probe finds an independent `corner 2 / x +1 px` sibling that improves proposal to `0.266832` and oracle error to about `29.778 px` while remaining qualified, still without HMAC. That evidence motivates Build55.

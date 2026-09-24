@@ -1,3 +1,7 @@
+## Current — Build60
+
+Run the post-third-pair continuation study on the qualified Go 1.26.0 host. Build59 is closed as `third-pair-qualified-gain` with a best qualified B/mild target state at 25.407 px and no HMAC. Build60 is optimizer-only: reproduce the complete Build59 blind bank and continue every retained third-pair state with bounded proposal-only 1 px coordinate descent, retaining every accepted intermediate. Build44 remains the production baseline.
+
 # Roadmap
 
 PixSeal development follows qualification evidence rather than a fixed feature checklist.
@@ -50,15 +54,19 @@ Do not reopen these areas without new evidence:
 - memorization of the private physical corpus.
 
 
-## Active: Build53
+## Current Build60 question
+
+Build59 has crossed a third proposal-local barrier without changing the score. Build60 asks whether ordinary 1 px proposal ascent after **every** retained third-pair escape exposes additional useful qualified geometry, as happened after the first and second pair escapes. No oracle, qualification or HMAC signal may guide continuation generation or retention. See [[Build60 Post-Third-Pair Continuation|Build60-Third-Pair-Continuation]].
+
+## Historical: Build58
 
 1. Keep production Build43/42, Build44 qualification, strength 48, pilot, ECC/Hamming, whitening/HMAC domains and all qualification/quorum thresholds frozen.
-2. Treat Build52 as closed: B/mild is `optimizer-partial-gain` (31.747 px best retained; 32.442 px best qualified; no HMAC), while B/angle is `optimizer-no-gain`.
-3. Retain the unchanged proposal-only 2 px root path from every blind top4 seed.
-4. Probe every root with all +/-1 px single-coordinate moves. Trigger coupled pair scanning only when zero single-coordinate moves improve proposal.
-5. At triggered roots evaluate all 112 unordered two-coordinate +/-1 px combinations and retain at most the top 8 proposal-improving states by proposal score only.
-6. Freeze the complete root/pair bank before held-out/full-pilot qualification; keep HMAC downstream and SIFT/reference oracle post-hoc.
-7. Use B/mild as the primary gate and B/angle as informational. Do not promote any Build53 result directly; a production candidate must separately re-pass the full Build44 physical gate.
+2. Treat Build56 as closed: B/mild is `sibling-pair-qualified-gain` with a qualified 28.514 px second-pair state and no HMAC; B/angle target is `sibling-pair-not-triggered`.
+3. Reproduce the complete Build56 blind bank without changing proposal score, sibling generation or second-pair retention.
+4. Continue **every retained Build56 second-pair state** with the established bounded 1 px proposal-only coordinate descent for at most eight passes.
+5. Retain every accepted proposal-improving intermediate rather than privileging the endpoint.
+6. Freeze the complete B/mild+B/angle second-pair + continuation bank before held-out/full-pilot qualification; keep HMAC downstream and SIFT/reference oracle post-hoc.
+7. Use B/mild as the primary gate and B/angle as informational. Do not promote any Build58 result directly; a production candidate must separately re-pass the full Build44 physical gate.
 
 
 ### Build46 — qualified singleton handoff
@@ -96,9 +104,16 @@ Build52 is complete. On the qualified Go 1.26.0 host, B/mild retains a best-orac
 
 ### Build53 — coupled pair escape
 
-Build53 tests a narrower optimizer limitation under the same proposal score. It retains 2 px accepted-state roots, detects 1 px coordinate-local roots using the complete single-coordinate stencil, and only at those roots evaluates the 112 deterministic coupled +/-1 px two-coordinate combinations. Up to eight proposal-improving pair states per root are retained by proposal rank. Qualification/HMAC and oracle remain downstream. See [[Build53 Coupled Pair Escape|Build53-Coupled-Pair-Escape]].
+Build53 is complete. The qualified B/mild root emits four proposal-improving pair states, all four remain qualified, and the best post-hoc pair geometry reaches 31.842 px; no HMAC succeeds. B/angle is `pair-not-triggered`. See [[Build53 Coupled Pair Escape|Build53-Coupled-Pair-Escape]].
 
+### Build54 — post-pair continuation
 
-## Current Build54 question
+Build54 is complete. B/mild retains 34 continuation states and reaches a held-out-qualified 30.539 px intermediate, but no state authenticates; B/angle is `continuation-not-triggered`. The trajectory exposes coordinate-order bias in the Gauss-Seidel continuation. See [[Build54 Post-Pair Continuation|Build54-Post-Pair-Continuation]].
 
-Build53 is closed as `pair-qualified-gain` on B/mild without HMAC. Build54 tests whether ordinary 1 px proposal ascent, resumed after every retained pair escape and with all accepted intermediates preserved, can expose a qualified authenticated state. No score, threshold, quorum, encoder, pilot, ECC/Hamming or HMAC-domain change is in scope.
+### Build55 — continuation sibling stencil
+
+Build55 is complete. On the qualified Go 1.26.0 host, B/mild target candidate 10 freezes 91 proposal-improving siblings and reaches a held-out-qualified 29.778 px state from its exact 30.539 px continuation parent while proposal improves `0.257772 -> 0.266832`; HMAC remains false. B/angle remains `sibling-not-triggered`. Across the complete blind banks, B/mild freezes 93 siblings (76 qualified, 0 authenticated) and B/angle freezes 106 (0 qualified, 0 authenticated). See [[Build55 Continuation Sibling Stencil|Build55-Continuation-Sibling-Stencil]].
+
+## Historical Build58 question
+
+Build57 has closed with a qualified 26.968 px B/mild continuation state and no HMAC. Build58 asks whether **coordinate order** still hides useful proposal-improving geometry after that continuation. Every retained Build57 continuation state receives the complete independent +/-1 px sibling stencil from the same frozen parent. No oracle, qualification or HMAC signal may guide sibling generation or retention. See [[Build58 Second-Pair Sibling Stencil|Build58-Second-Pair-Sibling-Stencil]].

@@ -1,6 +1,6 @@
-# Smartphone Recovery
+## Build60 research status
 
-The current Format-v4 research frontier is **blind smartphone recovery from printed strength-48 carriers**.
+Build59 qualified-host result: B/mild 180 third-pair states / 175 qualified / 0 HMAC; target best qualified third-pair state 25.407 px. B/angle target candidate 18 remains not triggered; its complete third-pair bank contains 914 states and 0 qualified. Build60 continues every retained third-pair state with bounded proposal-only 1 px coordinate descent and retains every accepted intermediate before qualification/HMAC.
 
 ## Why smartphone strength is 48
 
@@ -151,11 +151,40 @@ Build51 closes B/mild as `optimizer-opportunity`. On the 34.049 px target seed, 
 
 The qualified Go 1.26.0 host closes Build52. B/mild is `optimizer-partial-gain`: the 34.049 px seed has a retained best-oracle state at 31.747 px and a retained held-out-qualified state at 32.442 px, but no state authenticates. B/angle is `optimizer-no-gain`. Build44 remains the latest qualified milestone. See [[Build52 Fine Restart Optimizer|Build52-Fine-Restart-Optimizer]].
 
-## Build53 research status
+## Build53 research result
 
 B/mild remains primary. Build53 keeps the same top4 seeds and proposal score, retains proposal-only 2 px roots, and identifies roots with no proposal-improving individual +/-1 px move. Only those proposal-defined coordinate-local roots receive a bounded coupled +/-1 px two-coordinate scan (112 combinations, top 8 proposal-improving states retained). The complete geometry bank is frozen before held-out/full-pilot qualification; HMAC remains downstream and SIFT/reference geometry remains post-hoc. See [[Build53 Coupled Pair Escape|Build53-Coupled-Pair-Escape]].
 
 
-## Build54: post-pair accepted-state continuation
+## Build54 research result
 
-The qualified Build53 host run confirms `pair-qualified-gain` for B/mild: four coupled proposal-improving pair states remain qualified and the best post-hoc pair state reaches 31.842 px, but HMAC remains false. The B/angle target is `pair-not-triggered`. Build54 continues every retained pair state with bounded 1 px proposal-only coordinate descent and keeps every accepted intermediate. The whole continuation bank is frozen before qualification/HMAC; SIFT/reference remains post-hoc. See [Build54 Post-Pair Continuation](Build54-Post-Pair-Continuation).
+The qualified Build54 host run confirms `continuation-qualified-gain` for B/mild: candidate 10 retains 34 continuation states and reaches a held-out-qualified 30.539 px intermediate, improving its pair-rank-1 parent by 1.908 px. No continuation state authenticates. The B/angle target is `continuation-not-triggered`. See [Build54 Post-Pair Continuation](Build54-Post-Pair-Continuation).
+
+## Build55 research status
+
+Build54's Gauss-Seidel continuation can hide useful sibling moves because each accepted coordinate modifies the state before later axes are tested. Build55 therefore evaluates all 16 independent +/-1 px single-coordinate siblings from every frozen Build54 continuation parent and retains every proposal-improving sibling before held-out/full-pilot qualification or diagnostic HMAC. A post-hoc design probe at the qualified 30.539 px B/mild state finds a `corner 2 / x +1 px` sibling that improves proposal and oracle error to about 29.778 px while remaining qualified, but it does not authenticate. See [Build55 Continuation Sibling Stencil](Build55-Continuation-Sibling-Stencil).
+
+
+## Build55 — continuation sibling stencil
+
+The qualified Go 1.26.0 host result confirms that coordinate order still hides useful geometry. On the B/mild target, an independent sibling from the 30.539 px continuation parent raises proposal `0.257772 -> 0.266832`, reduces post-hoc oracle error to 29.778 px and remains held-out-qualified; HMAC is still false. The target closes as `sibling-qualified-gain`. B/angle remains `sibling-not-triggered`.
+
+## Build56 — second pair escape from proposal-local siblings
+
+A post-hoc design probe around the exact 29.778 px Build55 sibling finds no proposal-improving independent +/-1 px single-coordinate move, so it is coordinate-local under the Build55 stencil. The same frozen state nevertheless exposes five proposal-improving coupled +/-1 px two-coordinate moves; one retained probe state reaches about 28.514 px while remaining qualified, with HMAC still false.
+
+Build56 turns that observation into a generic blind diagnostic. Every frozen Build55 sibling is first tested against all 16 independent +/-1 px moves using proposal only. Only proposal-local siblings receive the 112-combination coupled pair stencil, retaining at most eight states by proposal. The full bank is frozen before qualification/HMAC and reference geometry remains post-hoc. Build44 remains the latest qualified production milestone.
+
+## Build56 qualified result
+
+The qualification-host Build56 artifact confirms `sibling-pair-qualified-gain` on B/mild. Target candidate 10 retains 65 second-pair states; second-pair rank 2 from the qualified 29.778 px sibling improves proposal `0.266832 -> 0.273793` and post-hoc oracle error `29.778 -> 28.514 px`, remains qualified and does not authenticate. Across the complete bank, B/mild freezes 68 second-pair states (51 qualified, 0 authenticated) and B/angle freezes 176 (0 qualified, 0 authenticated). Target B/angle candidate 18 remains `sibling-pair-not-triggered`.
+
+## Build57 — continuation after the second pair escape
+
+Build57 does not select the 28.514 px B/mild state using oracle or qualification. It reproduces the complete Build56 blind bank and continues **every retained second-pair state** with bounded 1 px proposal-only coordinate descent for at most eight passes, retaining every accepted intermediate. The complete continuation bank is frozen before held-out/full-pilot qualification and diagnostic HMAC; SIFT/reference geometry remains post-hoc. Build44 remains the latest qualified production milestone.
+
+
+
+## Build58 — sibling stencil after second-pair continuation
+
+The qualified Build57 host artifact improves B/mild further to a 26.968 px qualified intermediate but still produces no HMAC. Build58 does not select that state. It evaluates all 16 independent +/-1 px coordinate siblings from every retained Build57 continuation state against the identical parent, freezes the complete bank, and only then applies qualification/HMAC. SIFT/reference geometry remains post-hoc. Build44 remains the latest qualified production milestone.

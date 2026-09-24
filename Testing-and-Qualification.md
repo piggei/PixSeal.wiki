@@ -1,3 +1,16 @@
+## Build60 private research gate
+
+```bash
+make v4-build60-phone-third-pair-continuation-test
+make v4-build60-phone-third-pair-continuation-diagnostic
+```
+
+Build60 is not a production qualification. The diagnostic freezes both complete continuation banks before qualification/HMAC and creates SIFT/reference oracle data only afterwards.
+
+## Build59 completed research gate
+
+Build59 closed as `third-pair-qualified-gain` on the Go 1.26.0 host: B/mild 180 third-pair states / 175 qualified / 0 HMAC, best qualified target geometry 25.407 px; B/angle target not triggered and its full third-pair bank has 0 qualified states.
+
 # Testing and Qualification
 
 ## Build44 qualification status
@@ -168,4 +181,47 @@ make v4-build54-phone-pair-continuation-test
 make v4-build54-phone-pair-continuation-diagnostic
 ```
 
-The diagnostic freezes both blind continuation banks before SIFT/reference oracle generation. A Build54 HMAC success would still require a separate production candidate and a full unchanged Build44 physical qualification before any promotion.
+The diagnostic freezes both blind continuation banks before SIFT/reference oracle generation. The qualified host result is `continuation-qualified-gain` on B/mild (best qualified retained state 30.539 px, no HMAC) and `continuation-not-triggered` on B/angle. No Build54 result is promoted to production.
+
+## Build55 research gates
+
+Build55 does not alter the Build44 production qualification matrix. Its research-only host commands are:
+
+```bash
+make v4-build55-phone-sibling-stencil-test
+make v4-build55-phone-sibling-stencil-diagnostic
+```
+
+The diagnostic evaluates all 16 independent +/-1 px siblings from each frozen Build54 continuation parent using proposal only, freezes both blind sibling banks, and only then performs held-out/full-pilot qualification, diagnostic HMAC and post-hoc SIFT/reference reporting. Any HMAC success would still require a separate production candidate and a full unchanged Build44 physical qualification before promotion.
+
+
+## Build55 qualified research result
+
+The Go 1.26.0 Build55 host diagnostic closes B/mild as `sibling-qualified-gain`: target candidate 10 retains 91 proposal-improving siblings, the best qualified sibling improves post-hoc oracle error `30.539 -> 29.778 px` while proposal improves `0.257772 -> 0.266832`, and HMAC remains false. B/angle remains `sibling-not-triggered`. Complete-bank counts are 93 frozen / 76 qualified / 0 authenticated siblings on B/mild and 106 / 0 / 0 on B/angle. Build44 remains the production qualification baseline.
+
+## Build56 qualified research result
+
+The qualification-host Build56 diagnostic closes B/mild as `sibling-pair-qualified-gain`: target candidate 10 retains 65 second-pair states and the best qualified state improves post-hoc oracle error `29.778 -> 28.514 px` while proposal rises `0.266832 -> 0.273793`; HMAC remains false. Complete-bank counts are 68 / 51 / 0 frozen-qualified-authenticated second-pair states on B/mild and 176 / 0 / 0 on B/angle. The B/angle target remains `sibling-pair-not-triggered`. Build44 remains the production qualification baseline.
+
+## Build57 research gate
+
+Build57 is not a production qualification. On the qualified Go 1.26.0 host run:
+
+```bash
+make v4-build57-phone-sibling-pair-continuation-test
+make v4-build57-phone-sibling-pair-continuation-diagnostic
+```
+
+The blind procedure must freeze both B/mild and B/angle second-pair continuation banks before SIFT/reference oracle generation. Continuation generation, acceptance and stopping are proposal-only. Only an HMAC-authenticated blind result can motivate a later, separate production candidate, which must then re-pass the complete Build44 physical matrix.
+
+
+## Build58 research gate
+
+Build58 is not a production qualification. On the qualified Go 1.26.0 host, run:
+
+```bash
+make v4-build58-phone-second-pair-sibling-stencil-test
+make v4-build58-phone-second-pair-sibling-stencil-diagnostic
+```
+
+The diagnostic must freeze both blind sibling banks before reference/SIFT registration. A research `PASS` or a `second-pair-sibling-qualified-gain` label does not modify production behavior; only HMAC-authenticated blind recovery can motivate a separately gated production candidate.

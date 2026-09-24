@@ -1,3 +1,19 @@
+## `v4-diagnose-phone-third-pair-continue`
+
+Research-only Build60 command. Reproduces the complete Build59 blind bank and continues every retained third-pair state with bounded proposal-only 1 px coordinate descent, retaining every accepted intermediate. The full geometry bank is frozen before qualification/HMAC; oracle geometry is not accepted by the command.
+
+```bash
+pixseal v4-diagnose-phone-third-pair-continue -in phone.jpg -key "..." -width 1632 -height 1632 -json
+```
+
+## `v4-diagnose-phone-third-pair-escape`
+
+Research-only Build59 command. Reproduces the Build58 blind bank, probes all 16 independent +/-1 px one-coordinate neighbors around every frozen second-pair sibling, and applies the bounded coupled pair stencil only at proposal-local siblings. Geometry generation/ranking is proposal-only; qualification/HMAC follow the freeze barrier.
+
+```bash
+pixseal v4-diagnose-phone-third-pair-escape -in phone.jpg -key "..." -width 1632 -height 1632 -json
+```
+
 # Command-Line Reference
 
 This page summarizes the main PixSeal commands. Exact option help is always available from the executable.
@@ -202,3 +218,51 @@ pixseal v4-diagnose-phone-pair-continue \
 ```
 
 This research-only command reproduces the frozen Build53 pair bank and continues every retained pair state with bounded 1 px proposal-only coordinate descent, retaining every accepted intermediate before held-out qualification or diagnostic HMAC. Reference/oracle geometry is not accepted by the command.
+
+
+## Build55 continuation sibling-stencil diagnostic
+
+```bash
+pixseal v4-diagnose-phone-sibling-stencil \
+  -in phone-b-mild.jpg \
+  -key "PixSeal-v4-TestKey-2026" \
+  -width 1632 -height 1632 -json
+```
+
+This research-only command reproduces the Build54 continuation bank, freezes each retained continuation state as a parent, and evaluates all 16 independent +/-1 px coordinate siblings from that exact parent. Proposal-improving siblings are frozen before held-out/full-pilot qualification or diagnostic HMAC. The command accepts no SIFT/reference geometry; the private Build55 script generates oracle geometry only after both blind sibling-stencil JSON files exist.
+
+
+## Build56 research diagnostic
+
+```bash
+pixseal v4-diagnose-phone-sibling-pair-escape \
+  -in phone-b-mild.jpg \
+  -key "PixSeal-v4-TestKey-2026" \
+  -width 1632 -height 1632 -json
+```
+
+This research-only command reproduces the Build55 blind bank, classifies every frozen sibling against all 16 independent +/-1 px coordinate moves using the unchanged proposal score, and applies a bounded coupled two-coordinate pair stencil only to proposal-local siblings. Qualification/HMAC are downstream of the frozen geometry bank and SIFT/reference evidence remains post-hoc.
+
+## Build57 research diagnostic
+
+```bash
+pixseal v4-diagnose-phone-sibling-pair-continue \
+  -in phone-b-mild.jpg \
+  -key "PixSeal-v4-TestKey-2026" \
+  -width 1632 -height 1632 -json
+```
+
+This research-only command reproduces the complete Build56 blind bank and continues every retained second-pair state with bounded proposal-only 1 px coordinate descent, retaining every accepted intermediate. Qualification/HMAC are downstream of the frozen geometry bank and SIFT/reference evidence remains post-hoc.
+
+
+
+## Build58 research diagnostic
+
+```bash
+pixseal v4-diagnose-phone-second-pair-sibling \
+  -in phone-b-mild.jpg \
+  -key "PixSeal-v4-TestKey-2026" \
+  -width 1632 -height 1632 -json
+```
+
+This command reproduces the complete Build57 blind bank and evaluates every independent +/-1 px sibling from each retained post-second-pair continuation state. Geometry is frozen before qualification/HMAC; no reference/oracle input is accepted.

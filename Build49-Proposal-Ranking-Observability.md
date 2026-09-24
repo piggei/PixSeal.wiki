@@ -1,6 +1,6 @@
 # Build49 Proposal Ranking Observability
 
-Build49 is a completed diagnostic checkpoint. **Build44 remains the latest qualified milestone; Build54 is the current research snapshot.** Production Build43/42 behavior is unchanged.
+Build49 is a completed diagnostic checkpoint. **Build44 remains the latest qualified milestone; Build55 is the current research snapshot.** Production Build43/42 behavior is unchanged.
 
 ## Evidence entering Build49
 
