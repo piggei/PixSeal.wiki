@@ -282,3 +282,28 @@ pixseal v4-diagnose-phone-second-pair-sibling \
 ```
 
 This command reproduces the complete Build57 blind bank and evaluates every independent +/-1 px sibling from each retained post-second-pair continuation state. Geometry is frozen before qualification/HMAC; no reference/oracle input is accepted.
+
+
+## Build65 / Build66 scheduling and Build67 profiling telemetry
+
+The `v4-extract-phone` interface is unchanged. When the deep Build64 recovery path is reached, stderr keeps the semantic `build64-recovery:` line. Build65 adds seed scheduling telemetry:
+
+```text
+build65-parallel: attempted=true workers=N order=seed-stable
+```
+
+Build66 additionally reports ordered parallel data scheduling:
+
+```text
+build66-decode-parallel: attempted=true workers=N order=candidate-stable-batches
+```
+
+Build67 keeps those lines unchanged and adds observability only when deep recovery runs:
+
+```text
+build67-profile: attempted=true total-ms=... geometry-ms=... plane-prep-ms=... qualification-ms=... decode-wall-ms=... physical-decode-candidates=... speculative-candidates=... physical-profiles=... physical-list-frames=... sampling-worker-ms=... list-worker-ms=...
+```
+
+`workers=0` is expected when a fallback bank has no qualified protected-data candidates.
+
+This line describes scheduling only; it does not indicate a new geometry score, bank, qualification rule or authentication path.

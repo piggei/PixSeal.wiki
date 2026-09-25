@@ -88,4 +88,4 @@ Build64 preserves every Build44-qualified path and adds the frozen Build63 deep 
 Required gate: controls reject; all Build44 required passes remain authenticated without Build64; B/mild authenticates through Build64; B/angle remains rejected.
 
 
-Build64 is now the qualified smartphone physical-recovery baseline. Build44 remains the historical deterministic-JPEG/Go-1.26 qualification milestone and all of its authenticated paths remain unchanged inside Build64.
+At the Build64 checkpoint, Build64 became the qualified smartphone physical-recovery baseline. Build66 later superseded it with exact semantic equivalence plus qualified scheduling performance. Build44 remains the historical deterministic-JPEG/Go-1.26 qualification milestone and all of its authenticated paths remain unchanged inside Build64.

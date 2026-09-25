@@ -1,3 +1,11 @@
+## Build67 — deep-recovery profiling snapshot
+
+Build67 starts from the qualified Build66 smartphone path and changes observability only. It preserves exact Build64/65/66 logical semantics while measuring geometry, pixel-plane preparation, qualification and decode wall time, physical versus logical decode/list work, speculative winning-batch work, and summed protected-margin sampling versus list/Hamming/HMAC worker time. Build66 remains the qualified baseline; the Build67 host profile selects the first Build68 implementation optimization. See [Build67 Deep Recovery Profiling](Build67-Deep-Recovery-Profiling).
+
+## Build66 — deterministic ordered-parallel decode qualified baseline
+
+Build66 preserves the exact Build64 recovery semantics and the Build65 seed-stable bank while evaluating already-qualified protected-data candidates in bounded ordered batches. The complete same-host gate reproduced every semantic counter and outcome; B/mild improved 1.522x and the full matrix improved 8.3%. Build66 is the current qualified smartphone baseline. See [Build66 Ordered Parallel Decode](Build66-Ordered-Parallel-Decode).
+
 ## Build64 — qualified deep phone recovery baseline
 
 Build63 produced the first blind HMAC-authenticated B/mild state: 937 final continuation states, 935 qualified and one authenticated; B/angle produced 6198 states with none qualified. Build64 stops the optimizer-only diagnostic expansion and promotes the exact Build63-derived search family only as an additive final fallback. The complete retained nine-photo physical gate passes under Go 1.26.0: controls reject, historical Build44 PASS cases remain on their old paths, B/mild authenticates through Build64 and B/angle remains rejected. Build64 supersedes Build44 as the qualified smartphone baseline.
@@ -174,3 +182,12 @@ Build52 keeps the same top4 seed bank and proposal score. For each untouched see
 ## Build53 — coupled pair escape at coordinate-local roots
 
 The qualified Build52 run closes as `optimizer-partial-gain` on B/mild and `optimizer-no-gain` on B/angle. Build53 keeps the same top4 seed bank and proposal score but expands the optimizer neighborhood only at proposal-defined 1 px coordinate-local roots. Each retained 2 px root is first tested with all individual +/-1 px moves; only if none improves proposal are all 112 coupled two-coordinate +/-1 px combinations evaluated. Up to eight pair states are retained by proposal rank. Qualification/HMAC and SIFT/reference remain strictly downstream. Build53 is research-only; At this research checkpoint, Build44 was the latest qualified milestone.
+
+
+## Build65 — deterministic seed-parallel candidate
+
+After Build64 qualified B/mild recovery, Build65 scheduled the independent deep-recovery seed branches concurrently and restored exact Build64 ordering before unchanged qualification/HMAC decode. The Go 1.26.0 host gate later passed exact nine-photo semantic equivalence, but Build65 was not promoted because the historical Build64 run lacks matched per-image timing and B/mild remained expensive at 828036 ms.
+
+## Build66 — deterministic ordered-parallel decode qualified baseline
+
+Build66 preserves the proven Build65 seed-parallel bank and targets the post-qualification data bottleneck. Qualified candidates are physically evaluated in bounded parallel batches, but batch results are consumed strictly in original Build64 order. The same-host gate reproduced exact Build64/65 semantics; B/mild improved 1.522x and the full nine-photo matrix improved 8.3%. Build66 is promoted as the current qualified smartphone baseline.

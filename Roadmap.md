@@ -1,12 +1,19 @@
-## Current — after Build64 qualification
+## Current — after Build66 qualification
 
-Build64 is the qualified smartphone physical-recovery baseline. The complete retained nine-photo gate passed under Go 1.26.0: all historical Build44 PASS paths remain unchanged, B/mild authenticates through the deep fallback, and all controls plus B/angle remain rejected. New physical-channel experiments should start from this frozen baseline rather than retuning the qualified path.
+Build66 is the qualified smartphone baseline. It preserves the complete Build64 recovery semantics exactly while adding the qualified seed-parallel/ordered-parallel scheduling. The active Build67 snapshot changes observability only: it profiles the deep fallback before any Build68 implementation optimization is chosen. New experiments must start from this frozen semantic baseline rather than retuning the qualified path.
 
 # Roadmap
 
 PixSeal development follows qualification evidence rather than a fixed feature checklist.
 
-## Current priorities after Build64
+## Current priorities after Build66
+
+
+### Build67 profiling before Build68
+
+Run the retained nine-photo Build67 profiling gate and use the B/mild/negative-case measurements to identify the next implementation bottleneck. The first Build68 experiment must target only one measured cost center while preserving exact Build66 semantics. Candidate implementation areas are deterministic list/Hamming/HMAC work, projective margin sampling/buffer reuse, qualification implementation overhead, geometry allocation/caching, or speculative batch work.
+
+Build67 itself is not promotable from timing. See [[Build67 Deep Recovery Profiling|Build67-Deep-Recovery-Profiling]].
 
 ### Broaden blind smartphone robustness
 
@@ -52,6 +59,22 @@ Do not reopen these areas without new evidence:
 - HMAC-guided geometry selection;
 - memorization of the private physical corpus.
 
+
+
+## Build65 result / Build66 qualified performance baseline — completed
+
+Build65 has completed the Go 1.26.0 host gate with exact Build64 semantic equivalence across all nine retained photos. It is not promoted: the historical Build64 artifact has no matched per-image `elapsed_ms`, and B/mild still required 828036 ms in Build65 while logically evaluating 691 candidates / 2,120,047 list frames.
+
+Build66 keeps the proven seed-parallel blind bank and targets only the protected-data loop. Qualified candidates are evaluated in bounded parallel batches, but results are consumed strictly in original Build64 order; only the logical prefix through the first HMAC success contributes to output or semantic telemetry.
+
+Same-host Build66 result: exact semantic equivalence; B/mild 828036 -> 544038 ms (1.522x); complete nine-photo matrix 2372255 -> 2175687 ms (-8.3%).
+
+Promotion requires both:
+
+- exact Build64 semantic/evaluation/bank/qualification/logical-decode/list-frame telemetry and the unchanged nine-photo outcomes;
+- a useful same-host wall-clock improvement, measured against the retained Build65 timing matrix.
+
+Build66 is now the qualified baseline after exact same-host equivalence and useful performance gain. See [[Build65 Deterministic Seed-Parallel Recovery|Build65-Deterministic-Seed-Parallel-Recovery]] and [[Build66 Ordered Parallel Decode|Build66-Ordered-Parallel-Decode]].
 
 ## Build64 qualification — completed
 
@@ -116,3 +139,4 @@ Build55 is complete. On the qualified Go 1.26.0 host, B/mild target candidate 10
 ## Historical Build58 question
 
 Build57 has closed with a qualified 26.968 px B/mild continuation state and no HMAC. Build58 asks whether **coordinate order** still hides useful proposal-improving geometry after that continuation. Every retained Build57 continuation state receives the complete independent +/-1 px sibling stencil from the same frozen parent. No oracle, qualification or HMAC signal may guide sibling generation or retention. See [[Build58 Second-Pair Sibling Stencil|Build58-Second-Pair-Sibling-Stencil]].
+

@@ -100,3 +100,17 @@ Build62 private outputs belong under `v4-phone private/build62-diagnostics/` and
 ## Build64 private qualified matrix
 
 Build64 reuses the complete retained Build38 nine-photo corpus. Qualification-gate logs and `build64-phone-matrix.tsv/.md` belong under `v4-phone private/build64-diagnostics/` and must not be included in source or release archives. The gate passed and promoted Build64 to the qualified smartphone baseline.
+
+
+## Build65 private equivalence/performance output
+
+Build65 reuses the retained Build38 nine-photo corpus. Its logs and matrix live under `v4-phone private/build65-diagnostics/` and remain private. The matrix includes exact Build64 semantic telemetry checks plus per-image elapsed milliseconds; no acquisition or matrix output is shipped with source archives.
+
+
+## Build66 private equivalence/performance output
+
+Build66 reuses the same retained Build38 nine-photo corpus and writes logs/matrix only under `v4-phone private/build66-diagnostics/`. Correctness requires exact Build64 semantic telemetry. The qualified same-host artifact records Build65 milliseconds and per-image speedup; B/mild improved 1.522x and the full matrix 8.3%. These private timing/telemetry artifacts and all acquisition images remain excluded from source archives.
+
+## Build67 private profiling output
+
+Build67 reuses the same retained Build38 nine-photo corpus and writes only under `v4-phone private/build67-diagnostics/`. The profile contains exact semantic-equivalence checks plus stage timings and physical-work counters. These logs/matrices remain private and are not shipped in source or release archives. Build67 does not change the qualified baseline.

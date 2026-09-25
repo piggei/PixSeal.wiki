@@ -34,6 +34,9 @@
 - [Build62 — Fourth-Pair Escape](Build62-Fourth-Pair-Escape)
 - [Build63 — Fourth-Pair Continuation](Build63-Fourth-Pair-Continuation)
 - [Build64 — Deep Recovery Qualified Baseline](Build64-Deep-Recovery-Qualified-Baseline)
+- [Build65 — Deterministic Seed-Parallel Recovery](Build65-Deterministic-Seed-Parallel-Recovery)
+- [Build66 — Ordered Parallel Decode Qualified Baseline](Build66-Ordered-Parallel-Decode)
+- [Build67 — Deep Recovery Profiling](Build67-Deep-Recovery-Profiling)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)

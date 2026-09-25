@@ -1,6 +1,6 @@
 ## Build64 qualified production status
 
-Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix passed under Go 1.26.0, so Build64 now replaces Build44 as the qualified smartphone baseline.
+Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix passed under Go 1.26.0, so Build64 replaced Build44 at that checkpoint. Build66 later preserved those semantics exactly and became the current qualified smartphone baseline after the same-host performance gate.
 
 See [Build64 — Deep Recovery Qualified Baseline](Build64-Deep-Recovery-Qualified-Baseline).
 
@@ -194,3 +194,14 @@ Build57 does not select the 28.514 px B/mild state using oracle or qualification
 ## Build58 — sibling stencil after second-pair continuation
 
 The qualified Build57 host artifact improves B/mild further to a 26.968 px qualified intermediate but still produces no HMAC. Build58 does not select that state. It evaluates all 16 independent +/-1 px coordinate siblings from every retained Build57 continuation state against the identical parent, freezes the complete bank, and only then applies qualification/HMAC. SIFT/reference geometry remains post-hoc. At this research checkpoint, Build44 was the latest qualified production milestone.
+
+
+## Build67 observability-only profiling
+
+Build67 starts from the qualified Build66 path and changes no recovery decision. It records deep-fallback geometry, pixel-plane preparation, qualification and decode wall time, separates protected-margin sampling worker time from list/Hamming/HMAC worker time, and counts physical/speculative batch work separately from the unchanged logical Build64 telemetry. Build66 remains the qualified baseline. See [[Build67 Deep Recovery Profiling|Build67-Deep-Recovery-Profiling]].
+
+## Build65 result / Build66 qualified performance baseline
+
+Build65 passed the complete nine-photo exact-equivalence gate and reproduced all Build64 semantic telemetry, but it was not promoted because no matched Build64 `elapsed_ms` artifact exists and B/mild still required 828036 ms.
+
+Build66 preserves Build65 seed-parallel geometry and changes only protected-data scheduling after the bank is frozen and qualified: qualified candidates are evaluated in bounded parallel batches, then consumed strictly in Build64 order. The same-host gate preserved exact semantics while B/mild improved 1.522x and the full matrix improved 8.3%; Build66 is now the qualified smartphone baseline. See [[Build65 Deterministic Seed-Parallel Recovery|Build65-Deterministic-Seed-Parallel-Recovery]] and [[Build66 Ordered Parallel Decode|Build66-Ordered-Parallel-Decode]].

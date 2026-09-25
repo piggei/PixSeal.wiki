@@ -175,3 +175,20 @@ Build64 qualified deep recovery baseline
   source: docs/V4_BUILD64_PHONE_RECOVERY_QUALIFIED.md
   wiki:   Build64-Deep-Recovery-Qualified-Baseline.md
   evidence: complete retained nine-photo Go 1.26.0 physical matrix PASS; B/mild authenticates through Build64; B/angle and all controls reject
+
+
+Build65 deterministic seed-parallel recovery
+  source: docs/V4_BUILD65_PARALLEL_RECOVERY.md
+  wiki:   Build65-Deterministic-Seed-Parallel-Recovery.md
+  evidence: Go 1.26.0 exact semantic equivalence gate PASS; Build65 not promoted because timing benefit was not established strongly enough at that checkpoint
+
+Build66 ordered parallel protected-data decode
+  source: docs/V4_BUILD66_PARALLEL_DECODE.md
+  wiki:   Build66-Ordered-Parallel-Decode.md
+  evidence: Go 1.26.0 same-host equivalence/performance gate PASS; exact Build64/65 semantics, B/mild 1.522x faster, full nine-photo matrix 8.3% faster; Build66 promoted as qualified baseline
+
+Build67 deep recovery profiling
+  source: docs/V4_BUILD67_DEEP_RECOVERY_PROFILE.md
+  wiki:   Build67-Deep-Recovery-Profiling.md
+  evidence: observability-only candidate; exact Build66 semantics required; private retained-corpus profile pending; Build66 remains qualified baseline
+

@@ -117,4 +117,21 @@ Build63 uses: complete frozen Build62 fourth-pair bank -> proposal-only 1 px coo
 
 ## Build64 promotion ordering
 
-Build64 is not another oracle-driven optimizer step. It preserves all qualified Build44 smartphone paths first. Only after those paths fail does the final fallback regenerate the bounded Build63-derived bank using public structure/proposal evidence only. The complete bank is frozen before any qualification or key-dependent work. Held-out/full-pilot qualification creates the eligible decode subset; the unchanged list decoder/HMAC is then attempted in deterministic bank order. Build64 production promotion required the full nine-photo physical matrix: controls reject, all previously required Build44 passes remain authenticated without invoking Build64, B/mild authenticates through Build64, and B/angle remains rejected. That gate passed under Go 1.26.0, so Build64 is now the qualified smartphone baseline.
+Build64 is not another oracle-driven optimizer step. It preserves all qualified Build44 smartphone paths first. Only after those paths fail does the final fallback regenerate the bounded Build63-derived bank using public structure/proposal evidence only. The complete bank is frozen before any qualification or key-dependent work. Held-out/full-pilot qualification creates the eligible decode subset; the unchanged list decoder/HMAC is then attempted in deterministic bank order. Build64 production promotion required the full nine-photo physical matrix: controls reject, all previously required Build44 passes remain authenticated without invoking Build64, B/mild authenticates through Build64, and B/angle remains rejected. That gate passed under Go 1.26.0, so Build64 became the qualified smartphone baseline at that checkpoint; Build66 later superseded it with exact semantics.
+
+
+## Performance-only promotion rule
+
+Build65 establishes a distinct rule for performance refactors: concurrency may change scheduling but must not change the frozen geometry set, bank order, qualification order, decode order, thresholds or authentication result. A performance candidate is promoted only after semantic equivalence and useful same-host timing improvement are both demonstrated.
+
+
+Build66 refines that rule for speculative parallel data work: physical evaluation may run ahead inside a bounded batch, but semantic consumption must remain strictly ordered. Any result after the first logical HMAC success is discarded from payload selection, max-confidence and logical counters. This keeps scheduling optimizations observationally equivalent to the qualified serial path.
+
+
+### Build66 qualified result
+
+The same-host Build66 gate demonstrates the promotion rule in practice: scheduling changed, semantics did not. Exact Build64/65 geometry/decode counters and outcomes were preserved, while B/mild improved 1.522x and the complete matrix improved 8.3%. Build66 is therefore the current qualified baseline for further performance work.
+
+### Build67 profiling rule
+
+Build67 makes implementation cost observable without changing semantic evidence. Logical Build64 counters remain authoritative; physical Build67 counters may include speculative candidates from a Build66 batch but cannot affect selection or authentication. Stage timings are evidence for choosing a later implementation optimization, never evidence for changing score, threshold, geometry rank, ECC/Hamming behavior or HMAC semantics. Build66 remains the qualified baseline while Build67 profiling is evaluated.

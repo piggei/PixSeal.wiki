@@ -5,7 +5,7 @@ make v4-build64-phone-recovery-test
 make v4-build64-phone-physical-test
 ```
 
-The complete retained nine-photo matrix passes under Go 1.26.0. Controls front/mild/angle exercise the fallback and reject; A/front, A/mild, A/angle and B/front authenticate through their existing historical paths without reaching Build64; B/mild authenticates exact `v4-b38-phone-b` through Build64; B/angle exercises Build64 and remains rejected. Build64 supersedes Build44 as the qualified smartphone physical-recovery baseline.
+The complete retained nine-photo matrix passes under Go 1.26.0. Controls front/mild/angle exercise the fallback and reject; A/front, A/mild, A/angle and B/front authenticate through their existing historical paths without reaching Build64; B/mild authenticates exact `v4-b38-phone-b` through Build64; B/angle exercises Build64 and remains rejected. Build64 superseded Build44 at that checkpoint; Build66 later superseded Build64 after exact semantic equivalence plus same-host performance qualification.
 
 ```text
 controls 3/3 reject
@@ -245,3 +245,29 @@ make v4-build58-phone-second-pair-sibling-stencil-diagnostic
 ```
 
 The diagnostic must freeze both blind sibling banks before reference/SIFT registration. A research `PASS` or a `second-pair-sibling-qualified-gain` label does not modify production behavior; only HMAC-authenticated blind recovery can motivate a separately gated production candidate.
+
+
+## Build65 deterministic seed-parallel equivalence gate — PASS
+
+The qualified Go 1.26.0 Build65 host run passes the complete retained nine-photo matrix and reproduces exact Build64 deep-recovery seed/evaluation/bank/qualification/decode/list-frame counts on every fallback case. `build65-parallel` reports eight seed workers on the measured host. Build65 is not promoted because Build64 lacks matched per-image timing and B/mild remains expensive at 828036 ms.
+
+## Build66 ordered parallel decode equivalence/performance gate
+
+`make v4-build66-phone-physical-test` requires the same exact Build64 semantic counters and outcomes, plus `build65-parallel` and `build66-decode-parallel` scheduling telemetry on fallback cases. Qualification remains serial and unchanged. The Build66 decode results are consumed in original candidate order, preserving the first logical HMAC success. When the retained Build65 matrix is present, the report also records Build65 baseline milliseconds and per-image `speedup_vs_build65`. Timing remains separate from correctness. The same-host result passed exact equivalence and showed a useful gain, so Build66 is now the qualified baseline.
+
+
+### Build66 qualified host result — 2026-09-25
+
+The complete nine-photo gate passed with exact Build64/65 semantic telemetry and outcomes. Same-host B/mild improved 828036 -> 544038 ms (1.522x), and total matrix time improved 2372255 -> 2175687 ms (-8.3%). Build66 is promoted as the current qualified smartphone baseline.
+
+## Build67 deep-recovery profiling gate
+
+Build67 is a research/observability gate, not a new qualification baseline. Run:
+
+```bash
+make v4-build67-phone-profile-test
+make v4-build67-phone-physical-test
+```
+
+The physical gate must reproduce every Build64/65/66 outcome and logical counter exactly, while adding `build67-profile` stage timing and physical-work telemetry. It writes `build67-phone-profile.tsv/.md` under `v4-phone private/build67-diagnostics/`. Any Build66 timing comparison is informational; Build67 remains non-promoted and is used only to select the first Build68 implementation optimization.
+

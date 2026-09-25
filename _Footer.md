@@ -1,1 +1,1 @@
-PixSeal · current development snapshot `v0.3.0-build64` · stable release baseline `v0.2.0` · Build64 qualification: Go 1.26.0 nine-photo smartphone physical matrix PASS · source-available for noncommercial use under PolyForm Noncommercial 1.0.0.
+PixSeal · current development snapshot `v0.3.0-build67` · qualified smartphone baseline `v0.3.0-build66` · Build67 observability-only deep-recovery profiling · stable release baseline `v0.2.0` · source-available for noncommercial use under PolyForm Noncommercial 1.0.0.
