@@ -37,6 +37,10 @@
 - [Build65 — Deterministic Seed-Parallel Recovery](Build65-Deterministic-Seed-Parallel-Recovery)
 - [Build66 — Ordered Parallel Decode Qualified Baseline](Build66-Ordered-Parallel-Decode)
 - [Build67 — Deep Recovery Profiling](Build67-Deep-Recovery-Profiling)
+- [Build68 — Qualified Qualification Plane Reuse Baseline](Build68-Qualification-Plane-Reuse)
+- [Build69 — Geometry Generation Profiling](Build69-Geometry-Generation-Profiling)
+- [Build70 — Dominant Seed Genealogy Profiling](Build70-Dominant-Seed-Genealogy-Profiling)
+- [Build71 — Ordered Generation-Four Parallel](Build71-Ordered-Generation4-Parallel)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)

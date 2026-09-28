@@ -1,6 +1,6 @@
 # Build66 — deterministic ordered-parallel protected-data decode
 
-Build66 is the **current qualified smartphone performance baseline**, built from the qualified Build64 recovery semantics. It keeps the semantically equivalent Build65 seed-parallel blind geometry scheduling and moves the next experiment to the expensive protected-data decode stage.
+Build66 is the **historical qualified ordered-parallel smartphone milestone**, built from the qualified Build64 recovery semantics and later superseded by Build68. It keeps the semantically equivalent Build65 seed-parallel blind geometry scheduling and moves the next experiment to the expensive protected-data decode stage.
 
 The Format-v4 encoder, locked pilot, strength 48, proposal score, geometry bounds, qualification, ECC/Hamming, whitening/HMAC domains, thresholds, quorums and fallback ordering remain unchanged.
 
@@ -74,7 +74,7 @@ make v4-build66-phone-physical-test
 
 If the retained Build65 matrix is present, the Build66 report includes Build65 `elapsed_ms` and per-image `speedup_vs_build65`. Timing is informational and separate from correctness.
 
-The same-host gate satisfied both promotion conditions; Build66 supersedes Build64 as the current qualified smartphone baseline.
+The same-host gate satisfied both promotion conditions; Build66 superseded Build64 at that checkpoint and was later superseded by Build68.
 
 
 ## Qualified host result — 2026-09-25
@@ -83,4 +83,4 @@ The complete retained nine-photo Go 1.26.0 gate passed with exact Build64/65 sem
 
 On the same host used for Build65, B/mild improved from **828036 ms** to **544038 ms** (**1.522x**, **-34.3%**). The complete matrix improved from **2372255 ms** to **2175687 ms** (**1.090x**, **-8.3%**). The qualification artifact used the qualified decoder before a packaging-only correction renamed the accidentally generated `build65-phone-matrix.*` files to `build66-phone-matrix.*`; runtime semantics are unchanged.
 
-**Decision:** Build66 is promoted as the current qualified smartphone baseline.
+**Decision at the Build66 checkpoint:** Build66 was promoted as the qualified smartphone baseline; Build68 later superseded it after exact two-run equivalence and reproducible qualification improvement.

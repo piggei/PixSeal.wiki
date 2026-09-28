@@ -1,6 +1,14 @@
+> **Current performance research:** Build70 passed exact semantic equivalence and localized the dominant branch to a large independent fourth-generation region. Build71 parallelizes only those frozen generation-four subtrees while preserving the qualified Build68 bank/order and decoder semantics.
+
+## Build69 active research status — geometry-generation profiling
+
+Build68 is the current qualified smartphone baseline. Build69/70 were observability-only wrappers that first exposed a runaway seed and then localized its genealogy. Build71 is the first geometry-scheduling optimization after those profiles: seed prefixes are evaluated through `sibling3`, all fourth-generation inputs are frozen in original order, independent `single4/pair4/continuation4` subtrees run in one bounded pool, and results are committed in original order before unchanged Build68 qualification and Build66 ordered decode.
+
+See [Build69 — Geometry Generation Profiling](Build69-Geometry-Generation-Profiling).
+
 ## Build64 qualified production status
 
-Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix passed under Go 1.26.0, so Build64 replaced Build44 at that checkpoint. Build66 later preserved those semantics exactly and became the current qualified smartphone baseline after the same-host performance gate.
+Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix passed under Go 1.26.0, so Build64 replaced Build44 at that checkpoint. Build66 later preserved those semantics exactly and qualified ordered-parallel decode; Build68 now preserves those semantics while reusing the post-freeze pixel plane and is the current qualified smartphone baseline.
 
 See [Build64 — Deep Recovery Qualified Baseline](Build64-Deep-Recovery-Qualified-Baseline).
 
@@ -198,10 +206,17 @@ The qualified Build57 host artifact improves B/mild further to a 26.968 px quali
 
 ## Build67 observability-only profiling
 
-Build67 starts from the qualified Build66 path and changes no recovery decision. It records deep-fallback geometry, pixel-plane preparation, qualification and decode wall time, separates protected-margin sampling worker time from list/Hamming/HMAC worker time, and counts physical/speculative batch work separately from the unchanged logical Build64 telemetry. Build66 remains the qualified baseline. See [[Build67 Deep Recovery Profiling|Build67-Deep-Recovery-Profiling]].
+Build67 starts from the qualified Build66 path and changes no recovery decision. It records deep-fallback geometry, pixel-plane preparation, qualification and decode wall time, separates protected-margin sampling worker time from list/Hamming/HMAC worker time, and counts physical/speculative batch work separately from the unchanged logical Build64 telemetry. At that profiling checkpoint Build66 remained the qualified baseline. See [[Build67 Deep Recovery Profiling|Build67-Deep-Recovery-Profiling]].
 
 ## Build65 result / Build66 qualified performance baseline
 
 Build65 passed the complete nine-photo exact-equivalence gate and reproduced all Build64 semantic telemetry, but it was not promoted because no matched Build64 `elapsed_ms` artifact exists and B/mild still required 828036 ms.
 
-Build66 preserves Build65 seed-parallel geometry and changes only protected-data scheduling after the bank is frozen and qualified: qualified candidates are evaluated in bounded parallel batches, then consumed strictly in Build64 order. The same-host gate preserved exact semantics while B/mild improved 1.522x and the full matrix improved 8.3%; Build66 is now the qualified smartphone baseline. See [[Build65 Deterministic Seed-Parallel Recovery|Build65-Deterministic-Seed-Parallel-Recovery]] and [[Build66 Ordered Parallel Decode|Build66-Ordered-Parallel-Decode]].
+Build66 preserves Build65 seed-parallel geometry and changes only protected-data scheduling after the bank is frozen and qualified: qualified candidates are evaluated in bounded parallel batches, then consumed strictly in Build64 order. The same-host gate preserved exact semantics while B/mild improved 1.522x and the full matrix improved 8.3%; Build66 became the qualified baseline at that checkpoint and was later superseded by Build68. See [[Build65 Deterministic Seed-Parallel Recovery|Build65-Deterministic-Seed-Parallel-Recovery]] and [[Build66 Ordered Parallel Decode|Build66-Ordered-Parallel-Decode]].
+
+
+## Build68 qualification pixel-plane reuse
+
+The returned Build67 profile preserves exact Build66 semantics and identifies serial qualification as the dominant B/mild implementation cost: 307583 ms qualification versus 35828 ms ordered decode wall. The full-pilot detector was rebuilding the same image raster into a fresh `pixelPlane` for each candidate even though the recovery path already owned one.
+
+Build68 adds a separate exact plane-consuming detector and uses the existing post-freeze plane through full-pilot qualification and protected-data sampling. No geometry, threshold, candidate order, Build66 batch scheduling, ECC/Hamming or HMAC behavior changes. Two independent retained Build68 physical gates then passed exact semantic equivalence. B/mild qualification fell from Build67 307583 ms to 58374 / 64253 ms while all logical counters, HMAC/payload outcomes, controls and B/angle rejection remained unchanged. Build68 is now the qualified smartphone baseline. See [[Build68 Qualification Plane Reuse|Build68-Qualification-Plane-Reuse]].

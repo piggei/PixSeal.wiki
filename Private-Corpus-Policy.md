@@ -114,3 +114,8 @@ Build66 reuses the same retained Build38 nine-photo corpus and writes logs/matri
 ## Build67 private profiling output
 
 Build67 reuses the same retained Build38 nine-photo corpus and writes only under `v4-phone private/build67-diagnostics/`. The profile contains exact semantic-equivalence checks plus stage timings and physical-work counters. These logs/matrices remain private and are not shipped in source or release archives. Build67 does not change the qualified baseline.
+
+
+## Build68 private equivalence/performance output
+
+Build68 reuses the same retained Build38 nine-photo corpus and writes only under `v4-phone private/build68-diagnostics/`. The report must preserve exact Build64/65/66 semantic counters and outcomes while recording Build68 stage timing, whole-command comparison against Build66, and qualification/deep comparison against the returned Build67 profile when available. These logs/matrices remain private and are never shipped in source or release archives. Two independent Build68 gates passed and Build68 is now the qualified baseline; the retained diagnostics remain reproducibility evidence.

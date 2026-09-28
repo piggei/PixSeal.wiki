@@ -1,10 +1,26 @@
+## Build71 — ordered generation-four parallel performance candidate
+
+Build70 passed the qualified-host retained matrix and localized the critical path to already-independent fourth-generation proposal-only subtrees. Build71 preserves Build68 semantics and the exact Build64 bank/order while scheduling those frozen subtrees in one bounded global worker pool and restoring results by original task index. Build68 remains the current qualified smartphone baseline. See [Build71 Ordered Generation-Four Parallel](Build71-Ordered-Generation4-Parallel).
+
+## Build70 — dominant-seed genealogy profiling snapshot
+
+Build69's qualified-host gate passed semantic equivalence and showed that one seed branch consumes almost the entire seed-parallel critical path. Build70 keeps Build68 qualified semantics frozen and adds only dominant-seed identity plus per-generation evaluation/state telemetry. Build68 remains the current qualified smartphone baseline.
+
+## Build69 — geometry-generation profiling snapshot
+
+Build68 was promoted after two independent Go 1.26.0 physical runs reproduced exact semantics and the qualification-plane speedup. Build69 keeps Build68 as the qualified smartphone baseline and adds observability only around the remaining blind geometry cost: initial geometry plane preparation, Build47 freeze, parallel seed wall/worker time, and per-seed duration/evaluation/bank ranges. Its private nine-photo run is a profiling/equivalence gate, not a promotion gate. See [Build69 Geometry Generation Profiling](Build69-Geometry-Generation-Profiling).
+
+## Build68 — qualified qualification pixel-plane reuse baseline
+
+Build67 completed the retained physical profile with exact semantic equivalence. B/mild spent 307583 ms in qualification versus 35828 ms in ordered decode wall, while only 5 candidates were speculative and list/Hamming/HMAC worker time was 7061 ms. Inspection showed repeated `newPixelPlane(img)` work inside the historical full-pilot detector. Build68 adds a separate plane-consuming detector and qualifier that reuse the already-built post-freeze raster without changing score arithmetic, thresholds, bank order, Build66 batching or HMAC semantics. Two independent Go 1.26.0 physical gates then passed exact semantics; B/mild qualification fell to 58374 / 64253 ms and Build68 was promoted as the current qualified smartphone baseline. See [Build68 Qualification Plane Reuse](Build68-Qualification-Plane-Reuse).
+
 ## Build67 — deep-recovery profiling snapshot
 
-Build67 starts from the qualified Build66 smartphone path and changes observability only. It preserves exact Build64/65/66 logical semantics while measuring geometry, pixel-plane preparation, qualification and decode wall time, physical versus logical decode/list work, speculative winning-batch work, and summed protected-margin sampling versus list/Hamming/HMAC worker time. Build66 remains the qualified baseline; the Build67 host profile selects the first Build68 implementation optimization. See [Build67 Deep Recovery Profiling](Build67-Deep-Recovery-Profiling).
+Build67 starts from the qualified Build66 smartphone path and changes observability only. It preserves exact Build64/65/66 logical semantics while measuring geometry, pixel-plane preparation, qualification and decode wall time, physical versus logical decode/list work, speculative winning-batch work, and summed protected-margin sampling versus list/Hamming/HMAC worker time. At that checkpoint Build66 remained the qualified baseline; the Build67 host profile selected the first Build68 implementation optimization. See [Build67 Deep Recovery Profiling](Build67-Deep-Recovery-Profiling).
 
 ## Build66 — deterministic ordered-parallel decode qualified baseline
 
-Build66 preserves the exact Build64 recovery semantics and the Build65 seed-stable bank while evaluating already-qualified protected-data candidates in bounded ordered batches. The complete same-host gate reproduced every semantic counter and outcome; B/mild improved 1.522x and the full matrix improved 8.3%. Build66 is the current qualified smartphone baseline. See [Build66 Ordered Parallel Decode](Build66-Ordered-Parallel-Decode).
+Build66 preserves the exact Build64 recovery semantics and the Build65 seed-stable bank while evaluating already-qualified protected-data candidates in bounded ordered batches. The complete same-host gate reproduced every semantic counter and outcome; B/mild improved 1.522x and the full matrix improved 8.3%. Build66 became the qualified ordered-parallel smartphone milestone and was later superseded by Build68. See [Build66 Ordered Parallel Decode](Build66-Ordered-Parallel-Decode).
 
 ## Build64 — qualified deep phone recovery baseline
 

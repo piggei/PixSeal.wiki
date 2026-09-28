@@ -16,7 +16,7 @@ repository.
 5. Commit and push:
 
    git add .
-   git commit -m "Document Build67 deep recovery profiling snapshot"
+   git commit -m "Document Build69 geometry profiling over qualified Build68"
    git push
 
 GitHub uses _Sidebar.md and _Footer.md automatically as the custom Wiki sidebar

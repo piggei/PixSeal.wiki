@@ -44,6 +44,11 @@ Smartphone Recovery
   - docs/V4_BUILD62_FOURTH_PAIR_ESCAPE.md
   - docs/V4_BUILD63_FOURTH_PAIR_CONTINUATION.md
   - docs/V4_BUILD64_PHONE_RECOVERY_QUALIFIED.md
+  - docs/V4_BUILD65_PARALLEL_RECOVERY.md
+  - docs/V4_BUILD66_PARALLEL_DECODE.md
+  - docs/V4_BUILD67_DEEP_RECOVERY_PROFILE.md
+  - docs/V4_BUILD68_QUALIFICATION_PLANE_REUSE.md
+  - docs/V4_BUILD69_GEOMETRY_PROFILE.md
 
 Testing and Qualification
   - docs/RESULTS.md
@@ -190,5 +195,24 @@ Build66 ordered parallel protected-data decode
 Build67 deep recovery profiling
   source: docs/V4_BUILD67_DEEP_RECOVERY_PROFILE.md
   wiki:   Build67-Deep-Recovery-Profiling.md
-  evidence: observability-only candidate; exact Build66 semantics required; private retained-corpus profile pending; Build66 remains qualified baseline
+  evidence: retained Go 1.26.0 semantic PASS; B/mild profile 288049 ms geometry / 307583 ms qualification / 35828 ms ordered decode wall; Build66 remains qualified baseline
 
+Build68 qualified plane-reuse baseline
+  source: docs/V4_BUILD68_QUALIFICATION_PLANE_REUSE.md
+  wiki:   Build68-Qualification-Plane-Reuse.md
+  evidence: two independent Go 1.26.0 retained-corpus gates supplied 2026-09-25 and 2026-09-28; exact semantic equivalence; B/mild qualification 58374 / 64253 ms versus Build67 307583 ms
+
+Build69 geometry-generation profiling — completed
+  source: docs/V4_BUILD69_GEOMETRY_PROFILE.md
+  wiki:   Build69-Geometry-Generation-Profiling.md
+  evidence: retained Go 1.26.0 semantic-equivalence PASS on 2026-09-28; max seed consumes 96.2-99.7% of seed-parallel wall time in every deep-recovery case; Build68 remains qualified baseline
+
+Build70 dominant-seed genealogy profiling — completed
+  source: docs/V4_BUILD70_SEED_GENEALOGY_PROFILE.md
+  wiki:   Build70-Dominant-Seed-Genealogy-Profiling.md
+  evidence: retained Go 1.26.0 semantic-equivalence PASS on 2026-09-28; B/mild dominant seed 67 contributes 73922/79131 seed evals and B/angle seed 98 contributes 267775/334749; generation four selected for Build71; Build68 remains qualified baseline
+
+Build71 ordered generation-four parallel performance candidate
+  source: docs/V4_BUILD71_GEN4_PARALLEL.md
+  wiki:   Build71-Ordered-Generation4-Parallel.md
+  evidence: Build70-selected scheduling-only candidate; exact Build64 prefix through sibling3, bounded global generation-four pool, strict original-index commit; physical gate pending; Build68 remains qualified baseline

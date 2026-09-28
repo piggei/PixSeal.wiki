@@ -1,4 +1,17 @@
+## Build71 ordering
+
+Build71 preserves the public-only geometry evidence and exact Build64 operation set. It first runs every selected seed only through `sibling3`, stores all resulting hypotheses in exact seed/traversal order, freezes that task list, evaluates independent `single4 -> pair4 -> continuation4` subtrees in one bounded worker pool, stores each output by frozen task index, and concatenates strictly by that index. Only after the complete bank is frozen do unchanged Build68 qualification and Build66 ordered protected-data decode run. Task scheduling never reads key material, payload, ECC or HMAC.
+
+## Build69 measurement-before-optimization rule
+
+After Build68 qualification, geometry generation is the dominant remaining deep-recovery cost. Build69 deliberately profiles the exact qualified geometry computation before proposing an optimization. Timing may identify freeze cost, seed-work cost or load imbalance, but it must **not** drive geometry selection, ranking, pruning, score changes or threshold changes. Protected data, ECC, HMAC, known payload and reference/oracle geometry remain forbidden inputs to geometry decisions.
+
 # Research Methodology
+
+## Build70 ordering
+
+Build70 uses exactly: Build47 public-proposal freeze -> unchanged top4-per-pair seed selection -> independent Build64 seed search with observational counters only -> results restored to original seed slots -> complete bank freeze -> Build68 held-out qualification using the reusable pixel plane -> Build66 ordered protected-data batches -> HMAC final authentication. The dominant seed is identified **after all seed branches complete** as the maximum public-work evaluation count (stable original-order tie break); its identity and stage counters cannot affect geometry generation, retention or ordering.
+
 
 PixSeal's development process is intentionally conservative because geometry search can easily overfit a small physical corpus.
 
@@ -130,8 +143,13 @@ Build66 refines that rule for speculative parallel data work: physical evaluatio
 
 ### Build66 qualified result
 
-The same-host Build66 gate demonstrates the promotion rule in practice: scheduling changed, semantics did not. Exact Build64/65 geometry/decode counters and outcomes were preserved, while B/mild improved 1.522x and the complete matrix improved 8.3%. Build66 is therefore the current qualified baseline for further performance work.
+The same-host Build66 gate demonstrates the promotion rule in practice: scheduling changed, semantics did not. Exact Build64/65 geometry/decode counters and outcomes were preserved, while B/mild improved 1.522x and the complete matrix improved 8.3%. Build66 became the qualified baseline for the next performance step and is now superseded by Build68.
 
 ### Build67 profiling rule
 
-Build67 makes implementation cost observable without changing semantic evidence. Logical Build64 counters remain authoritative; physical Build67 counters may include speculative candidates from a Build66 batch but cannot affect selection or authentication. Stage timings are evidence for choosing a later implementation optimization, never evidence for changing score, threshold, geometry rank, ECC/Hamming behavior or HMAC semantics. Build66 remains the qualified baseline while Build67 profiling is evaluated.
+Build67 makes implementation cost observable without changing semantic evidence. Logical Build64 counters remain authoritative; physical Build67 counters may include speculative candidates from a Build66 batch but cannot affect selection or authentication. Stage timings are evidence for choosing a later implementation optimization, never evidence for changing score, threshold, geometry rank, ECC/Hamming behavior or HMAC semantics. Build66 remained the qualified baseline while Build67 profiling was evaluated.
+
+
+### Build68 implementation-equivalence rule
+
+Build68 is selected from measured Build67 evidence and changes implementation only. The full-pilot detector may consume an already-materialized `pixelPlane`, but residue accumulation, origin search, score arithmetic, thresholds, candidate order and authentication semantics must remain exact. The historical image-based detector remains available for direct equality tests. The private physical gate must pass semantic equivalence before any timing improvement is interpreted. Two independent Build68 physical gates later passed exact semantic equivalence and reproduced the qualification speedup, satisfying this rule; Build68 is now the current qualified smartphone baseline.

@@ -1,6 +1,6 @@
 # Build67 — deep-recovery profiling
 
-Build67 is an **observability-only research snapshot** built directly on the qualified Build66 smartphone baseline. Build66 remains the qualified baseline.
+Build67 is an **observability-only research snapshot** built directly on the then-qualified Build66 smartphone baseline. Build66 remained the qualified baseline during profiling; Build68 later superseded it after qualification.
 
 Build67 changes no Format-v4 encoder field, locked pilot, strength, proposal score, search bound, qualification threshold, ECC/Hamming rule, whitening/HMAC domain, fallback order, candidate order, or first-HMAC behavior.
 
@@ -99,3 +99,10 @@ The retained `B/mild` profile chooses the Build68 implementation target:
 - material speculative suffix → test a scheduling-only reduction of wasted physical work while retaining strict logical order.
 
 No Build68 algorithm change should be selected before the Build67 physical profile is available.
+
+
+## Returned host result
+
+The retained Go 1.26.0 gate has now completed with semantic PASS on all nine cases. On B/mild the profile reports 631733 ms deep total: 288049 ms geometry, 272 ms one-time post-freeze plane preparation, 307583 ms qualification and 35828 ms ordered decode wall. Logical telemetry remains 937 bank / 935 qualified / 691 decode candidates / 2120047 list frames; physical decode executed 696 candidates, only 5 speculative. Summed list/Hamming/HMAC worker time is only 7061 ms.
+
+This evidence selected **Build68 qualification pixel-plane reuse** as the next experiment. See [[Build68 Qualification Plane Reuse|Build68-Qualification-Plane-Reuse]].

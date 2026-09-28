@@ -1,3 +1,25 @@
+## Build71 performance gates
+
+```bash
+make v4-build71-phone-gen4-parallel-test
+make v4-build71-phone-physical-test
+```
+
+These commands validate exact seed reassembly and run the retained nine-photo semantic/performance gate for ordered generation-four scheduling. Build68 remains the qualified baseline until Build71 is reproduced and promoted. Deep-fallback diagnostics add:
+
+```text
+build71-gen4-parallel: attempted=true prefix-workers=... gen4-workers=... gen4-tasks=... geometry-plane-prep-ms=... geometry-freeze-ms=... prefix-wall-ms=... prefix-worker-ms=... gen4-wall-ms=... gen4-worker-ms=... gen4-min-ms=... gen4-median-ms=... gen4-max-ms=... gen4-min-evals=... gen4-max-evals=... gen4-min-bank=... gen4-max-bank=...
+```
+
+## Build70 research gates
+
+```bash
+make v4-build70-phone-seed-genealogy-test
+make v4-build70-phone-physical-test
+```
+
+These commands profile the dominant geometry seed on the private retained smartphone corpus. Build70 is diagnostic only; Build68 remains the qualified baseline.
+
 ## Build64 phone recovery telemetry
 
 `v4-extract-phone` now contains the Build64 production-candidate fallback after all Build44-qualified paths. When reached it emits `build64-recovery:` telemetry with seeds, geometry evaluations, frozen bank size, qualified count, decode/list work and authentication status. The deep geometry bank is proposal-only and frozen before qualification/HMAC.
@@ -284,7 +306,7 @@ pixseal v4-diagnose-phone-second-pair-sibling \
 This command reproduces the complete Build57 blind bank and evaluates every independent +/-1 px sibling from each retained post-second-pair continuation state. Geometry is frozen before qualification/HMAC; no reference/oracle input is accepted.
 
 
-## Build65 / Build66 scheduling and Build67 profiling telemetry
+## Build65–69 deep-recovery scheduling and profiling telemetry
 
 The `v4-extract-phone` interface is unchanged. When the deep Build64 recovery path is reached, stderr keeps the semantic `build64-recovery:` line. Build65 adds seed scheduling telemetry:
 
@@ -303,6 +325,22 @@ Build67 keeps those lines unchanged and adds observability only when deep recove
 ```text
 build67-profile: attempted=true total-ms=... geometry-ms=... plane-prep-ms=... qualification-ms=... decode-wall-ms=... physical-decode-candidates=... speculative-candidates=... physical-profiles=... physical-list-frames=... sampling-worker-ms=... list-worker-ms=...
 ```
+
+Build68 keeps the semantic Build64/65/66 lines unchanged and, when its qualified deep path runs, adds:
+
+```text
+build68-plane-reuse: attempted=true total-ms=... geometry-ms=... plane-prep-ms=... qualification-ms=... decode-wall-ms=... physical-decode-candidates=... speculative-candidates=... physical-profiles=... physical-list-frames=... sampling-worker-ms=... list-worker-ms=...
+```
+
+The Build68 line reports the qualified plane-reuse path that reuses the already-built post-freeze pixel plane during full-pilot qualification. It does not introduce a new score, threshold or candidate order.
+
+Build69 keeps all qualified Build68/Build66 semantic lines unchanged and adds geometry-generation timing only:
+
+```text
+build69-geometry-profile: attempted=true plane-prep-ms=... freeze-ms=... seed-wall-ms=... seed-worker-ms=... seed-min-ms=... seed-median-ms=... seed-max-ms=... seed-min-evals=... seed-max-evals=... seed-min-bank=... seed-max-bank=...
+```
+
+The Build69 line is observational. It measures the unchanged freeze and seed-parallel geometry work and must not be interpreted as a new geometry decision path.
 
 `workers=0` is expected when a fallback bank has no qualified protected-data candidates.
 

@@ -1,19 +1,33 @@
-## Current — after Build66 qualification
+## Current — Build71 ordered generation-four parallel candidate over qualified Build68
 
-Build66 is the qualified smartphone baseline. It preserves the complete Build64 recovery semantics exactly while adding the qualified seed-parallel/ordered-parallel scheduling. The active Build67 snapshot changes observability only: it profiles the deep fallback before any Build68 implementation optimization is chosen. New experiments must start from this frozen semantic baseline rather than retuning the qualified path.
+Build68 is the qualified smartphone baseline. It preserves the complete Build66/Build64 recovery semantics exactly while reusing the already-built pixel plane during full-pilot qualification. Build67 selected that qualification optimization; Build69/70 subsequently localized the remaining geometry cost and selected Build71 scheduling. New experiments must start from the frozen Build68 semantic baseline rather than retuning the qualified path.
 
 # Roadmap
 
 PixSeal development follows qualification evidence rather than a fixed feature checklist.
 
-## Current priorities after Build66
+## Current priorities after Build68 qualification
 
 
-### Build67 profiling before Build68
+### Build71 ordered generation-four parallel performance candidate
 
-Run the retained nine-photo Build67 profiling gate and use the B/mild/negative-case measurements to identify the next implementation bottleneck. The first Build68 experiment must target only one measured cost center while preserving exact Build66 semantics. Candidate implementation areas are deterministic list/Hamming/HMAC work, projective margin sampling/buffer reuse, qualification implementation overhead, geometry allocation/caching, or speculative batch work.
+Build70 passed exact retained-corpus semantic equivalence and identified the fourth generation as the largest common independent region in the runaway branch: 56.5% of dominant-seed evaluations on `B/mild` and 73.4% on `B/angle`. Build71 preserves the exact Build64/68 search but splits scheduling into two deterministic barriers: bounded parallel seed prefixes through `sibling3`, then one global bounded worker pool for all frozen `single4 -> pair4 -> continuation4` subtrees, followed by original-index commit.
 
-Build67 itself is not promotable from timing. See [[Build67 Deep Recovery Profiling|Build67-Deep-Recovery-Profiling]].
+Build68 remains the qualified baseline. Build71 may be promoted only after exact 9/9 semantic equivalence and reproducible same-host performance evidence. See [[Build71 Ordered Generation-Four Parallel|Build71-Ordered-Generation4-Parallel]].
+
+### Build70 physical result
+
+Build70 passed the retained physical gate and selected Build71 without changing geometry semantics. Dominant branches were seed 67 (pair/rank 3/3) for `B/mild`, 73922/79131 seed evaluations, and seed 98 (6/4) for `B/angle`, 267775/334749. See [[Build70 Dominant Seed Genealogy Profiling|Build70-Dominant-Seed-Genealogy-Profiling]].
+
+### Build69 geometry-generation profiling — completed
+
+The retained Go 1.26.0 gate passed all nine semantic outcomes and exact deep counters. Build69 ruled out a broadly distributed seed workload and a simple "more workers" solution. See [[Build69 Geometry Generation Profiling|Build69-Geometry-Generation-Profiling]].
+
+### Build68 qualification pixel-plane reuse
+
+Build67 has completed the retained nine-photo profile with semantic PASS. B/mild spent 307583 ms in qualification, compared with 35828 ms ordered decode wall and only 7061 ms summed list/Hamming/HMAC worker time. Code inspection found that the historical full-pilot detector rebuilds `newPixelPlane(img)` for every candidate even though qualification already owns a reusable plane.
+
+Build68 changes only that implementation detail through a separate exact plane-consuming detector. Two independent Go 1.26.0 retained-corpus gates passed exact semantics; B/mild qualification averaged 61,313.5 ms versus Build67 307,583 ms. Build68 is now the qualified baseline. The next performance research target is geometry-generation cost, especially the B/angle negative path, without changing the qualified semantics. See [[Build68 Qualification Plane Reuse|Build68-Qualification-Plane-Reuse]].
 
 ### Broaden blind smartphone robustness
 
@@ -74,7 +88,7 @@ Promotion requires both:
 - exact Build64 semantic/evaluation/bank/qualification/logical-decode/list-frame telemetry and the unchanged nine-photo outcomes;
 - a useful same-host wall-clock improvement, measured against the retained Build65 timing matrix.
 
-Build66 is now the qualified baseline after exact same-host equivalence and useful performance gain. See [[Build65 Deterministic Seed-Parallel Recovery|Build65-Deterministic-Seed-Parallel-Recovery]] and [[Build66 Ordered Parallel Decode|Build66-Ordered-Parallel-Decode]].
+Build66 became the qualified baseline after exact same-host equivalence and useful performance gain; Build68 later superseded it. See [[Build65 Deterministic Seed-Parallel Recovery|Build65-Deterministic-Seed-Parallel-Recovery]] and [[Build66 Ordered Parallel Decode|Build66-Ordered-Parallel-Decode]].
 
 ## Build64 qualification — completed
 
