@@ -41,6 +41,11 @@
 - [Build69 — Geometry Generation Profiling](Build69-Geometry-Generation-Profiling)
 - [Build70 — Dominant Seed Genealogy Profiling](Build70-Dominant-Seed-Genealogy-Profiling)
 - [Build71 — Ordered Generation-Four Parallel](Build71-Ordered-Generation4-Parallel)
+- [Build72 — Prefix Stage Profiling](Build72-Prefix-Stage-Profiling)
+- [Build73 — Ordered Generation-Three Parallel](Build73-Ordered-Generation3-Parallel)
+- [Build74 — Build47 Freeze Profiling](Build74-Build47-Freeze-Profiling)
+- [Build75 — Ordered-Parallel Build47 Basins](Build75-Ordered-Basin-Parallel)
+- [Build76 — Ordered Generation-Two Parallel](Build76-Ordered-Generation2-Parallel)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)

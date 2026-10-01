@@ -1,6 +1,6 @@
 # Build70 — Dominant Seed Genealogy Profiling
 
-> **Status:** completed observability-only physical profile; semantic-equivalence PASS. **Build68 remains the current qualified smartphone baseline.**
+> **Status:** completed observability-only physical profile; semantic-equivalence PASS. **At this checkpoint Build68 remained the qualified smartphone baseline; it was later superseded by Build71 and Build73.**
 
 The qualified Go 1.26.0 Build69 physical gate reproduced the complete Build68 semantic matrix and exposed a severe load imbalance in the seed-parallel geometry stage. The median seed remains below one second, but one branch consumes nearly the entire seed wall time: `B/mild` 168398/169014 ms, `B/angle` 693395/695422 ms and `control/mild` 358584/360285 ms.
 

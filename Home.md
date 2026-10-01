@@ -1,4 +1,10 @@
-> Current development snapshot: **v0.3.0-build71** (ordered generation-four parallel performance candidate). Latest qualified production milestone: **v0.3.0-build68**.
+# PixSeal Wiki
+
+**Current qualified smartphone baseline:** Build75.  
+**Current development snapshot:** Build76, ordered generation-two parallel performance candidate.
+
+Build76 keeps Build75 ordered-parallel freeze and all protected-data semantics unchanged; it moves only the public geometry scheduling barrier from `sibling2` to `sibling1`, with deterministic ordered commit before the already-qualified gen3/gen4 pools.
+
 
 # PixSeal
 
@@ -20,13 +26,15 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 ## Current project status
 
-- **Current development snapshot:** `v0.3.0-build71` — ordered generation-four parallel performance candidate over Build68
+- **Current development snapshot:** `v0.3.0-build76` — ordered generation-two parallel performance candidate over qualified Build75
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
 - **Scanner path:** blind physical scanner recovery is qualified
-- **Smartphone path:** Build68 is the qualified Go 1.26.0 baseline. It preserves the Build66/Build64 recovery semantics exactly, including the historical `A/front`, `A/mild`, `A/angle` and `B/front` paths, authenticated `B/mild` deep recovery, all three control rejections and the `B/angle` rejection, while reusing the post-freeze pixel plane during full-pilot qualification.
-- **Active research:** Build70 completed with semantic-equivalence PASS and localized the critical path: generation four contributes 56.5% of dominant-seed work on `B/mild` and 73.4% on `B/angle`. Build71 freezes those independent subtrees in original order, evaluates them with one bounded global worker pool, and commits strictly by frozen index. Build68 remains the qualified baseline. See [[Build71 Ordered Generation-Four Parallel|Build71-Ordered-Generation4-Parallel]].
+- **Smartphone path:** Build75 is the qualified Go 1.26.0 baseline. Build76 is the active scheduling-only candidate; it keeps Build75 ordered-parallel freeze and all downstream semantics unchanged while moving the public geometry barrier to generation two.
+- **Current qualified smartphone baseline:** **Build75**. Two independent retained Go 1.26.0 gates preserve exact semantics. Full-matrix mean is 836,722.5 ms (~1.252x / -20.1% versus retained Build73). `B/mild` averages 202,688.5 ms and remains 79,259 / 937 / 935 / 691 / 2,120,047 with HMAC/payload PASS; `B/angle` averages 251,578 ms and remains 334,857 / 6,198 / 0 and REJECT. See [[Build75 Ordered Basin Parallel|Build75-Ordered-Basin-Parallel]].
+- **Build74 closed profiling checkpoint:** the retained Go 1.26.0 gate is 9/9 semantic-equivalence PASS. Deep-case freeze totals are 54.9–62.1 s; basin generation alone consumes 42.9–47.7 s (~77–79%) across exactly 16 tasks (4 production, 4 depth, 8 all-pairs), while pair scoring is the main remaining serial freeze cost. See [[Build74 Build47 Freeze Profiling|Build74-Build47-Freeze-Profiling]].
+- **Current research snapshot:** **Build76** keeps the qualified Build75 freeze unchanged, moves the public geometry barrier to `sibling1`, evaluates generation-two subtrees in one bounded pool and commits strictly by original task index before unchanged gen3/gen4 pools. See [[Build76 Ordered Generation2 Parallel|Build76-Ordered-Generation2-Parallel]].
 
 Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fallback only after Build41 rejects. Build44 does not retune that algorithm: it introduces project-controlled deterministic JPEG ingest and promotes Go 1.26.0 after the historical matrix passes. Build64 preserves those paths and adds the qualified deep fallback: `A/front` authenticates through Build43, `A/mild` through the existing Build42 data-list path, `A/angle` plus `B/front` through the existing direct Build41 path, `B/mild` through Build64, and `B/angle` remains rejected.
 
@@ -34,7 +42,7 @@ Build43 final qualification completed on 2026-09-23 with **62 all-test targets**
 
 Build63 is closed as `fourth-pair-continuation-recovery`: B/mild freezes 937 continuation states, 935 qualify and exactly one authenticates; the HMAC-positive state has proposal 0.302815, validation 0.240486 and post-hoc oracle error 28.868 px. B/angle freezes 6198 states with 0 qualified/authenticated. **Build64 became the qualified deep-recovery baseline at that checkpoint**: the complete nine-photo gate passed under Go 1.26.0, preserving every historical Build44 PASS path, authenticating B/mild through the deep fallback and keeping B/angle plus all controls rejected. Build66 later superseded Build64 after an exact-equivalence performance gate.
 
-**Build65 closed as exact-equivalence PASS but was not promoted.** Build66 kept that proven seed-parallel geometry and added deterministic ordered-parallel decode of qualified protected-data candidates. The same-host Go 1.26.0 gate reproduced all Build64/65 semantic counters and outcomes exactly; B/mild improved from 828036 ms to 544038 ms (1.522x, -34.3%) and the full nine-photo matrix improved by 8.3%. **Build66 became the qualified ordered-parallel baseline. Build67 then identified repeated pixel-plane materialization as the dominant B/mild qualification cost. Two independent Build68 gates preserved exact semantics and reduced B/mild qualification to 58,374 / 64,253 ms from Build67 307,583 ms. Build68 is now the current qualified smartphone baseline.**
+**Build65 closed as exact-equivalence PASS but was not promoted.** Build66 kept that proven seed-parallel geometry and added deterministic ordered-parallel decode of qualified protected-data candidates. The same-host Go 1.26.0 gate reproduced all Build64/65 semantic counters and outcomes exactly; B/mild improved from 828036 ms to 544038 ms (1.522x, -34.3%) and the full nine-photo matrix improved by 8.3%. **Build66 became the qualified ordered-parallel milestone. Build68 then qualified exact pixel-plane reuse. Build69/70 localized the remaining geometry critical path, and two independent Build71 gates preserved exact semantics while reducing the full matrix to 1,233,478 / 1,263,623 ms from the retained Build68 reference 1,902,847 ms. Build71 became the qualified ordered-generation-four milestone; two later Build73 gates preserved exact semantics and promoted Build73 at that checkpoint; Build75 subsequently superseded it after two further exact-equivalence performance gates.**
 
 ## Core design rule
 

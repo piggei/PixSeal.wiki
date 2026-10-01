@@ -1,14 +1,18 @@
-> **Current performance research:** Build70 passed exact semantic equivalence and localized the dominant branch to a large independent fourth-generation region. Build71 parallelizes only those frozen generation-four subtrees while preserving the qualified Build68 bank/order and decoder semantics.
+> **Current qualified baseline:** Build73. Two independent retained Go 1.26.0 gates passed exact 9/9 equivalence and reproduced the ordered generation-three scheduling gain. Future work must preserve Build73 while profiling the remaining freeze/prefix2/gen3/gen4 cost.
+
+> **Current qualified baseline:** Build71. It parallelizes only frozen fourth-generation proposal-only subtrees, restores them in exact original order, and has passed two independent retained Go 1.26.0 qualification runs with exact Build68 semantics.
+
+Build72 preserved the complete Build71 semantic matrix and measured the third prefix generation as the dominant remaining public-only work on the difficult paths. Build73 therefore evaluates `single3/pair3/continuation3/sibling3` subtrees in one bounded global pool, commits them by frozen original index, and then feeds the unchanged Build71 generation-four pool. Two independent Build73 physical runs later passed exact semantics and promoted this scheduler as the current qualified baseline.
 
 ## Build69 active research status — geometry-generation profiling
 
-Build68 is the current qualified smartphone baseline. Build69/70 were observability-only wrappers that first exposed a runaway seed and then localized its genealogy. Build71 is the first geometry-scheduling optimization after those profiles: seed prefixes are evaluated through `sibling3`, all fourth-generation inputs are frozen in original order, independent `single4/pair4/continuation4` subtrees run in one bounded pool, and results are committed in original order before unchanged Build68 qualification and Build66 ordered decode.
+Build71 is the historical qualified ordered-generation-four milestone; Build75 is the current qualified smartphone baseline. Build69/70 were observability-only wrappers that first exposed a runaway seed and then localized its genealogy. Build71 evaluates seed prefixes through `sibling3`, freezes all fourth-generation inputs in original order, runs independent `single4/pair4/continuation4` subtrees in one bounded pool, and commits results in original order before unchanged Build68 qualification and Build66 ordered decode. Two retained runs reproduced exact semantics and a ~34.4% mean full-matrix reduction versus the retained Build68 timing reference.
 
 See [Build69 — Geometry Generation Profiling](Build69-Geometry-Generation-Profiling).
 
 ## Build64 qualified production status
 
-Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix passed under Go 1.26.0, so Build64 replaced Build44 at that checkpoint. Build66 later preserved those semantics exactly and qualified ordered-parallel decode; Build68 now preserves those semantics while reusing the post-freeze pixel plane and is the current qualified smartphone baseline.
+Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix passed under Go 1.26.0, so Build64 replaced Build44 at that checkpoint. Build66 later preserved those semantics exactly and qualified ordered-parallel decode; Build68 preserved those semantics while reusing the post-freeze pixel plane and became the qualified baseline at that checkpoint; Build73 is now current.
 
 See [Build64 — Deep Recovery Qualified Baseline](Build64-Deep-Recovery-Qualified-Baseline).
 
@@ -220,3 +224,11 @@ Build66 preserves Build65 seed-parallel geometry and changes only protected-data
 The returned Build67 profile preserves exact Build66 semantics and identifies serial qualification as the dominant B/mild implementation cost: 307583 ms qualification versus 35828 ms ordered decode wall. The full-pilot detector was rebuilding the same image raster into a fresh `pixelPlane` for each candidate even though the recovery path already owned one.
 
 Build68 adds a separate exact plane-consuming detector and uses the existing post-freeze plane through full-pilot qualification and protected-data sampling. No geometry, threshold, candidate order, Build66 batch scheduling, ECC/Hamming or HMAC behavior changes. Two independent retained Build68 physical gates then passed exact semantic equivalence. B/mild qualification fell from Build67 307583 ms to 58374 / 64253 ms while all logical counters, HMAC/payload outcomes, controls and B/angle rejection remained unchanged. Build68 is now the qualified smartphone baseline. See [[Build68 Qualification Plane Reuse|Build68-Qualification-Plane-Reuse]].
+
+## Build74 result and Build75 candidate
+
+The retained Build74 Go 1.26.0 physical gate passed the complete 9/9 semantic matrix over qualified Build73. The residual Build47 freeze is dominated by basin generation: 42.9–47.7 s of 54.9–62.1 s total freeze in every deep case, from exactly 16 basin tasks (4 production, 4 depth, 8 all-pairs). Build75 therefore preserves the exact Build47 task order, computes those public-only basin calls in one bounded pool and commits strictly by original task index. Build73 remains the qualified smartphone baseline until Build75 independently reproduces the full physical gate. See [[Build75 Ordered-Parallel Build47 Basins|Build75-Ordered-Basin-Parallel]].
+
+## Current research after Build75
+
+Build75 is the qualified smartphone baseline. Build76 is a scheduling-only candidate that freezes sibling1 outputs, evaluates second-generation subtrees in a bounded global pool, and commits them in exact historical order before the qualified generation-three and generation-four pools.

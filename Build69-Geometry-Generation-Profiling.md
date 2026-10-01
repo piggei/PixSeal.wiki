@@ -1,6 +1,6 @@
 # Build69 — Geometry Generation Profiling
 
-> **Status:** completed observability-only profile; semantic-equivalence gate **PASS**. **Build68 remains the current qualified smartphone baseline.**
+> **Status:** completed observability-only profile; semantic-equivalence gate **PASS**. **At this checkpoint Build68 remained the qualified smartphone baseline; it was later superseded by Build71 and Build73.**
 
 Build69 begins only after Build68 was promoted from two independent Go 1.26.0 retained-corpus runs. Build68 removed the repeated full-pilot qualification plane construction; the remaining deep-recovery runtime is now dominated by blind geometry generation, especially on `B/angle`.
 

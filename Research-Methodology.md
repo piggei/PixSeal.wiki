@@ -1,3 +1,11 @@
+## Build73 qualified ordering rule
+
+Build73 is the current qualified smartphone baseline and alters only scheduling. It freezes all generation-three inputs using public geometry structure and exact original traversal order; task execution may finish out of order, but results must be stored by frozen task index and committed strictly by that index. The complete generation-three result bank is frozen before the qualified Build71 generation-four pool begins. Key, payload, ECC and HMAC remain downstream and cannot influence task creation, scheduling, ranking or commit order.
+
+## Build72 profiling rule
+
+Build72 is a measurement wrapper over qualified Build71. Prefix branch identity is selected by public geometry-evaluation count, not elapsed time or protected data. Fine-grained timings may perturb runtime and therefore cannot establish a performance promotion by themselves.
+
 ## Build71 ordering
 
 Build71 preserves the public-only geometry evidence and exact Build64 operation set. It first runs every selected seed only through `sibling3`, stores all resulting hypotheses in exact seed/traversal order, freezes that task list, evaluates independent `single4 -> pair4 -> continuation4` subtrees in one bounded worker pool, stores each output by frozen task index, and concatenates strictly by that index. Only after the complete bank is frozen do unchanged Build68 qualification and Build66 ordered protected-data decode run. Task scheduling never reads key material, payload, ECC or HMAC.
@@ -152,4 +160,8 @@ Build67 makes implementation cost observable without changing semantic evidence.
 
 ### Build68 implementation-equivalence rule
 
-Build68 is selected from measured Build67 evidence and changes implementation only. The full-pilot detector may consume an already-materialized `pixelPlane`, but residue accumulation, origin search, score arithmetic, thresholds, candidate order and authentication semantics must remain exact. The historical image-based detector remains available for direct equality tests. The private physical gate must pass semantic equivalence before any timing improvement is interpreted. Two independent Build68 physical gates later passed exact semantic equivalence and reproduced the qualification speedup, satisfying this rule; Build68 is now the current qualified smartphone baseline.
+Build68 is selected from measured Build67 evidence and changes implementation only. The full-pilot detector may consume an already-materialized `pixelPlane`, but residue accumulation, origin search, score arithmetic, thresholds, candidate order and authentication semantics must remain exact. The historical image-based detector remains available for direct equality tests. The private physical gate must pass semantic equivalence before any timing improvement is interpreted. Two independent Build68 physical gates later passed exact semantic equivalence and reproduced the qualification speedup, satisfying this rule; Build68 was promoted as the qualified baseline at that checkpoint; later Build71 and Build73 preserved its semantics and superseded it.
+
+### Build75 ordered public-work scheduling rule
+
+Build75 applies the same separation already qualified for later geometry/decode stages to the Build47 basin region. The complete basin task stream is frozen using public structure only before parallel execution. Workers may finish in any physical order, but proposal counting, `maxFrozen`, provenance and frozen-bank append occur strictly in the original tier/pair/cell traversal order. Secret key, protected data, ECC and HMAC are not visible to this scheduling decision. Build73 remains qualified until semantic equivalence and useful timing are reproduced independently.

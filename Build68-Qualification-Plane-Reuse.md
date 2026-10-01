@@ -1,6 +1,6 @@
 # Build68 — qualification pixel-plane reuse
 
-Build68 is the **current qualified smartphone baseline**, selected directly from the completed Build67 retained-corpus profile. It preserves Build66/Build64 semantics exactly while reusing the already-built post-freeze `pixelPlane` during full-pilot qualification.
+Build68 is a **historical qualified smartphone baseline**, selected directly from the completed Build67 retained-corpus profile. It preserves Build66/Build64 semantics exactly while reusing the already-built post-freeze `pixelPlane` during full-pilot qualification.
 
 ## Why this experiment exists
 
@@ -131,4 +131,4 @@ The report compares whole-command elapsed time with Build66 and, when the Build6
 
 ## Qualified result and promotion
 
-Correctness was mandatory before performance interpretation. Two independent Go 1.26.0 retained-corpus runs passed the entire nine-photo semantic matrix with every Build64 logical counter unchanged. B/mild qualification was 58,374 / 64,253 ms versus Build67 307,583 ms; mean B/mild elapsed was 339,687.5 ms versus Build66 544,038 ms; mean complete-matrix elapsed was 1,865,221.5 ms versus Build66 2,175,687 ms. Build68 is therefore promoted as the current qualified smartphone baseline.
+Correctness was mandatory before performance interpretation. Two independent Go 1.26.0 retained-corpus runs passed the entire nine-photo semantic matrix with every Build64 logical counter unchanged. B/mild qualification was 58,374 / 64,253 ms versus Build67 307,583 ms; mean B/mild elapsed was 339,687.5 ms versus Build66 544,038 ms; mean complete-matrix elapsed was 1,865,221.5 ms versus Build66 2,175,687 ms. Build68 was therefore promoted as the qualified smartphone baseline at that checkpoint; it was later superseded by Build71 and Build73.

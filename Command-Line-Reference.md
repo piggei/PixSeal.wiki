@@ -1,3 +1,21 @@
+## Build73 ordered generation-three parallel gates
+
+```bash
+make v4-build73-phone-gen3-parallel-test
+make v4-build73-phone-physical-test
+```
+
+Build75 is the current qualified smartphone baseline. It preserves Build71 semantics while moving one public-only scheduling barrier earlier. Deep-fallback diagnostics add `build73-gen3-parallel:` telemetry for prefix2/gen3/gen4 worker counts, task counts, phase wall/worker times and gen3 min/median/max work. The physical gate writes `v4-phone private/build73-diagnostics/build73-phone-gen3-parallel.tsv` and `.md`. Two independent retained Go 1.26.0 runs passed exact equivalence and reproduced the performance gain.
+
+## Build72 prefix profiling gates
+
+```bash
+make v4-build72-phone-prefix-profile-test
+make v4-build72-phone-physical-test
+```
+
+Build72 preserves the qualified Build71 path and adds `build72-prefix-profile:` telemetry: prefix seed min/median/max time/evals/inputs, stage-evaluation and stage-worker-time CSVs, and the deterministic maximum-evaluation prefix seed with per-stage eval/state/time CSVs.
+
 ## Build71 performance gates
 
 ```bash
@@ -5,7 +23,7 @@ make v4-build71-phone-gen4-parallel-test
 make v4-build71-phone-physical-test
 ```
 
-These commands validate exact seed reassembly and run the retained nine-photo semantic/performance gate for ordered generation-four scheduling. Build68 remains the qualified baseline until Build71 is reproduced and promoted. Deep-fallback diagnostics add:
+These commands validate exact seed reassembly and rerun the retained nine-photo reproducibility gate for the qualified Build71 ordered generation-four scheduler. Deep-fallback diagnostics add:
 
 ```text
 build71-gen4-parallel: attempted=true prefix-workers=... gen4-workers=... gen4-tasks=... geometry-plane-prep-ms=... geometry-freeze-ms=... prefix-wall-ms=... prefix-worker-ms=... gen4-wall-ms=... gen4-worker-ms=... gen4-min-ms=... gen4-median-ms=... gen4-max-ms=... gen4-min-evals=... gen4-max-evals=... gen4-min-bank=... gen4-max-bank=...
@@ -18,7 +36,7 @@ make v4-build70-phone-seed-genealogy-test
 make v4-build70-phone-physical-test
 ```
 
-These commands profile the dominant geometry seed on the private retained smartphone corpus. Build70 is diagnostic only; Build68 remains the qualified baseline.
+These commands profile the dominant geometry seed on the private retained smartphone corpus. Build70 is diagnostic only; at the Build70 checkpoint, Build68 was the qualified baseline.
 
 ## Build64 phone recovery telemetry
 
@@ -345,3 +363,36 @@ The Build69 line is observational. It measures the unchanged freeze and seed-par
 `workers=0` is expected when a fallback bank has no qualified protected-data candidates.
 
 This line describes scheduling only; it does not indicate a new geometry score, bank, qualification rule or authentication path.
+
+
+## Build74 freeze profiling
+
+The `v4-extract-phone` interface remains unchanged. Build74 adds observability-only stderr telemetry when the deep path reaches the Build47 freeze. Use the retained physical gate rather than parsing ad-hoc timing for qualification:
+
+```bash
+make v4-build74-phone-freeze-profile-test
+make v4-build74-phone-physical-test
+```
+
+Build74 does not alter geometry ranking, bank order, qualification, protected-data decode, or HMAC semantics.
+
+
+## Build75 ordered-parallel basin candidate
+
+The `v4-extract-phone` command-line interface remains unchanged. When the deep path reaches Build75, stderr adds `build75-basin-parallel:` telemetry with basin worker/task counts, basin wall/worker time and tier-specific worker/evaluation totals. Use the retained gate:
+
+```bash
+make v4-build75-phone-basin-parallel-test
+make v4-build75-phone-physical-test
+```
+
+Build75 changes only public-only basin scheduling; frozen-bank commit remains historical and deterministic.
+
+## Build76 research qualification targets
+
+```bash
+make v4-build76-phone-gen2-parallel-test
+make v4-build76-phone-physical-test
+```
+
+The latter writes `v4-phone private/build76-diagnostics/build76-phone-gen2-parallel.tsv` and `.md`.

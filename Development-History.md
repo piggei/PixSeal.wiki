@@ -1,6 +1,14 @@
-## Build71 — ordered generation-four parallel performance candidate
+## Build73 — qualified ordered generation-three parallel baseline
 
-Build70 passed the qualified-host retained matrix and localized the critical path to already-independent fourth-generation proposal-only subtrees. Build71 preserves Build68 semantics and the exact Build64 bank/order while scheduling those frozen subtrees in one bounded global worker pool and restoring results by original task index. Build68 remains the current qualified smartphone baseline. See [Build71 Ordered Generation-Four Parallel](Build71-Ordered-Generation4-Parallel).
+Build72 passed the retained Go 1.26.0 9/9 semantic gate and measured the late third prefix generation as the new critical region: `pair3 + continuation3 + sibling3` contribute 66.5% of cumulative prefix worker time on `B/angle` and 46.0% on `B/mild`, rising to 73.6% and 57.4% inside their deterministic dominant prefix seeds. Build73 preserves the same search but freezes after `sibling2`, processes independent generation-three subtrees with one bounded pool, commits by original task index and then reuses the qualified Build71 generation-four pool. Two independent retained Go 1.26.0 physical runs later passed exact 9/9 semantic equivalence. Full-matrix elapsed was 1,014,434 / 1,047,729 ms versus retained Build71 1,263,623 ms; Build73 was promoted at that checkpoint and was later superseded by Build75. See [Build73 Ordered Generation-Three Parallel](Build73-Ordered-Generation3-Parallel).
+
+## Build72 — prefix-stage profiling snapshot
+
+Build71 qualification leaves the prefix through `sibling3` as the measured geometry critical path, especially on `B/angle`. Build72 makes no scheduling or algorithm change: it times fourteen existing public-only prefix stages, aggregates stage work across all seeds, and records the deterministic maximum-evaluation prefix seed genealogy. Build71 remains the current qualified smartphone baseline. See [Build72 Prefix Stage Profiling](Build72-Prefix-Stage-Profiling).
+
+## Build71 — qualified ordered generation-four parallel baseline
+
+Two independent retained Go 1.26.0 physical runs pass the complete 9/9 matrix with exact Build68 semantics. Full-matrix elapsed is 1,233,478 and 1,263,623 ms versus the retained Build68 reference 1,902,847 ms; `B/angle` averages ~2.120x faster and `B/mild` ~1.292x faster. Build71 is promoted as the current qualified smartphone baseline. See [Build71 Ordered Generation-Four Parallel](Build71-Ordered-Generation4-Parallel).
 
 ## Build70 — dominant-seed genealogy profiling snapshot
 
@@ -207,3 +215,17 @@ After Build64 qualified B/mild recovery, Build65 scheduled the independent deep-
 ## Build66 — deterministic ordered-parallel decode qualified baseline
 
 Build66 preserves the proven Build65 seed-parallel bank and targets the post-qualification data bottleneck. Qualified candidates are physically evaluated in bounded parallel batches, but batch results are consumed strictly in original Build64 order. The same-host gate reproduced exact Build64/65 semantics; B/mild improved 1.522x and the full nine-photo matrix improved 8.3%. Build66 is promoted as the current qualified smartphone baseline.
+
+
+## Build74 — Build47 freeze profiling
+
+After Build73 qualified ordered generation-three scheduling, residual deep geometry became sufficiently balanced that another scheduler change was not justified blindly. Build74 is therefore observability-only and reproduces the historical Build47 freeze line-for-line while timing structural seeding, plane construction, pair scoring, cells and production/depth/all-pairs basin tiers. Build73 remains the qualified baseline.
+
+
+## Build75 — ordered-parallel Build47 basin candidate
+
+Build74 closed the freeze measurement with exact 9/9 semantic equivalence. Basin generation is the dominant freeze region at 42.9–47.7 s (~77–79%) across all deep cases, from a fixed 16-task stream (4 production, 4 depth, 8 all-pairs). Build75 freezes those task inputs in historical order, computes them with one bounded pool, stores by task index and commits serially in original order. Pair ranking, cells, proposal count, frozen bank/order and all downstream semantics remain unchanged. Build73 remains qualified pending reproducible Build75 evidence.
+
+## Build76 — ordered generation-two parallel candidate
+
+Build75 reduced the Build47 freeze enough that residual prefix2 imbalance became visible. Build76 moves the deterministic ordered barrier one generation earlier, after `sibling1`, while reusing qualified Build75 freeze and qualified Build73/71 gen3/gen4 stages unchanged.

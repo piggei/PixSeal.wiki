@@ -212,7 +212,33 @@ Build70 dominant-seed genealogy profiling — completed
   wiki:   Build70-Dominant-Seed-Genealogy-Profiling.md
   evidence: retained Go 1.26.0 semantic-equivalence PASS on 2026-09-28; B/mild dominant seed 67 contributes 73922/79131 seed evals and B/angle seed 98 contributes 267775/334749; generation four selected for Build71; Build68 remains qualified baseline
 
-Build71 ordered generation-four parallel performance candidate
+Build71 qualified ordered generation-four parallel baseline
   source: docs/V4_BUILD71_GEN4_PARALLEL.md
   wiki:   Build71-Ordered-Generation4-Parallel.md
-  evidence: Build70-selected scheduling-only candidate; exact Build64 prefix through sibling3, bounded global generation-four pool, strict original-index commit; physical gate pending; Build68 remains qualified baseline
+  evidence: two retained Go 1.26.0 physical runs on 2026-09-28; exact Build68 semantics; full-matrix elapsed 1233478/1263623 ms vs Build68 reference 1902847 ms; Build71 promoted qualified
+
+Build72 prefix-stage profiling — completed
+  source: docs/V4_BUILD72_PREFIX_PROFILE.md
+  wiki: Build72-Prefix-Stage-Profiling.md
+  evidence: retained Go 1.26.0 9/9 semantic-equivalence PASS on 2026-09-28; pair3+cont3+sib3 account for 66.5% of B/angle cumulative prefix worker time and 46.0% of B/mild; Build73 target selected; Build71 remains qualified baseline
+
+Build73 ordered generation-three parallel candidate
+  source: docs/V4_BUILD73_GEN3_PARALLEL.md
+  wiki:   Build73-Ordered-Generation3-Parallel.md
+  evidence: candidate selected from Build72 public-only profile; exact prefix-through-sibling2 + ordered gen3 + qualified Build71 gen4 seed-reassembly regression matches Build64; physical gate pending
+
+
+Build73 qualified ordered generation-three baseline
+  source: watermark/experimental_v4_phone_build73_gen3_parallel.go + scripts/test-v4-build73-phone-corpus.sh
+  wiki:   Build73-Ordered-Generation3-Parallel.md
+  evidence: two independent retained Go 1.26.0 9/9 gates on 2026-09-28; exact logical counters preserved; full-matrix 1,014,434 / 1,047,729 ms vs Build71 1,263,623 ms; Build73 promoted
+
+Build74 Build47 freeze profiling — completed
+  source: docs/V4_BUILD74_FREEZE_PROFILE.md + watermark/experimental_v4_phone_build74_freeze_profile.go + scripts/test-v4-build74-phone-corpus.sh
+  wiki:   Build74-Build47-Freeze-Profiling.md
+  evidence: retained Go 1.26.0 9/9 semantic-equivalence PASS; basin generation consumes ~77–79% of deep-case freeze across exactly 16 tasks; Build75 target selected
+
+Build75 ordered-parallel Build47 basin candidate
+  source: docs/V4_BUILD75_BASIN_PARALLEL.md + watermark/experimental_v4_phone_build75_basin_parallel.go + scripts/test-v4-build75-phone-corpus.sh
+  wiki:   Build75-Ordered-Basin-Parallel.md
+  evidence: exact Build75-vs-Build47 frozen-bank/proposal-count regression; physical gate pending; Build73 remains qualified baseline
