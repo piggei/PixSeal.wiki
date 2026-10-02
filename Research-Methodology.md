@@ -1,6 +1,6 @@
 ## Build73 qualified ordering rule
 
-Build73 is the current qualified smartphone baseline and alters only scheduling. It freezes all generation-three inputs using public geometry structure and exact original traversal order; task execution may finish out of order, but results must be stored by frozen task index and committed strictly by that index. The complete generation-three result bank is frozen before the qualified Build71 generation-four pool begins. Key, payload, ECC and HMAC remain downstream and cannot influence task creation, scheduling, ranking or commit order.
+Build76 is the current qualified smartphone baseline and alters only scheduling. It freezes all generation-three inputs using public geometry structure and exact original traversal order; task execution may finish out of order, but results must be stored by frozen task index and committed strictly by that index. The complete generation-three result bank is frozen before the qualified Build71 generation-four pool begins. Key, payload, ECC and HMAC remain downstream and cannot influence task creation, scheduling, ranking or commit order.
 
 ## Build72 profiling rule
 
@@ -165,3 +165,12 @@ Build68 is selected from measured Build67 evidence and changes implementation on
 ### Build75 ordered public-work scheduling rule
 
 Build75 applies the same separation already qualified for later geometry/decode stages to the Build47 basin region. The complete basin task stream is frozen using public structure only before parallel execution. Workers may finish in any physical order, but proposal counting, `maxFrozen`, provenance and frozen-bank append occur strictly in the original tier/pair/cell traversal order. Secret key, protected data, ECC and HMAC are not visible to this scheduling decision. Build73 remains qualified until semantic equivalence and useful timing are reproduced independently.
+## Build78 measurement rule
+
+The dominant continuation4 call is selected by public evaluation count and original traversal order. Timing, oracle/reference geometry, protected data and HMAC cannot influence selection or geometry.
+
+
+
+## Build79 FoldScore measurement rule
+
+Build79 is measurement-only over qualified Build76. Every continuation4 FoldScore call contributes exact counters, but fine-grained timing is restricted to a deterministic 1/64 sample selected only from public traversal indices: `(gen4Task*131 + pairRank*17 + scoreOrdinal) mod 64 == 0`. The authoritative Build41 FoldScore is completed first. Only afterward is one successful sampled projective block replayed to time homography mapping, bilinear luminance sampling and DCT accumulation separately. Replay output is discarded and cannot affect score, geometry, bank order, qualification, protected-data decode or HMAC. Timing, secret data, oracle geometry and authentication never select search work or retained geometry.

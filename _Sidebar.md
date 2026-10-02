@@ -60,3 +60,7 @@
 - [Private Corpus Policy](Private-Corpus-Policy)
 - [FAQ](FAQ)
 
+
+* [Build77 Generation-Four Internal-Cost Profiling](Build77-Generation4-Internal-Cost-Profiling)
+* [Build78 Continuation4 Internal Profiling](Build78-Continuation4-Internal-Profiling)
+* [Build79 FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling)

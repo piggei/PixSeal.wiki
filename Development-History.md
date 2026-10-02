@@ -1,3 +1,20 @@
+## Build79 — FoldScore kernel profiling
+
+Build78 passed the retained Go 1.26.0 9/9 semantic-equivalence matrix and showed that FoldScore consumes essentially all continuation4 worker time: 67,777 / 67,832 ms on B/mild (99.92%) and 500,211 / 500,652 ms on B/angle (99.91%). Build79 preserves the complete qualified Build76 recovery and profiles only continuation4 FoldScore internals. Exact counters cover every call; a deterministic 1/64 public-index sample times authoritative projective block reads, then replays one successful block after the authoritative score to separate homography mapping, bilinear luminance sampling and DCT accumulation. Build79 is observability-only and non-promotable from timing. See [Build79 FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling).
+
+## Build77 — generation-four internal-cost profiling
+
+## Build78 — continuation4 internal profiling
+
+Build77 passed the retained 9/9 matrix and showed that gen4 scheduling is already saturated while continuation4 dominates B/angle gen4 worker time. Build78 preserves Build76 semantics and instruments only the existing Build55 continuation loop to separate score work from rejects, non-improving probes and retained states.
+
+
+Build77 is observability-only over the qualified Build76 baseline. It preserves the exact Build76 task stream and ordered commits, while decomposing existing generation-four work into `single4`, `pair4` and `continuation4` worker time/evaluation counts. Build76 remains the qualified baseline. See [Build77 Generation-Four Internal-Cost Profiling](Build77-Generation4-Internal-Cost-Profiling).
+
+## Build76 — qualified ordered generation-two baseline
+
+Two independent retained Go 1.26.0 nine-photo runs passed exact semantics. Full-matrix elapsed was 764,104 and 752,100 ms (758,102 ms mean) versus Build75 836,722.5 ms mean. B/mild remains `79259 / 937 / 935 / 691 / 2120047`, physical decode 696, speculative 5, HMAC/payload PASS; B/angle remains `334857 / 6198 / 0`, REJECT. Build76 is promoted as the current qualified smartphone baseline. A later interrupted invocation exposed non-atomic diagnostic publication; the finalized gate stages outputs and publishes only after a full PASS. See [Build76 Ordered Generation-Two Parallel](Build76-Ordered-Generation2-Parallel).
+
 ## Build73 — qualified ordered generation-three parallel baseline
 
 Build72 passed the retained Go 1.26.0 9/9 semantic gate and measured the late third prefix generation as the new critical region: `pair3 + continuation3 + sibling3` contribute 66.5% of cumulative prefix worker time on `B/angle` and 46.0% on `B/mild`, rising to 73.6% and 57.4% inside their deterministic dominant prefix seeds. Build73 preserves the same search but freezes after `sibling2`, processes independent generation-three subtrees with one bounded pool, commits by original task index and then reuses the qualified Build71 generation-four pool. Two independent retained Go 1.26.0 physical runs later passed exact 9/9 semantic equivalence. Full-matrix elapsed was 1,014,434 / 1,047,729 ms versus retained Build71 1,263,623 ms; Build73 was promoted at that checkpoint and was later superseded by Build75. See [Build73 Ordered Generation-Three Parallel](Build73-Ordered-Generation3-Parallel).
@@ -226,6 +243,6 @@ After Build73 qualified ordered generation-three scheduling, residual deep geome
 
 Build74 closed the freeze measurement with exact 9/9 semantic equivalence. Basin generation is the dominant freeze region at 42.9–47.7 s (~77–79%) across all deep cases, from a fixed 16-task stream (4 production, 4 depth, 8 all-pairs). Build75 freezes those task inputs in historical order, computes them with one bounded pool, stores by task index and commits serially in original order. Pair ranking, cells, proposal count, frozen bank/order and all downstream semantics remain unchanged. Build73 remains qualified pending reproducible Build75 evidence.
 
-## Build76 — ordered generation-two parallel candidate
+## Build76 — ordered generation-two candidate design
 
 Build75 reduced the Build47 freeze enough that residual prefix2 imbalance became visible. Build76 moves the deterministic ordered barrier one generation earlier, after `sibling1`, while reusing qualified Build75 freeze and qualified Build73/71 gen3/gen4 stages unchanged.

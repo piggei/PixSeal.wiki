@@ -1,6 +1,6 @@
 # Build73 — Ordered Generation-Three Parallel
 
-> Status: **current qualified smartphone baseline**. Promotion is supported by two independent retained Go 1.26.0 nine-photo runs with exact semantic equivalence and reproducible performance.
+> Status: **historical qualified smartphone milestone**, later superseded by Build75 and Build76. Promotion is supported by two independent retained Go 1.26.0 nine-photo runs with exact semantic equivalence and reproducible performance.
 
 ## Why Build73 exists
 
@@ -97,4 +97,4 @@ Across the two runs, full-matrix elapsed averages **1,031,081.5 ms** (~1.226x / 
 
 Semantic counters are unchanged: `B/mild` remains **79,259 / 937 / 935 / 691 / 2,120,047** with HMAC/payload PASS; `B/angle` remains **334,857 / 6,198 / 0** and REJECT. Controls and historical positives are unchanged.
 
-**Build73 is promoted as the current qualified smartphone baseline.** Build71 becomes the historical qualified ordered-generation-four milestone; Build68 remains the historical qualified plane-reuse milestone; Build64 remains the deep-recovery semantic reference.
+**At this checkpoint Build73 was promoted as the qualified smartphone baseline.** Build71 becomes the historical qualified ordered-generation-four milestone; Build68 remains the historical qualified plane-reuse milestone; Build64 remains the deep-recovery semantic reference.

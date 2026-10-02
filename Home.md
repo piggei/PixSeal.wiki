@@ -1,10 +1,9 @@
 # PixSeal Wiki
 
-**Current qualified smartphone baseline:** Build75.  
-**Current development snapshot:** Build76, ordered generation-two parallel performance candidate.
+**Current development snapshot:** Build79, observability-only FoldScore kernel profiling.  
+**Current qualified smartphone baseline:** Build76, ordered generation-two parallel recovery.
 
-Build76 keeps Build75 ordered-parallel freeze and all protected-data semantics unchanged; it moves only the public geometry scheduling barrier from `sibling2` to `sibling1`, with deterministic ordered commit before the already-qualified gen3/gen4 pools.
-
+Build76 preserves the exact qualified recovery semantics inherited from Build75 while moving only the public geometry scheduling barrier to generation two. Build79 changes no recovery decision; after Build78 showed that FoldScore consumes ~99.9% of continuation4 worker time, Build79 profiles the FoldScore kernel itself.
 
 # PixSeal
 
@@ -26,15 +25,15 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 ## Current project status
 
-- **Current development snapshot:** `v0.3.0-build76` — ordered generation-two parallel performance candidate over qualified Build75
+- **Current development snapshot:** `v0.3.0-build79` — FoldScore kernel profiling over qualified Build76
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
 - **Scanner path:** blind physical scanner recovery is qualified
-- **Smartphone path:** Build75 is the qualified Go 1.26.0 baseline. Build76 is the active scheduling-only candidate; it keeps Build75 ordered-parallel freeze and all downstream semantics unchanged while moving the public geometry barrier to generation two.
-- **Current qualified smartphone baseline:** **Build75**. Two independent retained Go 1.26.0 gates preserve exact semantics. Full-matrix mean is 836,722.5 ms (~1.252x / -20.1% versus retained Build73). `B/mild` averages 202,688.5 ms and remains 79,259 / 937 / 935 / 691 / 2,120,047 with HMAC/payload PASS; `B/angle` averages 251,578 ms and remains 334,857 / 6,198 / 0 and REJECT. See [[Build75 Ordered Basin Parallel|Build75-Ordered-Basin-Parallel]].
+- **Smartphone path:** Build76 is the qualified Go 1.26.0 baseline after two independent 9/9 physical runs. It keeps Build75 ordered-parallel freeze and all downstream semantics unchanged while moving only the public geometry barrier to generation two. Build77 split generation-four cost; Build78 localized ~99.9% of continuation4 cost to FoldScore; Build79 now profiles that kernel before any implementation optimization.
+- **Current qualified smartphone baseline:** **Build76**. Two independent retained Go 1.26.0 gates preserve exact semantics. Full-matrix mean is 758,102 ms versus the Build75 qualified mean 836,722.5 ms (~1.104x / -9.4%). `B/mild` averages 188,750.5 ms and remains 79,259 / 937 / 935 / 691 / 2,120,047 with HMAC/payload PASS; `B/angle` averages 226,813 ms and remains 334,857 / 6,198 / 0 and REJECT. See [[Build76 Ordered Generation2 Parallel|Build76-Ordered-Generation2-Parallel]].
 - **Build74 closed profiling checkpoint:** the retained Go 1.26.0 gate is 9/9 semantic-equivalence PASS. Deep-case freeze totals are 54.9–62.1 s; basin generation alone consumes 42.9–47.7 s (~77–79%) across exactly 16 tasks (4 production, 4 depth, 8 all-pairs), while pair scoring is the main remaining serial freeze cost. See [[Build74 Build47 Freeze Profiling|Build74-Build47-Freeze-Profiling]].
-- **Current research snapshot:** **Build76** keeps the qualified Build75 freeze unchanged, moves the public geometry barrier to `sibling1`, evaluates generation-two subtrees in one bounded pool and commits strictly by original task index before unchanged gen3/gen4 pools. See [[Build76 Ordered Generation2 Parallel|Build76-Ordered-Generation2-Parallel]].
+- **Current research snapshot:** **Build79** is observability-only over Build76. It preserves the qualified freeze/prefix1/gen2/gen3/gen4 flow and instruments only continuation4 FoldScore internals after Build78 measured FoldScore at 99.92% of B/mild and 99.91% of B/angle continuation worker time. See [[Build79 FoldScore Kernel Profiling|Build79-FoldScore-Kernel-Profiling]].
 
 Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fallback only after Build41 rejects. Build44 does not retune that algorithm: it introduces project-controlled deterministic JPEG ingest and promotes Go 1.26.0 after the historical matrix passes. Build64 preserves those paths and adds the qualified deep fallback: `A/front` authenticates through Build43, `A/mild` through the existing Build42 data-list path, `A/angle` plus `B/front` through the existing direct Build41 path, `B/mild` through Build64, and `B/angle` remains rejected.
 
@@ -69,3 +68,13 @@ The **public pilot may determine geometry**. Secret key, payload contents, ECC o
 Current source distributions are **source-available for noncommercial use** under the **PolyForm Noncommercial License 1.0.0** (`PolyForm-Noncommercial-1.0.0`). Commercial use requires a separate commercial license. Historical copies already distributed under MIT retain the MIT rights granted with those copies.
 
 See [Licensing](Licensing) for the full project policy.
+
+
+## Build76 qualification summary
+
+Two retained Go 1.26.0 runs completed the nine-photo gate with exact semantics. Full-matrix elapsed was 764,104 and 752,100 ms (758,102 ms mean) versus the Build75 qualified mean 836,722.5 ms (~1.104x / -9.4%). B/mild remains `79259 / 937 / 935 / 691 / 2120047`, physical decode `696`, speculative `5`, HMAC/payload PASS; B/angle remains `334857 / 6198 / 0`, REJECT.
+
+A later interrupted invocation exposed a diagnostics publication weakness by truncating the already-completed TSV. The finalized Build76 gate now stages TSV/Markdown/logs and publishes them only after a complete PASS.
+
+
+Build77 completed the generation-four split with a 9/9 semantic-equivalence PASS and showed that continuation4 is the largest B/angle gen4 component while the outer pool is already ~7.99x saturated. Build78 then passed 9/9 and measured FoldScore at 99.92% of B/mild and 99.91% of B/angle continuation worker time. See [Build79 FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling) for the active measurement snapshot.

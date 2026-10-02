@@ -2,7 +2,7 @@
 
 ## Status
 
-Build76 is an **equivalence-preserving performance candidate** over the qualified Build75 smartphone baseline. Build75 remains the authority until Build76 reproduces the full physical matrix independently.
+Build76 is the **current qualified smartphone baseline**. It is an equivalence-preserving successor to Build75 and changes only public geometry scheduling.
 
 ## Why this target
 
@@ -55,3 +55,22 @@ v4-phone private/build76-diagnostics/build76-phone-gen2-parallel.md
 ```
 
 Correctness is authoritative. Build75 stays qualified until a materially faster Build76 result is reproduced by a second independent retained run.
+
+
+## Qualification result
+
+Two independent retained Go 1.26.0 runs passed exact 9/9 semantic equivalence.
+
+| metric | run 1 | run 2 | mean | Build75 qualified mean |
+|---|---:|---:|---:|---:|
+| full matrix | 764,104 ms | 752,100 ms | **758,102 ms** | 836,722.5 ms |
+| B/mild elapsed | 189,947 | 187,554 | **188,750.5** | 202,688.5 |
+| B/mild geometry | 60,675 | 60,028 | **60,351.5** | 76,149 |
+| B/angle elapsed | 228,044 | 225,582 | **226,813** | 251,578 |
+| B/angle geometry | 184,577 | 183,036 | **183,806.5** | 209,554.5 |
+
+B/mild remains exactly `79259 / 937 / 935 / 691 / 2120047`, physical decode `696`, speculative `5`, HMAC/payload PASS. B/angle remains `334857 / 6198 / 0`, REJECT. Build76 is therefore promoted; Build75 becomes the historical qualified ordered-basin milestone.
+
+### Diagnostic publication hardening
+
+The successful second run produced the complete Markdown matrix. A later interrupted invocation reused the same output path and truncated the TSV before finishing its first case. The finalized gate writes into a temporary sibling directory and only replaces the published diagnostics after the complete 9/9 gate passes. Failed or interrupted reruns therefore preserve the last complete artifact.

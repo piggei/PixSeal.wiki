@@ -6,7 +6,7 @@ Build72 preserved the complete Build71 semantic matrix and measured the third pr
 
 ## Build69 active research status — geometry-generation profiling
 
-Build71 is the historical qualified ordered-generation-four milestone; Build75 is the current qualified smartphone baseline. Build69/70 were observability-only wrappers that first exposed a runaway seed and then localized its genealogy. Build71 evaluates seed prefixes through `sibling3`, freezes all fourth-generation inputs in original order, runs independent `single4/pair4/continuation4` subtrees in one bounded pool, and commits results in original order before unchanged Build68 qualification and Build66 ordered decode. Two retained runs reproduced exact semantics and a ~34.4% mean full-matrix reduction versus the retained Build68 timing reference.
+Build71 is the historical qualified ordered-generation-four milestone; Build75 is the historical ordered-basin milestone; Build76 is the current qualified smartphone baseline. Build69/70 were observability-only wrappers that first exposed a runaway seed and then localized its genealogy. Build71 evaluates seed prefixes through `sibling3`, freezes all fourth-generation inputs in original order, runs independent `single4/pair4/continuation4` subtrees in one bounded pool, and commits results in original order before unchanged Build68 qualification and Build66 ordered decode. Two retained runs reproduced exact semantics and a ~34.4% mean full-matrix reduction versus the retained Build68 timing reference.
 
 See [Build69 — Geometry Generation Profiling](Build69-Geometry-Generation-Profiling).
 
@@ -231,4 +231,13 @@ The retained Build74 Go 1.26.0 physical gate passed the complete 9/9 semantic ma
 
 ## Current research after Build75
 
-Build75 is the qualified smartphone baseline. Build76 is a scheduling-only candidate that freezes sibling1 outputs, evaluates second-generation subtrees in a bounded global pool, and commits them in exact historical order before the qualified generation-three and generation-four pools.
+Build76 is the qualified smartphone baseline. It freezes sibling1 outputs, evaluates second-generation subtrees in a bounded global pool, and commits them in exact historical order before the qualified generation-three and generation-four pools. Two independent Go 1.26.0 physical runs passed exact 9/9 semantics and reduced the full-matrix mean to 758,102 ms from the Build75 mean 836,722.5 ms.
+## Build78 continuation4 profiling
+
+Build76 remains the qualified smartphone recovery baseline. Build78 changes no recovery decision; it instruments continuation4 internals after Build77 showed the gen4 pool is already saturated.
+
+
+
+## Build79 FoldScore kernel profiling
+
+Build76 remains the qualified smartphone recovery baseline. Build78 passed the retained 9/9 matrix and showed that `experimentalV4PhoneBuild41FoldScore` consumes 99.92% of B/mild and 99.91% of B/angle continuation4 worker time. Build79 therefore changes no recovery decision and profiles only that kernel. Exact counters cover all continuation FoldScore work; deterministic sampled timing and post-result replay separate projective block-read cost into homography mapping, bilinear luminance sampling and DCT accumulation. See [Build79 FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling).

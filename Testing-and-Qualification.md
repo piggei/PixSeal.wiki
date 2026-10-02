@@ -1,4 +1,4 @@
-## Current qualified smartphone baseline — Build73
+## Current qualified smartphone baseline — Build76
 
 Build73 is qualified after two independent retained Go 1.26.0 physical runs passed the complete 9/9 matrix with exact Build71/Build68/Build66/Build64 semantic counters.
 
@@ -58,4 +58,34 @@ make v4-build76-phone-gen2-parallel-test
 make v4-build76-phone-physical-test
 ```
 
-The gate compares against the retained Build75 TSV and still requires the exact historical deep telemetry. Build75 remains qualified until two independent Build76 runs justify promotion.
+The Build76 gate compares against the retained Build75 timing reference and requires the exact historical deep telemetry. Two independent Build76 runs have now passed; Build76 is the qualified baseline. The finalized gate publishes diagnostics atomically only after the full 9/9 PASS.
+
+
+## Build77 profiling gate
+
+```bash
+make v4-build77-phone-gen4-profile-test
+make v4-build77-phone-physical-test
+```
+
+The gate requires the exact qualified nine-photo semantics. It writes `build77-phone-gen4-profile.tsv` and `.md` atomically only after a full PASS. Fine-grained timing is diagnostic only; Build76 remains qualified.
+## Build78 profiling gate
+
+```bash
+make v4-build78-phone-continuation4-profile-test
+make v4-build78-phone-physical-test
+```
+
+Build78 must preserve the exact nine-photo Build76 semantics. It is profiling-only and cannot be promoted from timing. Diagnostics are published atomically after PASS.
+
+
+
+## Build79 profiling gate
+
+```bash
+make clean
+make v4-build79-phone-foldscore-profile-test
+make v4-build79-phone-physical-test
+```
+
+Build79 must preserve the exact qualified Build76 nine-photo semantics. It is observability-only and cannot be promoted from timing. Exact counters cover every continuation4 FoldScore call; a deterministic 1/64 public-index sample measures authoritative projective block-read time, and post-result replay separates `mapPoint`, bilinear luminance sampling and DCT accumulation. Diagnostics are staged and published atomically only after a complete 9/9 PASS.

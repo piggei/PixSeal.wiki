@@ -2,7 +2,7 @@
 
 ## Status
 
-Build75 is the **current qualified smartphone baseline**. Two independent retained Go 1.26.0 physical runs passed exact 9/9 semantic equivalence and reproduced the performance gain over Build73.
+Build75 is a **historical qualified smartphone milestone**, superseded by Build76 after two independent Build76 qualification runs. Two independent retained Go 1.26.0 physical runs passed exact 9/9 semantic equivalence and reproduced the performance gain over Build73.
 
 ## Why this target
 
@@ -74,4 +74,4 @@ Two independent retained Go 1.26.0 runs passed the full nine-photo gate with exa
 | B/mild basin wall | 10,504 ms | 9,988 ms | ~4.66x vs Build74 |
 | B/angle basin wall | 9,467 ms | 9,687 ms | ~4.58x vs Build74 |
 
-The two-run full-matrix mean is ~1.252x faster than the retained Build73 reference (about -20.1%). B/mild improves ~18.2% and B/angle ~17.8%. B/mild remains exactly `79259 / 937 / 935 / 691 / 2120047`, physical decode `696`, speculative `5`, HMAC/payload PASS; B/angle remains `334857 / 6198 / 0`, REJECT. Build75 is therefore the current qualified smartphone baseline.
+The two-run full-matrix mean is ~1.252x faster than the retained Build73 reference (about -20.1%). B/mild improves ~18.2% and B/angle ~17.8%. B/mild remains exactly `79259 / 937 / 935 / 691 / 2120047`, physical decode `696`, speculative `5`, HMAC/payload PASS; B/angle remains `334857 / 6198 / 0`, REJECT. Build75 was the qualified smartphone baseline at this checkpoint and is now the historical ordered-basin milestone superseded by Build76.

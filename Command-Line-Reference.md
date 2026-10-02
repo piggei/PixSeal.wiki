@@ -5,7 +5,7 @@ make v4-build73-phone-gen3-parallel-test
 make v4-build73-phone-physical-test
 ```
 
-Build75 is the current qualified smartphone baseline. It preserves Build71 semantics while moving one public-only scheduling barrier earlier. Deep-fallback diagnostics add `build73-gen3-parallel:` telemetry for prefix2/gen3/gen4 worker counts, task counts, phase wall/worker times and gen3 min/median/max work. The physical gate writes `v4-phone private/build73-diagnostics/build73-phone-gen3-parallel.tsv` and `.md`. Two independent retained Go 1.26.0 runs passed exact equivalence and reproduced the performance gain.
+Build76 is the current qualified smartphone baseline. It preserves Build71 semantics while moving one public-only scheduling barrier earlier. Deep-fallback diagnostics add `build73-gen3-parallel:` telemetry for prefix2/gen3/gen4 worker counts, task counts, phase wall/worker times and gen3 min/median/max work. The physical gate writes `v4-phone private/build73-diagnostics/build73-phone-gen3-parallel.tsv` and `.md`. Two independent retained Go 1.26.0 runs passed exact equivalence and reproduced the performance gain.
 
 ## Build72 prefix profiling gates
 
@@ -396,3 +396,39 @@ make v4-build76-phone-physical-test
 ```
 
 The latter writes `v4-phone private/build76-diagnostics/build76-phone-gen2-parallel.tsv` and `.md`.
+
+
+## Build76 qualification/reproducibility target
+
+```bash
+make v4-build76-phone-gen2-parallel-test
+make v4-build76-phone-physical-test
+```
+
+The physical target stages its diagnostics in a temporary directory and publishes `build76-phone-gen2-parallel.tsv`, `.md` and logs only after the complete 9/9 gate passes. This prevents an interrupted rerun from destroying the previous complete artifact.
+
+
+## Build77 generation-four profiler
+
+`v4-extract-phone` in the Build77 snapshot preserves the qualified Build76 recovery and emits an additional `build77-gen4-profile:` diagnostic line when the deep path runs. It reports gen4 task/worker counts, `single4`/`pair4`/`continuation4` calls, outputs, evaluations, cumulative worker milliseconds and deterministic dominant-task details.
+## Build78 research targets
+
+```bash
+make v4-build78-phone-continuation4-profile-test
+make v4-build78-phone-physical-test
+```
+
+`v4-extract-phone` in the Build78 snapshot emits `build78-continuation4-profile:` telemetry only when the deep phone fallback is reached.
+
+
+
+## Build79 FoldScore kernel profiler
+
+`v4-extract-phone` in the Build79 snapshot preserves qualified Build76 recovery semantics and emits an additional `build79-foldscore-profile:` line only on the deep fallback. It reports exact FoldScore/tile/pilot/block counters plus deterministic sampled block-read timing and post-result `mapPoint` / luminance-sampling / DCT replay timing.
+
+```bash
+make v4-build79-phone-foldscore-profile-test
+make v4-build79-phone-physical-test
+```
+
+Diagnostics: `v4-phone private/build79-diagnostics/build79-phone-foldscore-profile.tsv` and `.md`. Build79 is profiling-only; Build76 remains qualified.
