@@ -1,3 +1,11 @@
+## Build81 — exact luminance LUT candidate
+
+Build80 is closed as a semantic PASS / performance FAIL: full matrix 806,849 ms versus the Build76 mean 758,102 ms, while B/angle geometry rose to 211,148 ms. Build81 removes the failed spatial-cache machinery and uses three exact 256-entry `float64` RGB product tables only in continuation4 FoldScore. Exhaustive RGB and downstream bit-equivalence regressions are required before physical timing.
+
+## Build80 — exact local luminance cache candidate
+
+Build79 passed exact 9/9 semantics and measured authoritative projective block reads at 97.20% of sampled B/mild FoldScore time and 97.47% on B/angle. Build80 keeps qualified Build76 ordering and all protected-data semantics frozen while replacing only continuation4 block luminance sampling with an exact bounded local cache. Local tests require bit-identical block/FoldScore results, exact continuation states and exact Build76 blind-bank output. Build76 remains qualified pending two physical confirmation runs.
+
 ## Build79 — FoldScore kernel profiling
 
 Build78 passed the retained Go 1.26.0 9/9 semantic-equivalence matrix and showed that FoldScore consumes essentially all continuation4 worker time: 67,777 / 67,832 ms on B/mild (99.92%) and 500,211 / 500,652 ms on B/angle (99.91%). Build79 preserves the complete qualified Build76 recovery and profiles only continuation4 FoldScore internals. Exact counters cover every call; a deterministic 1/64 public-index sample times authoritative projective block reads, then replays one successful block after the authoritative score to separate homography mapping, bilinear luminance sampling and DCT accumulation. Build79 is observability-only and non-promotable from timing. See [Build79 FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling).

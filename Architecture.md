@@ -2,6 +2,10 @@
 
 PixSeal separates the **hidden-data format**, **geometric recovery**, **error correction**, and **authentication** layers so that each can be tested independently.
 
+## Current smartphone optimization boundary
+
+Build76 is the qualified smartphone baseline. Build80 is a candidate micro-optimization strictly inside continuation4 FoldScore projective block sampling: it may cache exact public image luminance values within one mapped block, but it cannot change geometry generation, ranking, ordering, qualification or protected-data processing.
+
 ## High-level pipeline
 
 ```text

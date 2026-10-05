@@ -1,10 +1,18 @@
-> **Current qualified baseline:** Build73. Two independent retained Go 1.26.0 gates passed exact 9/9 equivalence and reproduced the ordered generation-three scheduling gain. Future work must preserve Build73 while profiling the remaining freeze/prefix2/gen3/gen4 cost.
+## Build81 active candidate
 
-> **Current qualified baseline:** Build71. It parallelizes only frozen fourth-generation proposal-only subtrees, restores them in exact original order, and has passed two independent retained Go 1.26.0 qualification runs with exact Build68 semantics.
+Build80 preserved the complete Build76 semantic matrix but regressed physical performance, especially on B/angle because large mapped footprints forced a second mapping pass. Build81 removes that cache/fallback path and tests an exact RGB-product LUT only inside continuation4 FoldScore. Build76 remains the qualified baseline until two independent Build81 gates justify promotion.
 
-Build72 preserved the complete Build71 semantic matrix and measured the third prefix generation as the dominant remaining public-only work on the difficult paths. Build73 therefore evaluates `single3/pair3/continuation3/sibling3` subtrees in one bounded global pool, commits them by frozen original index, and then feeds the unchanged Build71 generation-four pool. Two independent Build73 physical runs later passed exact semantics and promoted this scheduler as the current qualified baseline.
+## Build80 active performance candidate
 
-## Build69 active research status — geometry-generation profiling
+Build76 remains the qualified smartphone baseline. Build79 physical profiling passed 9/9 and localized ~97% of sampled continuation4 FoldScore time to projective block reads. Build80 keeps the complete Build76 geometry stream and ordering but reuses exact integer-source luminance values within small mapped block footprints (maximum 196 pixels), with exact fallback to the original block reader for larger footprints. Promotion requires exact retained telemetry plus reproducible physical speedup.
+
+> **Historical qualified checkpoint — Build73:** two independent retained Go 1.26.0 gates passed exact 9/9 equivalence and reproduced the ordered generation-three scheduling gain. Build73 was later superseded by Build75 and then Build76.
+
+> **Historical qualified checkpoint — Build71:** it parallelizes only frozen fourth-generation proposal-only subtrees, restores them in exact original order, and passed two independent retained Go 1.26.0 qualification runs with exact Build68 semantics.
+
+Build72 preserved the complete Build71 semantic matrix and measured the third prefix generation as the dominant remaining public-only work on the difficult paths. Build73 therefore evaluates `single3/pair3/continuation3/sibling3` subtrees in one bounded global pool, commits them by frozen original index, and then feeds the unchanged Build71 generation-four pool. Two independent Build73 physical runs later passed exact semantics and promoted that scheduler at its checkpoint; Build76 is the current qualified baseline.
+
+## Build69 historical research status — geometry-generation profiling
 
 Build71 is the historical qualified ordered-generation-four milestone; Build75 is the historical ordered-basin milestone; Build76 is the current qualified smartphone baseline. Build69/70 were observability-only wrappers that first exposed a runaway seed and then localized its genealogy. Build71 evaluates seed prefixes through `sibling3`, freezes all fourth-generation inputs in original order, runs independent `single4/pair4/continuation4` subtrees in one bounded pool, and commits results in original order before unchanged Build68 qualification and Build66 ordered decode. Two retained runs reproduced exact semantics and a ~34.4% mean full-matrix reduction versus the retained Build68 timing reference.
 
@@ -12,7 +20,7 @@ See [Build69 — Geometry Generation Profiling](Build69-Geometry-Generation-Prof
 
 ## Build64 qualified production status
 
-Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix passed under Go 1.26.0, so Build64 replaced Build44 at that checkpoint. Build66 later preserved those semantics exactly and qualified ordered-parallel decode; Build68 preserved those semantics while reusing the post-freeze pixel plane and became the qualified baseline at that checkpoint; Build73 is now current.
+Build63 produced the first blind authenticated B/mild recovery: 937 final continuation states, 935 qualified, 1 HMAC-authenticated; the successful state is 28.868 px from the independent oracle and is not the geometric minimum. B/angle has 6198 final continuation states, 0 qualified and 0 authenticated. Build64 preserves the Build44-qualified phone path and invokes the exact deep recovery only after the historical path fails. The complete deep bank is frozen proposal-only before qualification/HMAC. The full nine-photo matrix passed under Go 1.26.0, so Build64 replaced Build44 at that checkpoint. Build66 later preserved those semantics exactly and qualified ordered-parallel decode; Build68 preserved those semantics while reusing the post-freeze pixel plane and became the qualified baseline at that checkpoint; Build76 is now current.
 
 See [Build64 — Deep Recovery Qualified Baseline](Build64-Deep-Recovery-Qualified-Baseline).
 

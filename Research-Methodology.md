@@ -1,3 +1,11 @@
+## Build81 evidence chain
+
+Build77 showed generation-four scheduling was already saturated; Build78 localized continuation4 time to FoldScore; Build79 localized ~97% of sampled FoldScore time to projective block reads. Build80 then falsified the local spatial-cache hypothesis on hardware: semantics stayed exact but runtime regressed. Build81 therefore tests a narrower hypothesis—remove only repeated RGB multiplications with exact scalar lookup tables, without changing mapping or introducing a fallback branch.
+
+## Build80 evidence-to-implementation rule
+
+Build79 is the measurement step and Build80 is the corresponding implementation experiment. Build79 measured projective block reads as ~97% of sampled continuation4 FoldScore time; Build80 may therefore optimize only that measured kernel. Exact geometry order, score values, bank/order and protected-data semantics are regression requirements. The local cache decision uses only public mapped block footprint and never timing, key, payload, ECC, HMAC or oracle/reference geometry. Build76 remains the qualified authority until repeated physical evidence promotes Build80.
+
 ## Build73 qualified ordering rule
 
 Build76 is the current qualified smartphone baseline and alters only scheduling. It freezes all generation-three inputs using public geometry structure and exact original traversal order; task execution may finish out of order, but results must be stored by frozen task index and committed strictly by that index. The complete generation-three result bank is frozen before the qualified Build71 generation-four pool begins. Key, payload, ECC and HMAC remain downstream and cannot influence task creation, scheduling, ranking or commit order.

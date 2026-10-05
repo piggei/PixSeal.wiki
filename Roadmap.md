@@ -1,9 +1,10 @@
+## Active: Build81
 
-## Active: Build79
+Build76 remains the qualified smartphone baseline. Build80 is closed as a **rejected performance candidate**: its physical run preserved exact geometry and protected-data semantics but regressed the full matrix to 806,849 ms (+6.4%), with B/angle geometry +14.9%.
 
-Run FoldScore kernel profiling on the qualified Go 1.26.0 host. Build76 remains the qualified baseline. Build78 passed exact 9/9 semantics and measured FoldScore at 99.92% of B/mild and 99.91% of B/angle continuation4 worker time. Build79 keeps every recovery decision frozen, counts all continuation FoldScore work, and uses a deterministic 1/64 sample plus post-result block replay to separate authoritative block-read cost from homography mapping, bilinear luminance sampling and DCT accumulation.
+Build81 removes the Build80 spatial cache completely. It replaces only `.299*r`, `.587*g` and `.114*b` in continuation4 FoldScore sampling with three exact 256-entry `float64` product tables. There is no bounding-box pre-pass, no scratch luminance rectangle and no fallback. Promotion requires the exact Build76 matrix plus a material speedup in two independent Go 1.26.0 physical runs.
 
-Build79 is the **active observability-only snapshot**. It is non-promotable from timing; its measurements will select a later implementation experiment.
+See [[Build80 Exact Local Luminance Cache|Build80-Exact-Local-Luminance-Cache]] and [[Build81 Exact Luminance LUT|Build81-Exact-Luminance-LUT]].
 
 ## Current — Build75 ordered-parallel Build47 basin candidate over qualified Build73
 

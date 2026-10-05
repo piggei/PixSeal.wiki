@@ -1,3 +1,7 @@
+## Build81 qualification commands
+
+The active smartphone performance candidate is Build81; Build76 remains the qualified baseline. Run `make v4-build81-phone-luminance-lut-test` for deterministic regressions and `make v4-build81-phone-physical-test` for the retained nine-photo semantic/performance gate. The CLI command remains `v4-extract-phone`; Build81 is an internal recovery candidate, not a new wire format or user-facing format mode.
+
 ## Build73 ordered generation-three parallel gates
 
 ```bash
@@ -5,7 +9,7 @@ make v4-build73-phone-gen3-parallel-test
 make v4-build73-phone-physical-test
 ```
 
-Build76 is the current qualified smartphone baseline. It preserves Build71 semantics while moving one public-only scheduling barrier earlier. Deep-fallback diagnostics add `build73-gen3-parallel:` telemetry for prefix2/gen3/gen4 worker counts, task counts, phase wall/worker times and gen3 min/median/max work. The physical gate writes `v4-phone private/build73-diagnostics/build73-phone-gen3-parallel.tsv` and `.md`. Two independent retained Go 1.26.0 runs passed exact equivalence and reproduced the performance gain.
+Build73 is a historical qualified scheduling milestone; Build76 is the current qualified smartphone baseline. Build73 preserves Build71 semantics while moving one public-only scheduling barrier earlier. Deep-fallback diagnostics add `build73-gen3-parallel:` telemetry for prefix2/gen3/gen4 worker counts, task counts, phase wall/worker times and gen3 min/median/max work. The physical gate writes `v4-phone private/build73-diagnostics/build73-phone-gen3-parallel.tsv` and `.md`. Two independent retained Go 1.26.0 runs passed exact equivalence and reproduced the performance gain.
 
 ## Build72 prefix profiling gates
 
@@ -432,3 +436,15 @@ make v4-build79-phone-physical-test
 ```
 
 Diagnostics: `v4-phone private/build79-diagnostics/build79-phone-foldscore-profile.tsv` and `.md`. Build79 is profiling-only; Build76 remains qualified.
+
+## Build80 exact local luminance-cache candidate
+
+`v4-extract-phone` in the Build80 snapshot keeps the qualified Build76 geometry stream and changes only continuation4 FoldScore projective block sampling. Small mapped source rectangles use an exact FoldScore-local luminance cache; footprints larger than 196 source pixels fall back to the historical block reader. Stderr adds `build80-luminance-cache:` accounting for reads, cache hits, fallbacks, failures, prepared cache pixels and maximum cached area.
+
+```bash
+make v4-build80-phone-luminance-cache-test
+make v4-build80-phone-physical-test
+```
+
+Diagnostics: `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`. Build80 is a performance candidate; Build76 remains qualified until two independent retained physical runs reproduce exact semantics and material speedup.
+

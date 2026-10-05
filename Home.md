@@ -1,9 +1,9 @@
 # PixSeal Wiki
 
-**Current development snapshot:** Build79, observability-only FoldScore kernel profiling.  
+**Current development snapshot:** Build81, exact luminance-LUT performance candidate.  
 **Current qualified smartphone baseline:** Build76, ordered generation-two parallel recovery.
 
-Build76 preserves the exact qualified recovery semantics inherited from Build75 while moving only the public geometry scheduling barrier to generation two. Build79 changes no recovery decision; after Build78 showed that FoldScore consumes ~99.9% of continuation4 worker time, Build79 profiles the FoldScore kernel itself.
+Build76 preserves the exact qualified recovery semantics inherited from Build75 while moving only the public geometry scheduling barrier to generation two. Build79 showed that projective block reads consume ~97% of sampled continuation4 FoldScore time. Build80 preserved semantics but regressed physically because its local cache added mapping/fallback overhead. Build81 removes that overhead and replaces only the three RGB-to-luminance multiplications inside continuation4 FoldScore with exact 256-entry float64 product lookups; Build76 remains qualified pending physical reproduction.
 
 # PixSeal
 
@@ -25,15 +25,15 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 ## Current project status
 
-- **Current development snapshot:** `v0.3.0-build79` — FoldScore kernel profiling over qualified Build76
+- **Current development snapshot:** `v0.3.0-build81` — exact luminance-LUT performance candidate over qualified Build76
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
 - **Scanner path:** blind physical scanner recovery is qualified
-- **Smartphone path:** Build76 is the qualified Go 1.26.0 baseline after two independent 9/9 physical runs. It keeps Build75 ordered-parallel freeze and all downstream semantics unchanged while moving only the public geometry barrier to generation two. Build77 split generation-four cost; Build78 localized ~99.9% of continuation4 cost to FoldScore; Build79 now profiles that kernel before any implementation optimization.
+- **Smartphone path:** Build76 is the qualified Go 1.26.0 baseline after two independent 9/9 physical runs. Build77 split generation-four cost, Build78 localized ~99.9% of continuation4 cost to FoldScore, and Build79 measured projective block reads at ~97% of sampled FoldScore time. Build80 tested an exact bounded local luminance cache but was rejected after the physical matrix regressed to 806,849 ms (+6.4%). Build81 keeps the same optimization boundary but uses only exact scalar product LUTs inside continuation4, with no spatial cache or fallback.
 - **Current qualified smartphone baseline:** **Build76**. Two independent retained Go 1.26.0 gates preserve exact semantics. Full-matrix mean is 758,102 ms versus the Build75 qualified mean 836,722.5 ms (~1.104x / -9.4%). `B/mild` averages 188,750.5 ms and remains 79,259 / 937 / 935 / 691 / 2,120,047 with HMAC/payload PASS; `B/angle` averages 226,813 ms and remains 334,857 / 6,198 / 0 and REJECT. See [[Build76 Ordered Generation2 Parallel|Build76-Ordered-Generation2-Parallel]].
 - **Build74 closed profiling checkpoint:** the retained Go 1.26.0 gate is 9/9 semantic-equivalence PASS. Deep-case freeze totals are 54.9–62.1 s; basin generation alone consumes 42.9–47.7 s (~77–79%) across exactly 16 tasks (4 production, 4 depth, 8 all-pairs), while pair scoring is the main remaining serial freeze cost. See [[Build74 Build47 Freeze Profiling|Build74-Build47-Freeze-Profiling]].
-- **Current research snapshot:** **Build79** is observability-only over Build76. It preserves the qualified freeze/prefix1/gen2/gen3/gen4 flow and instruments only continuation4 FoldScore internals after Build78 measured FoldScore at 99.92% of B/mild and 99.91% of B/angle continuation worker time. See [[Build79 FoldScore Kernel Profiling|Build79-FoldScore-Kernel-Profiling]].
+- **Current research snapshot:** **Build81** is an equivalence-preserving performance candidate over Build76. Build80 preserved exact semantics but regressed to 806,849 ms for the full matrix (+6.4% versus the Build76 mean), so it is rejected. Build81 replaces only the three RGB-to-luminance products inside continuation4 FoldScore with exact 256-entry `float64` lookup tables, eliminating Build80 bounding-box/scratch/fallback overhead. See [[Build81 Exact Luminance LUT|Build81-Exact-Luminance-LUT]].
 
 Build43 preserves the Build41/42 path and adds a bounded side-pair geometry fallback only after Build41 rejects. Build44 does not retune that algorithm: it introduces project-controlled deterministic JPEG ingest and promotes Go 1.26.0 after the historical matrix passes. Build64 preserves those paths and adds the qualified deep fallback: `A/front` authenticates through Build43, `A/mild` through the existing Build42 data-list path, `A/angle` plus `B/front` through the existing direct Build41 path, `B/mild` through Build64, and `B/angle` remains rejected.
 
@@ -77,4 +77,4 @@ Two retained Go 1.26.0 runs completed the nine-photo gate with exact semantics. 
 A later interrupted invocation exposed a diagnostics publication weakness by truncating the already-completed TSV. The finalized Build76 gate now stages TSV/Markdown/logs and publishes them only after a complete PASS.
 
 
-Build77 completed the generation-four split with a 9/9 semantic-equivalence PASS and showed that continuation4 is the largest B/angle gen4 component while the outer pool is already ~7.99x saturated. Build78 then passed 9/9 and measured FoldScore at 99.92% of B/mild and 99.91% of B/angle continuation worker time. See [Build79 FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling) for the active measurement snapshot.
+Build77 completed the generation-four split with a 9/9 semantic-equivalence PASS and showed that continuation4 is the largest B/angle gen4 component while the outer pool is already ~7.99x saturated. Build78 then passed 9/9 and measured FoldScore at 99.92% of B/mild and 99.91% of B/angle continuation worker time. See [Build79 FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling) for the completed kernel-measurement checkpoint that motivated Build80.

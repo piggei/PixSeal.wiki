@@ -46,6 +46,11 @@
 - [Build74 — Build47 Freeze Profiling](Build74-Build47-Freeze-Profiling)
 - [Build75 — Ordered-Parallel Build47 Basins](Build75-Ordered-Basin-Parallel)
 - [Build76 — Ordered Generation-Two Parallel](Build76-Ordered-Generation2-Parallel)
+- [Build77 — Generation-Four Cost Profiling](Build77-Generation4-Internal-Cost-Profiling)
+- [Build78 — Continuation4 Profiling](Build78-Continuation4-Internal-Profiling)
+- [Build79 — FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling)
+- [Build80 — Exact Local Luminance Cache](Build80-Exact-Local-Luminance-Cache)
+- [Build81 — Exact Luminance LUT](Build81-Exact-Luminance-LUT)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)
@@ -64,3 +69,4 @@
 * [Build77 Generation-Four Internal-Cost Profiling](Build77-Generation4-Internal-Cost-Profiling)
 * [Build78 Continuation4 Internal Profiling](Build78-Continuation4-Internal-Profiling)
 * [Build79 FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling)
+* [Build80 Exact Local Luminance Cache](Build80-Exact-Local-Luminance-Cache)
