@@ -2,7 +2,7 @@
 
 ## Status
 
-Build76 is the **current qualified smartphone baseline**. It is an equivalence-preserving successor to Build75 and changes only public geometry scheduling.
+Build76 is the **previous qualified generation-two smartphone baseline**, later superseded by Build84. It is an equivalence-preserving successor to Build75 and changes only public geometry scheduling.
 
 ## Why this target
 

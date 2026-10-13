@@ -1,10 +1,72 @@
-## Build81 — exact luminance LUT candidate
+## Build93 — qualified exact protected-residue reuse
 
-Build80 is closed as a semantic PASS / performance FAIL: full matrix 806,849 ms versus the Build76 mean 758,102 ms, while B/angle geometry rose to 211,148 ms. Build81 removes the failed spatial-cache machinery and uses three exact 256-entry `float64` RGB product tables only in continuation4 FoldScore. Exhaustive RGB and downstream bit-equivalence regressions are required before physical timing.
+Build92 identified repeated protected projective sampling as the dominant B/mild decode cost. Build93 samples residues once per already-qualified physical candidate and reuses them across Robust/Balanced/Capacity derivations without changing geometry, Build90 qualification, candidate/profile order, ECC/Hamming, whitening/HMAC or wire format. Qualified Go 1.26.0 exactness/race and benchmark gates passed (4.341x single, 2.215x batch8). Two independent retained 9/9 matrices then passed exact semantics. B/mild run1/run2 deep totals were 97,913 / 75,704 ms and decode 12,878 / 9,879 ms, with 696 sampling passes / 2,086 derivations in both runs. Build93 is promoted as current; Build90 becomes previous.
 
-## Build80 — exact local luminance cache candidate
+## Build93 — selection from Build92 (historical checkpoint)
 
-Build79 passed exact 9/9 semantics and measured authoritative projective block reads at 97.20% of sampled B/mild FoldScore time and 97.47% on B/angle. Build80 keeps qualified Build76 ordering and all protected-data semantics frozen while replacing only continuation4 block luminance sampling with an exact bounded local cache. Local tests require bit-identical block/FoldScore results, exact continuation states and exact Build76 blind-bank output. Build76 remains qualified pending two physical confirmation runs.
+Build92 completed on the qualified Go 1.26.0 host and selected protected-residue reuse from a 33,460 ms B/mild decode stage dominated by repeated projective sampling. Build93 was opened benchmark-first while Build90 remained qualified; the later benchmark and two retained physical gates passed and the section above records the final promotion. See [Build93 Exact Protected Residue Reuse](Build93-Exact-Protected-Residue-Reuse).
+
+## Build92 — qualified Build90 post-promotion pipeline profiling
+
+At the Build92 checkpoint Build90 was the current qualified smartphone baseline, so the project re-measured the promoted pipeline before opening another optimization; Build93 later superseded it. Build92 changed no runtime algorithm. Its qualified-host timing/CPU profile passed with frozen Build91 semantics and selected Build93 exact protected-residue reuse. Build92 is closed observability-only evidence and cannot be promoted. See [Build92 Qualified Build90 Pipeline Profiling](Build92-Qualified-Build90-Pipeline-Profiling).
+
+## Build90 promotion / Build91 paired decision
+
+Build89 identified serial qualification as the largest B/mild deep stage. Build90 parallelized only qualification over the already-frozen bank with ordered commit and passed public benchmark/race plus three full semantic physical gates. Build91 then removed cross-day timing ambiguity with contemporaneous AB/BA Build84-vs-Build90 pairs. B/mild improved 29.89% deep-total with 4.286x faster qualification; B/angle improved 4.00% with 4.866x faster qualification. At the Build91 checkpoint Build90 was promoted over Build84; Build93 later superseded Build90.
+
+## Build91 — contemporaneous Build84/Build90 physical A/B
+
+Build91 harness correction: the retained acquisition directory is canonicalized to an absolute path before the `go test ./watermark` process so package-working-directory resolution cannot hide the existing private corpus.
+
+Build90 passed its public Go 1.26.0 benchmark/race gate (4.283x high-pass, 3.981x early-reject) and three retained 9/9 semantic physical gates. Runs 1 and 3 reproduced B/mild qualification at 14.013/14.314 s and B/angle at 1.515/1.569 s, but unchanged geometry timing drift and one broad host-degraded run prevented a clean cross-day promotion comparison. Build91 is observability-only: it measures Build84 and Build90 on the same in-memory work image in AB/BA order to isolate code effect from host drift.
+
+## Build90 — ordered-parallel qualification candidate
+
+Build89 completed the unchanged Build84 full-pipeline profile with 9/9 semantic equivalence. B/mild qualification measured 61,193 ms (40.93% of deep recovery), exceeding geometry and decode. Build90 therefore parallelizes only frozen-bank public-pilot qualification with index-stable results and ordered commit. Build84 remained qualified pending benchmark review and, if warranted, two independent physical runs; Build90 later passed those gates and was promoted after Build91 paired evidence.
+
+## Build89 — full qualified Build84 pipeline profiling
+
+Build88 passed exactness but regressed the reader by ~8–11%, so the project returns to Build84 and profiles complete deep-stage wall cost before selecting any Build90 optimization.
+
+## Build88 — exact direct RGB / dominating BCE candidate
+
+Build87 completed with profiling PASS on the qualified Go 1.26.0 host. Build84 reader means were about 1394.8 / 1374.8 / 1402.6 ns/block and compiler evidence retained eight `IsSliceInBounds` checks around the four RGB slices. Build88 tests one exact-portable rewrite only: an explicit `index+2` bounds proof followed by direct R/G/B loads. Build84 remained qualified at that checkpoint; Build88 was benchmark-first and later closed benchmark-negative without a physical gate. See [Build88 Exact Direct RGB / Dominating BCE](Build88-Exact-Direct-RGB-Dominating-BCE).
+
+# Development History
+
+## Build87 — qualified RGB/luminance/bilinear profiling
+
+Build86 passed exactness but regressed the qualified-host benchmark: Build86 means 1382.4 / 1513.0 / 1435.6 ns/block versus Build84 1348.4 / 1380.8 / 1425.4 on front/mild/angle, and the isolated DCT kernel regressed by ~8.5%. No physical gate was run. Build87 restores Build84 as the active deep runtime and performs only public deterministic RGB/luminance/bilinear profiling with pprof, BCE/inlining and assembly capture. Build84 remained the qualified baseline at that checkpoint; Build90 was later qualified and is now the previous baseline; Build93 is current. See [Build87 Qualified RGB/Luma/Bilinear Compiler Profiling](Build87-Qualified-RGB-Luma-Bilinear-Compiler-Profiling).
+
+## Build86 — exact DCT table hoist / BCE experiment — closed negative
+
+Build85 selected one exact DCT-table-hoist transformation. Build86 passed exactness but the qualified-host benchmark regressed: front +2.5%, mild +9.6%, angle +0.7%, and isolated DCT +8.5%. It did not enter the private physical corpus and is not promoted. Build84 remained the qualified baseline at that checkpoint; Build90 was later qualified and is now the previous baseline; Build93 is current. See [Build86 Exact DCT Table Hoist](Build86-Exact-DCT-Table-Hoist).
+
+## Build85 — qualified Build84 sampler post-promotion profiling
+
+Build85 changed no runtime algorithm. Its source gate and public deterministic profiling gate both passed on the qualified host. The fresh Build84 profile showed the two DCT accumulation statements at about 18.6% of integrated CPU samples and exposed four remaining cosine-table BCE checks, selecting Build86 as the next narrow candidate. No Build85 physical rerun was required because the runtime remained exactly Build84.
+
+> **Historical Build84 checkpoint:** Build84 became qualified after two independent Go 1.26.0 9/9 physical PASS runs. Build90 later became qualified after Build91 paired evidence and is now previous; Build93 is current.
+
+## Build84 — qualified exact RGB fetch / bounds-check baseline
+
+Build83 profiling attributed 72.33% cumulative CPU to luminance sampling and selected RGB fetch/address structure as the next isolated target. Build84 preserved exact continuation4 arithmetic while hoisting row/x byte offsets and using exact three-byte pixel slices. On the qualified host the public reader benchmark improved 5.81% front, 7.00% mild and 7.37% angle. Two independent physical matrices then passed exact 9/9 semantics at 748,902 / 746,902 ms (747,902 ms mean) versus Build76 758,102 ms. B/mild and B/angle deep counters/workload remained exact. Build84 superseded Build76 at that checkpoint; Build90 later became qualified and is now previous; Build93 is current. See [Build84 Exact RGB Fetch / Bounds Check Reduction](Build84-Exact-RGB-Fetch-Bounds-Check-Reduction).
+
+## Build83 — projective sampler CPU profiling
+
+Build82 closed as semantic PASS x2 / non-promoted: exact workload on both runs, but 933,537 / 729,213 ms full matrices (831,375 ms mean) versus 758,102 ms Build76 mean. Build83 restores Build76 as the active deep runtime and adds only a public deterministic benchmark/pprof harness for the historical projective reader and its map/luminance/DCT components.
+
+## Build82 — specialized exact inline block sampler candidate
+
+After Build81 closed as exact semantic PASS but non-promoted, Go 1.26.0 compiler diagnostics confirmed that `samplePlaneLuminance` (cost 348), `homography.mapPoint` (88), and `readProjectiveBlockValue` (263) all exceed the inline budget 80. Build82 tests one narrower hypothesis: a specialized continuation4 projective block reader manually incorporates only the exact historical luminance sampler body while preserving the `mapPoint` call and every floating-point operation order. No LUT/cache/fallback or geometry/protected-data semantic change is allowed.
+
+## Build81 — exact luminance LUT, semantic PASS / non-promoted
+
+Build81 replaced only the three RGB-to-luminance products inside continuation4 FoldScore with exact 256-entry `float64` product tables. Two independent Go 1.26.0 physical runs passed the complete 9/9 semantic matrix and preserved B/mild `79259 / 937 / 935 / 691 / 2120047` plus B/angle `334857 / 6198 / 0` exactly. Performance did not reproduce a gain: full-matrix elapsed was 911,984 and 798,601 ms (855,293 ms mean) versus the Build76 mean 758,102 ms. Build81 was therefore not promoted.
+
+## Build80 — exact local luminance cache, rejected
+
+Build79 passed exact 9/9 semantics and measured authoritative projective block reads at 97.20% of sampled B/mild FoldScore time and 97.47% on B/angle. Build80 kept qualified Build76 ordering and all protected-data semantics frozen while replacing only continuation4 block luminance sampling with an exact bounded local cache. Exact semantic tests and the hardened physical gate passed, but full-matrix runtime regressed to 806,849 ms versus the 758,102 ms Build76 mean; Build80 was rejected.
 
 ## Build79 — FoldScore kernel profiling
 
@@ -21,7 +83,7 @@ Build77 is observability-only over the qualified Build76 baseline. It preserves 
 
 ## Build76 — qualified ordered generation-two baseline
 
-Two independent retained Go 1.26.0 nine-photo runs passed exact semantics. Full-matrix elapsed was 764,104 and 752,100 ms (758,102 ms mean) versus Build75 836,722.5 ms mean. B/mild remains `79259 / 937 / 935 / 691 / 2120047`, physical decode 696, speculative 5, HMAC/payload PASS; B/angle remains `334857 / 6198 / 0`, REJECT. Build76 is promoted as the current qualified smartphone baseline. A later interrupted invocation exposed non-atomic diagnostic publication; the finalized gate stages outputs and publishes only after a full PASS. See [Build76 Ordered Generation-Two Parallel](Build76-Ordered-Generation2-Parallel).
+Two independent retained Go 1.26.0 nine-photo runs passed exact semantics. Full-matrix elapsed was 764,104 and 752,100 ms (758,102 ms mean) versus Build75 836,722.5 ms mean. B/mild remains `79259 / 937 / 935 / 691 / 2120047`, physical decode 696, speculative 5, HMAC/payload PASS; B/angle remains `334857 / 6198 / 0`, REJECT. Build76 was promoted as the current qualified smartphone baseline at that checkpoint and was later superseded by Build84. A later interrupted invocation exposed non-atomic diagnostic publication; the finalized gate stages outputs and publishes only after a full PASS. See [Build76 Ordered Generation-Two Parallel](Build76-Ordered-Generation2-Parallel).
 
 ## Build73 — qualified ordered generation-three parallel baseline
 
@@ -29,7 +91,7 @@ Build72 passed the retained Go 1.26.0 9/9 semantic gate and measured the late th
 
 ## Build72 — prefix-stage profiling snapshot
 
-Build71 qualification leaves the prefix through `sibling3` as the measured geometry critical path, especially on `B/angle`. Build72 makes no scheduling or algorithm change: it times fourteen existing public-only prefix stages, aggregates stage work across all seeds, and records the deterministic maximum-evaluation prefix seed genealogy. Build71 remains the current qualified smartphone baseline. See [Build72 Prefix Stage Profiling](Build72-Prefix-Stage-Profiling).
+Build71 qualification leaves the prefix through `sibling3` as the measured geometry critical path, especially on `B/angle`. Build72 makes no scheduling or algorithm change: it times fourteen existing public-only prefix stages, aggregates stage work across all seeds, and records the deterministic maximum-evaluation prefix seed genealogy. Build71 remained the qualified smartphone baseline at that checkpoint; later baselines superseded it and Build93 is current. See [Build72 Prefix Stage Profiling](Build72-Prefix-Stage-Profiling).
 
 ## Build71 — qualified ordered generation-four parallel baseline
 
@@ -37,7 +99,7 @@ Two independent retained Go 1.26.0 physical runs pass the complete 9/9 matrix wi
 
 ## Build70 — dominant-seed genealogy profiling snapshot
 
-Build69's qualified-host gate passed semantic equivalence and showed that one seed branch consumes almost the entire seed-parallel critical path. Build70 keeps Build68 qualified semantics frozen and adds only dominant-seed identity plus per-generation evaluation/state telemetry. Build68 remains the current qualified smartphone baseline.
+Build69's qualified-host gate passed semantic equivalence and showed that one seed branch consumes almost the entire seed-parallel critical path. Build70 keeps Build68 qualified semantics frozen and adds only dominant-seed identity plus per-generation evaluation/state telemetry. Build68 remained the qualified smartphone baseline at that checkpoint; later baselines superseded it and Build93 is current.
 
 ## Build69 — geometry-generation profiling snapshot
 
@@ -254,3 +316,13 @@ Build74 closed the freeze measurement with exact 9/9 semantic equivalence. Basin
 ## Build76 — ordered generation-two candidate design
 
 Build75 reduced the Build47 freeze enough that residual prefix2 imbalance became visible. Build76 moves the deterministic ordered barrier one generation earlier, after `sibling1`, while reusing qualified Build75 freeze and qualified Build73/71 gen3/gen4 stages unchanged.
+
+
+## Build84 — exact RGB fetch / bounds-check reduction
+
+Selected from Build83 pprof: `samplePlaneLuminance` is 72.33% cumulative CPU while `mapPoint` is only 5.65%. Build84 changes only RGB address/bounds-check shape in continuation4, with exact float64 semantics and a benchmark-first stop rule.
+
+
+### Build93 benchmark PASS / physical gate
+
+Build93 exact protected-residue reuse passed the qualified Go 1.26.0 public benchmark (**4.341x** single candidate, **2.215x** batch8) and later completed two independent retained 9/9 physical semantic PASS runs. Build93 is now current; Build90 is previous. Normal `v4-extract-phone` uses Build93, while the explicit Build93 command remains a pinned requalification alias.

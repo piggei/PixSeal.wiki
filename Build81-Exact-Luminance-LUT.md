@@ -1,76 +1,56 @@
 # Format-v4 Build81 — exact luminance LUT
 
-Build81 is an **equivalence-preserving performance candidate** over the qualified Build76 smartphone baseline. It follows the physically rejected Build80 local-luminance cache and targets the same measured hotspot without spatial cache preparation or fallback overhead.
+Build81 is a **closed equivalence-preserving performance experiment** over the qualified Build76 smartphone baseline. It passed semantic qualification twice but did not demonstrate a material, repeatable speedup and therefore was **not promoted**. Build76 remained authoritative when Build81 closed; Build84 was the qualified baseline at that checkpoint; Build90 was later qualified and is now the previous baseline; Build93 is current.
 
-## Why Build81 exists
+## Optimization tested
 
-Build79 showed that authoritative projective block reads consume 97.20% of sampled continuation4 FoldScore time on B/mild and 97.47% on B/angle. Build80 kept semantics exact but regressed performance: the retained physical run took 806,849 ms for the full matrix versus the Build76 two-run mean 758,102 ms (+6.4%). B/angle geometry rose from 183,806.5 ms to 211,148 ms (+14.9%) because 149,370,664 valid block reads fell back after a cache pre-pass, repeating mapping work.
+Only continuation4 FoldScore luminance conversion changed. The historical expression:
 
-Build81 therefore removes the block-local bounding rectangle, scratch cache and fallback entirely.
+```go
+.299*float64(r) + .587*float64(g) + .114*float64(b) - 128
+```
 
-## Optimization
+was replaced by three process-wide 256-entry `float64` product tables, preserving the original addition grouping, source coordinates, floor/clamp behavior, bilinear interpolation, DCT accumulation, geometry ordering and protected-data semantics. No cache, bounding rectangle or fallback path was used.
 
-The original integer-source luminance expression is:
+## Exactness result
+
+Local regressions proved:
+
+1. every table entry equals direct multiplication bit-for-bit;
+2. all 16,777,216 RGB triples reproduce the original luminance expression bit-for-bit;
+3. sample, projective block and Build41 FoldScore equality;
+4. Build55 continuation4 state/evaluation equality;
+5. complete Build81-vs-Build76 blind-bank equality.
+
+Both retained Go 1.26.0 physical runs then passed the complete 9/9 semantic matrix. Deep workload remained exactly:
 
 ```text
-.299*r + .587*g + .114*b - 128
+B/mild: 79259 evals / bank 937 / qualified 935 / decode 691 / 2120047 frames / HMAC PASS
+B/angle: 334857 evals / bank 6198 / qualified 0 / REJECT
 ```
 
-For each 8-bit channel, Build81 precomputes the exact `float64` product for all 256 values:
+Continuation4 workload also remained identical between runs:
 
 ```text
-R[n] = .299 * float64(n)
-G[n] = .587 * float64(n)
-B[n] = .114 * float64(n)
+B/mild:  16496 FoldScore /  21114880 block reads /  21114880 success /       0 failed
+B/angle: 118004 FoldScore / 151045120 block reads / 149370664 success / 1674456 failed
 ```
 
-The hot path then performs the same additions in the same order, followed by the unchanged bilinear interpolation and DCT accumulation. The three tables contain only 768 `float64` values, 6144 bytes in total. There is no geometry-dependent cache branch and no fallback.
+## Performance result
 
-## Scope
+| metric | Build76 mean | Build81 run 1 | Build81 run 2 | Build81 mean | delta |
+|---|---:|---:|---:|---:|---:|
+| full matrix | 758,102 ms | 911,984 | 798,601 | 855,293 | +12.8% |
+| B/mild elapsed | 188,750.5 | 218,597 | 195,081 | 206,839 | +9.6% |
+| B/mild geometry | 60,351.5 | 73,443 | 64,148 | 68,796 | +14.0% |
+| B/mild gen4 | 18,473 | 22,342 | 18,385 | 20,364 | +10.2% |
+| B/angle elapsed | 226,813 | 285,826 | 228,901 | 257,364 | +13.5% |
+| B/angle geometry | 183,806.5 | 232,949 | 186,322 | 209,636 | +14.1% |
+| B/angle gen4 | 110,829.5 | 138,009 | 108,872 | 123,441 | +11.4% |
 
-The LUT path is used **only by FoldScore calls inside generation-four continuation4**. Build81 leaves unchanged:
+Run 2 alone looked slightly favorable in B/angle gen4 and essentially neutral in B/mild gen4, but the result did not repeat in run 1 and the complete matrix was slower in both runs. The host/runtime variance is too large to attribute a benefit to the LUT.
 
-- Build75 ordered-parallel Build47 freeze;
-- Build76 prefix1 and generation-two scheduling;
-- Build73 generation-three pool;
-- Build71 generation-four task order and ordered commit;
-- single4 and pair4 scoring;
-- proposal thresholds, seed depth and bank order;
-- Build68 qualification-plane reuse;
-- Build66 ordered protected-data decode;
-- ECC, Hamming, whitening and HMAC semantics.
+## Decision
 
-No secret key, payload, ECC, HMAC, oracle/reference data or timing result guides geometry.
+**NON PROMUOVERE / DO NOT PROMOTE.** Retain Build81 as evidence that exact scalar RGB product lookup is semantically safe but not a useful performance optimization for this workload. The next experiment must target helper-call/reader structure rather than another cache or lookup layer.
 
-## Exactness contract
-
-Before physical qualification, Build81 requires:
-
-1. all three 256-entry product tables to match direct multiplication bit-for-bit;
-2. **all 16,777,216 RGB triplets** to reproduce the original luminance expression bit-for-bit;
-3. LUT bilinear sampling to equal `samplePlaneLuminance` bit-for-bit;
-4. LUT projective block values to equal the original block reader bit-for-bit;
-5. LUT FoldScore to equal Build41 bit-for-bit;
-6. continuation4 state/evaluation sequence to equal Build55 exactly;
-7. the complete blind bank to equal Build76 in evaluation count, order, quad, homography, proposal and validation values.
-
-The local Build81 regressions, complete package compile, `go vet`, CLI/buildinfo and targeted race check pass. Build76 remains the qualified authority until physical evidence is reproduced.
-
-## Physical gate
-
-```bash
-make clean
-make v4-build81-phone-luminance-lut-test
-make v4-build81-phone-physical-test
-```
-
-Diagnostics are published atomically to:
-
-```text
-v4-phone private/build81-diagnostics/build81-phone-luminance-lut.tsv
-v4-phone private/build81-diagnostics/build81-phone-luminance-lut.md
-```
-
-The gate requires the exact Build76 deep-case counters and historical outcomes. LUT telemetry is accounting-only: `block-success + block-failed == block-reads`; unlike the Build80 gate, it does not invent a requirement that a particular optimization branch must be taken.
-
-A first 9/9 PASS with a material speedup is not sufficient for promotion: a second independent Go 1.26.0 physical run is required.

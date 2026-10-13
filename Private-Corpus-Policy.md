@@ -119,3 +119,9 @@ Build67 reuses the same retained Build38 nine-photo corpus and writes only under
 ## Build68 private equivalence/performance output
 
 Build68 reuses the same retained Build38 nine-photo corpus and writes only under `v4-phone private/build68-diagnostics/`. The report must preserve exact Build64/65/66 semantic counters and outcomes while recording Build68 stage timing, whole-command comparison against Build66, and qualification/deep comparison against the returned Build67 profile when available. These logs/matrices remain private and are never shipped in source or release archives. Two independent Build68 gates passed and Build68 is now the qualified baseline; the retained diagnostics remain reproducibility evidence.
+
+## Build90/91 private qualification evidence
+
+Build90 full physical diagnostics remain under `v4-phone private/build90-diagnostics/`; Build91 paired AB/BA diagnostics remain under `v4-phone private/build91-paired-profile/`. The acquisition JPEGs, secret key, payload files, stderr logs and raw private diagnostic directories are never packaged.
+
+The source tree may retain non-sensitive numeric qualification summaries under `docs/qualified-baselines/`, including the Build90 promotion summary and exact Build91 paired rows. Those source-controlled summaries contain no private image bytes or secret material and are used only as reproducibility/performance references for later candidates.

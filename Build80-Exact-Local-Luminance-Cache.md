@@ -1,6 +1,6 @@
 # Format-v4 Build80 — exact local luminance cache
 
-Build80 is an **equivalence-preserving performance candidate** over the qualified Build76 smartphone baseline. Build76 remains authoritative until Build80 reproduces the retained nine-photo semantic matrix and a material speedup on the qualified Go 1.26.0 host.
+Build80 is a **closed equivalence-preserving performance experiment** over the qualified Build76 smartphone baseline. It preserved the retained semantic matrix but regressed physical performance and is therefore **rejected / not promoted**. Build76 remained authoritative at that rejected experiment; Build84 was the qualified baseline at that checkpoint; Build90 was later qualified and is now the previous baseline; Build93 is current.
 
 ## Why Build80 exists
 
@@ -92,7 +92,7 @@ v4-phone private/build80-diagnostics/build80-phone-luminance-cache.md
 
 The gate compares elapsed and geometry time with the retained Build76 TSV when available. Correctness remains authoritative; timing cannot compensate for any semantic mismatch.
 
-A second independent physical run is required before Build80 can replace Build76 as the qualified smartphone baseline.
+Because the first hardened physical result already showed a material regression while preserving semantics, a second Build80 run was not required for promotion: the experiment was closed as rejected.
 
 
 ## Physical outcome — rejected performance candidate

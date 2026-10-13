@@ -1,3 +1,22 @@
+**Current qualified baseline**
+- [[Build93 Exact Protected Residue Reuse|Build93-Exact-Protected-Residue-Reuse]]
+
+**Previous qualified baseline**
+- [[Build90 Ordered Parallel Qualification|Build90-Ordered-Parallel-Qualification]]
+- Previous: [[Build84 Exact RGB Fetch / BCE|Build84-Exact-RGB-Fetch-Bounds-Check-Reduction]]
+
+**Recent research**
+- [[Build92 Qualified Build90 Pipeline Profiling|Build92-Qualified-Build90-Pipeline-Profiling]]
+- [[Build93 Exact Protected Residue Reuse|Build93-Exact-Protected-Residue-Reuse]]
+- [[Build91 Paired Build84/Build90 Physical AB|Build91-Paired-Build84-Build90-Physical-AB]]
+- [[Build89 Full Build84 Pipeline Profiling|Build89-Full-Qualified-Build84-Pipeline-Profiling]]
+- [[Build88 Direct RGB / BCE|Build88-Exact-Direct-RGB-Dominating-BCE]]
+- [[Build87 RGB/Luma/Bilinear Profiling|Build87-Qualified-RGB-Luma-Bilinear-Compiler-Profiling]]
+- [[Build86 Exact DCT Table Hoist|Build86-Exact-DCT-Table-Hoist]]
+- [[Build85 Qualified Build84 Sampler Profiling|Build85-Qualified-Build84-Sampler-Post-Promotion-Profiling]]
+- [[Build83 Projective Sampler CPU Profiling|Build83-Projective-Sampler-CPU-Profiling]]
+- [[Build82 Specialized Exact Inline Sampler|Build82-Specialized-Exact-Inline-Sampler]]
+
 ## PixSeal Wiki
 
 - [Home](Home)
@@ -51,6 +70,17 @@
 - [Build79 — FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling)
 - [Build80 — Exact Local Luminance Cache](Build80-Exact-Local-Luminance-Cache)
 - [Build81 — Exact Luminance LUT](Build81-Exact-Luminance-LUT)
+- [Build82 — Specialized Exact Inline Sampler](Build82-Specialized-Exact-Inline-Sampler)
+- [Build83 — Projective Sampler CPU Profiling](Build83-Projective-Sampler-CPU-Profiling)
+- [Build84 — Exact RGB Fetch / BCE](Build84-Exact-RGB-Fetch-Bounds-Check-Reduction)
+- [Build85 — Qualified Build84 Sampler Profiling](Build85-Qualified-Build84-Sampler-Post-Promotion-Profiling)
+- [Build86 — Exact DCT Table Hoist / BCE](Build86-Exact-DCT-Table-Hoist)
+- [Build87 — Qualified RGB/Luma/Bilinear Profiling](Build87-Qualified-RGB-Luma-Bilinear-Compiler-Profiling)
+- [Build88 — Exact Direct RGB / Dominating BCE](Build88-Exact-Direct-RGB-Dominating-BCE)
+- [Build89 — Full Qualified Build84 Pipeline Profiling](Build89-Full-Qualified-Build84-Pipeline-Profiling)
+- [Build90 — Ordered Parallel Qualification](Build90-Ordered-Parallel-Qualification)
+- [Build91 — Paired Build84/Build90 Physical AB](Build91-Paired-Build84-Build90-Physical-AB)
+- [Build92 — Qualified Build90 Pipeline Profiling](Build92-Qualified-Build90-Pipeline-Profiling)
 
 ### Qualification
 - [Testing and Qualification](Testing-and-Qualification)
@@ -65,8 +95,4 @@
 - [Private Corpus Policy](Private-Corpus-Policy)
 - [FAQ](FAQ)
 
-
-* [Build77 Generation-Four Internal-Cost Profiling](Build77-Generation4-Internal-Cost-Profiling)
-* [Build78 Continuation4 Internal Profiling](Build78-Continuation4-Internal-Profiling)
-* [Build79 FoldScore Kernel Profiling](Build79-FoldScore-Kernel-Profiling)
-* [Build80 Exact Local Luminance Cache](Build80-Exact-Local-Luminance-Cache)
+- [Build93 — Exact Protected Residue Reuse](Build93-Exact-Protected-Residue-Reuse)

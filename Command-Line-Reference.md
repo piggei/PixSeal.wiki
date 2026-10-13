@@ -1,6 +1,100 @@
-## Build81 qualification commands
+## Build93 qualified commands
 
-The active smartphone performance candidate is Build81; Build76 remains the qualified baseline. Run `make v4-build81-phone-luminance-lut-test` for deterministic regressions and `make v4-build81-phone-physical-test` for the retained nine-photo semantic/performance gate. The CLI command remains `v4-extract-phone`; Build81 is an internal recovery candidate, not a new wire format or user-facing format mode.
+Normal `v4-extract-phone` now executes the qualified Build93 runtime. `v4-extract-phone-build93` is retained as an explicit Build93-pinned alias for regression/requalification.
+
+```bash
+make clean
+make v4-build93-residue-reuse-test
+make v4-build93-residue-reuse-benchmark
+make v4-build93-phone-physical-test
+```
+
+The public benchmark evidence is written under `v4-phone private/build93-benchmark/`; the retained requalification matrix is written under `v4-phone private/build93-diagnostics/`. Build93 has already passed two independent 9/9 physical semantic gates and is the current qualified smartphone baseline.
+
+## Build92 profiling targets
+
+At the Build92 checkpoint, its Makefile profiling targets added no end-user CLI command and `v4-extract-phone` still executed the qualified Build90 runtime:
+
+```bash
+make clean
+make v4-build92-qualified-pipeline-test
+make v4-build92-qualified-pipeline-profile
+```
+
+Artifacts are written under `v4-phone private/build92-profile/`. Build92 is observability-only and has no physical promotion target.
+
+## Build91 profiling targets
+
+Build91 adds Makefile profiling targets, not a new end-user CLI command:
+
+```bash
+make v4-build91-paired-test
+make v4-build91-paired-physical-profile
+```
+
+The paired profiler writes `v4-phone private/build91-paired-profile/`. At the Build91 checkpoint the normal `v4-extract-phone` command exercised Build90; Build93 later superseded it. Build84 is an earlier qualified baseline.
+
+> **Historical Build89 note:** at that checkpoint `v4-extract-phone` used qualified Build84 and Build89 added derived pipeline telemetry only. Build90 later superseded Build84.
+
+## Build89 profiling commands
+
+```bash
+make clean
+make v4-build89-full-pipeline-test
+make v4-build89-full-pipeline-profile
+```
+
+Artifacts are written under `v4-phone private/build89-profile/`. There is no Build89 promotion target because runtime behavior is unchanged.
+
+## Build88 candidate commands
+
+```bash
+make v4-build88-direct-rgb-test
+make v4-build88-direct-rgb-benchmark
+# physical only after benchmark review
+make v4-build88-phone-physical-test
+```
+
+## Build87 profiling commands
+
+```bash
+make clean
+make v4-build87-rgb-luma-bilinear-test
+make v4-build87-rgb-luma-bilinear-profile
+```
+
+The profile is public/deterministic and writes its artifacts under `v4-phone private/build87-profile/`. No Build87 physical gate exists or is required because the user-facing recovery algorithm is unchanged.
+
+## Build86 closed benchmark commands
+
+```bash
+make v4-build86-dct-hoist-test
+make v4-build86-dct-hoist-benchmark
+```
+
+These remain reproducibility commands for the closed negative experiment. Do not run the Build86 physical target: the qualified-host benchmark criterion failed.
+
+## Build85 profiling commands — completed
+
+```bash
+make clean
+make v4-build85-qualified-sampler-test
+make v4-build85-qualified-sampler-profile
+```
+
+Build85 changed observability only. Both gates passed on the qualified host and selected Build86 from the promoted Build84 reader profile.
+
+## Build83 profiling commands
+
+The user-facing phone command remains `v4-extract-phone`, and in Build83 it uses the qualified Build76 deep fallback again. Build83 profiling is offline-only.
+
+```bash
+make clean
+make v4-build83-projective-sampler-test
+make v4-build83-projective-sampler-profile
+```
+
+The profile target uses only public deterministic benchmark data and writes `build83-benchmark.txt`, `build83-cpu.pprof`, `build83-pprof-top.txt`, metadata and inliner evidence under `v4-phone private/build83-profile/`. Build82 remains in source only as closed exactness evidence and a benchmark comparator.
 
 ## Build73 ordered generation-three parallel gates
 
@@ -9,7 +103,7 @@ make v4-build73-phone-gen3-parallel-test
 make v4-build73-phone-physical-test
 ```
 
-Build73 is a historical qualified scheduling milestone; Build76 is the current qualified smartphone baseline. Build73 preserves Build71 semantics while moving one public-only scheduling barrier earlier. Deep-fallback diagnostics add `build73-gen3-parallel:` telemetry for prefix2/gen3/gen4 worker counts, task counts, phase wall/worker times and gen3 min/median/max work. The physical gate writes `v4-phone private/build73-diagnostics/build73-phone-gen3-parallel.tsv` and `.md`. Two independent retained Go 1.26.0 runs passed exact equivalence and reproduced the performance gain.
+Build73 is a historical qualified scheduling milestone; Build76 is the historical generation-two baseline, Build84 is an earlier qualified RGB-fetch baseline, Build90 is the previous qualified smartphone baseline, and Build93 is current. Build73 preserves Build71 semantics while moving one public-only scheduling barrier earlier. Deep-fallback diagnostics add `build73-gen3-parallel:` telemetry for prefix2/gen3/gen4 worker counts, task counts, phase wall/worker times and gen3 min/median/max work. The physical gate writes `v4-phone private/build73-diagnostics/build73-phone-gen3-parallel.tsv` and `.md`. Two independent retained Go 1.26.0 runs passed exact equivalence and reproduced the performance gain.
 
 ## Build72 prefix profiling gates
 
@@ -177,16 +271,16 @@ Run the qualified Build37 blind scanner path. The acquisition must contain the c
 
 ### `v4-extract-phone`
 
-Run the current Build44 smartphone path (Build43 geometry/data behavior with deterministic JPEG ingest):
+Run the current smartphone decoder. The historical Build41/42/43/44-qualified paths execute first; if they do not recover the frame, the qualified deep Build76 recovery family is reached. In the Build83 snapshot the deep fallback is the qualified Build76 implementation again. Build83 profiling is offline-only and does not alter `v4-extract-phone`.
 
 ```text
-Build41 structural/global geometry
-  → if rejected: Build43 side-pair proposal bank
-  → FREEZE
-  → held-out pilot qualification
-  → direct data decode / Build42 qualified-bank list fallback
-  → optional Build40 residual fallback
-  → HMAC
+Build41 / Build42 / Build43 historical phone paths
+  → deterministic Build44 JPEG ingest
+  → if still rejected: qualified Build76 deep public-geometry recovery
+       → FREEZE complete geometry bank
+       → held-out/full-pilot qualification
+       → ordered protected-data decode
+  → HMAC final authentication
 ```
 
 The complete artwork and visible paper are part of the input contract.
@@ -435,9 +529,9 @@ make v4-build79-phone-foldscore-profile-test
 make v4-build79-phone-physical-test
 ```
 
-Diagnostics: `v4-phone private/build79-diagnostics/build79-phone-foldscore-profile.tsv` and `.md`. Build79 is profiling-only; Build76 remains qualified.
+Diagnostics: `v4-phone private/build79-diagnostics/build79-phone-foldscore-profile.tsv` and `.md`. Build79 is profiling-only; Build76 remained qualified at that historical checkpoint.
 
-## Build80 exact local luminance-cache candidate
+## Build80 exact local luminance-cache experiment (rejected)
 
 `v4-extract-phone` in the Build80 snapshot keeps the qualified Build76 geometry stream and changes only continuation4 FoldScore projective block sampling. Small mapped source rectangles use an exact FoldScore-local luminance cache; footprints larger than 196 source pixels fall back to the historical block reader. Stderr adds `build80-luminance-cache:` accounting for reads, cache hits, fallbacks, failures, prepared cache pixels and maximum cached area.
 
@@ -446,5 +540,36 @@ make v4-build80-phone-luminance-cache-test
 make v4-build80-phone-physical-test
 ```
 
-Diagnostics: `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`. Build80 is a performance candidate; Build76 remains qualified until two independent retained physical runs reproduce exact semantics and material speedup.
+Diagnostics: `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`. Build80 preserved semantics but regressed physical performance and is closed as rejected; Build76 remained qualified then and Build84 is current.
 
+## Build81 exact luminance-LUT experiment
+
+Build81 is closed as semantic PASS / non-promoted. Two independent Go 1.26.0 physical runs preserved the exact Build76 matrix and deep counters, but the performance result was not material or repeatable. Historical targets remain available for reproducibility:
+
+```bash
+make v4-build81-phone-luminance-lut-test
+make v4-build81-phone-physical-test
+```
+
+## Build82 specialized exact inline sampler
+
+`v4-extract-phone` in the Build82 snapshot preserves qualified Build76 geometry and protected-data semantics. Only continuation4 FoldScore projective block reading incorporates the exact body of `samplePlaneLuminance`; `homography.mapPoint` remains a normal call. Stderr adds:
+
+```text
+build82-inline-sampler: attempted=true fold-scores=... block-reads=... block-success=... block-failed=...
+```
+
+Use the retained gates rather than ad-hoc timing for qualification:
+
+```bash
+make clean
+make v4-build82-phone-inline-sampler-test
+make v4-build82-phone-physical-test
+```
+
+Diagnostics: `v4-phone private/build82-diagnostics/build82-phone-inline-sampler.tsv` and `.md`. Build82 later completed two exact physical runs but was not promoted for performance; Build76 remained qualified until Build84 superseded it.
+
+
+### Build93 qualified phone path
+
+Build93 exact protected-residue reuse is the current qualified smartphone baseline. Normal `v4-extract-phone` uses Build93. `v4-extract-phone-build93` accepts the same options and pins the Build93 path for regression/requalification. The retained physical gate remains `make v4-build93-phone-physical-test`.

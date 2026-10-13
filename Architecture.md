@@ -1,10 +1,26 @@
+## Build93 qualified boundary
+
+Build93 is the current qualified smartphone runtime. It changes only post-qualification protected-data decoding for an already-qualified homography: one exact protected-grid sample is retained locally as residue sums/counts and reused to derive Robust/Balanced/Capacity margins in historical order. Geometry, Build90 ordered-parallel qualification, candidate order, list-frame order and first-logical-HMAC behavior remain unchanged. Two independent retained 9/9 physical semantic gates qualified this boundary.
+
+## Build92 measurement boundary
+
+Build92 is closed observability-only PASS and changed no production/runtime algorithm. Its retained timing and CPU profiles selected Build93; profiler output never participated in geometry, qualification, protected-data decode or authentication decisions.
+
+## Build91 measurement boundary
+
+Build91 changes no production/runtime algorithm. It exposed Build84 serial qualification and Build90 ordered-parallel qualification only inside test/profiling code on the same in-memory physical work image. The paired decision is complete: Build90 is now the qualification authority/current baseline, while Build84 is retained as the previous qualified comparison path.
+
+## Build90 qualification scheduling layer
+
+Build90 preserves the qualified Build84 geometry/decode semantics and changes only scheduling of qualification after the geometry bank is fully frozen. Workers share an immutable pixel plane, store results by original bank index, and a serial ordered-commit pass reconstructs the exact qualified sequence before protected-data decode.
+
 # Architecture
 
 PixSeal separates the **hidden-data format**, **geometric recovery**, **error correction**, and **authentication** layers so that each can be tested independently.
 
 ## Current smartphone optimization boundary
 
-Build76 is the qualified smartphone baseline. Build80 is a candidate micro-optimization strictly inside continuation4 FoldScore projective block sampling: it may cache exact public image luminance values within one mapped block, but it cannot change geometry generation, ranking, ordering, qualification or protected-data processing.
+Build93 is the current qualified smartphone baseline; Build90 is the previous qualified baseline and Build84 an earlier qualified baseline. Build80 was rejected; Build81 and Build82 preserved semantics but were not promoted; Build83 and Build85 are closed observability checkpoints. Build86 passed exactness but regressed its benchmark-first DCT-hoist test and was closed without physical testing. Build87 closed as profiling PASS; Build88 was exact but strongly benchmark-negative; Build89 then profiled the complete unchanged Build84 pipeline. Build90 changes only qualification scheduling after the freeze barrier and remains the previous-qualified qualification layer inherited by Build93. Build91 is closed observability-only promotion evidence. Build92 is closed post-promotion profiling PASS and leaves Build90 unchanged. Build93 is the qualified protected-residue reuse successor; it changes only post-qualification protected-data decode. Build90 remains the qualified predecessor for geometry/qualification behavior and is now the previous baseline. Qualification arithmetic, geometry generation/ranking and protected-data processing remain unchanged.
 
 ## High-level pipeline
 
@@ -111,7 +127,7 @@ Build51 adds observability around the existing Build41 local-refinement objectiv
 
 ### Build64 qualified production boundary
 
-Build63 is the first research snapshot to recover B/mild with an authenticated HMAC-positive state while preserving the proposal-only geometry barrier. Build64 promotes that mechanism only as an **additive final smartphone fallback**. Every previously qualified Build44 path runs first and returns before Build64. When those paths fail, Build64 regenerates the bounded Build63-derived proposal-only bank, freezes the entire bank, applies held-out/full-pilot qualification, and only then attempts the unchanged protected-frame decoder and HMAC in deterministic bank order. Secret key, payload, ECC and HMAC cannot create, move, rank or retain Build64 geometry. The complete retained nine-photo gate passed under Go 1.26.0, so Build64 superseded Build44 at that checkpoint. Build66 later preserved the same recovery semantics exactly and qualified ordered-parallel decode; Build68 preserved both while reusing the post-freeze pixel plane; Build71, Build73, Build75 and Build76 preserved those semantics while improving public-only scheduling. Build76 is the current qualified smartphone baseline.
+Build63 is the first research snapshot to recover B/mild with an authenticated HMAC-positive state while preserving the proposal-only geometry barrier. Build64 promotes that mechanism only as an **additive final smartphone fallback**. Every previously qualified Build44 path runs first and returns before Build64. When those paths fail, Build64 regenerates the bounded Build63-derived proposal-only bank, freezes the entire bank, applies held-out/full-pilot qualification, and only then attempts the unchanged protected-frame decoder and HMAC in deterministic bank order. Secret key, payload, ECC and HMAC cannot create, move, rank or retain Build64 geometry. The complete retained nine-photo gate passed under Go 1.26.0, so Build64 superseded Build44 at that checkpoint. Build66 later preserved the same recovery semantics exactly and qualified ordered-parallel decode; Build68 preserved both while reusing the post-freeze pixel plane; Build71, Build73, Build75 and Build76 preserved those semantics while improving public-only scheduling. Build84 later preserved the same semantics while improving exact continuation4 RGB fetch/addressing; Build90 superseded it by parallelizing qualification after freeze; Build93 now supersedes Build90 by exact protected-residue reuse after qualification.
 
 ### Build75 freeze scheduling boundary
 

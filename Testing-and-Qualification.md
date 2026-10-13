@@ -1,43 +1,119 @@
-## Build81 performance-candidate gate
+## Build93 qualified exact protected-residue reuse gate
 
-Build76 remains the current qualified smartphone baseline. Build81 changes only continuation4 FoldScore RGB-to-luminance products and is protected by exhaustive RGB equality, bit-level sample/block/FoldScore tests, exact Build55 continuation equality and full Build81-vs-Build76 blind-bank equality.
+Build93 is the current qualified runtime. Its retained source/exactness/race gate is:
 
 ```bash
-make v4-build81-phone-luminance-lut-test
-make v4-build81-phone-physical-test
+make clean
+make v4-build93-residue-reuse-test
 ```
 
-The physical gate writes `v4-phone private/build81-diagnostics/build81-phone-luminance-lut.tsv` and `.md`. It publishes atomically after PASS and preserves a `build81-diagnostics-failed` directory on failure. Build76 remains authoritative until two independent Go 1.26.0 physical runs show exact 9/9 semantics and a material performance gain.
+Then run the same-session public Capacity-profile benchmark:
 
-Build80 is not a qualification baseline: its physical run preserved semantics but regressed the full matrix by 6.4%, so the local-cache candidate was rejected.
+```bash
+make v4-build93-residue-reuse-benchmark
+```
 
-## Build80 performance-candidate gate
+Qualified-host review is complete: single-candidate speedup is 4.341x and batch8 2.215x with exactness/race PASS. Two independent retained 9/9 physical semantic gates also passed. B/mild executes exactly 696 protected sampling passes for 2,086 derivations in both runs; its mean decode is 11,378.5 ms (-65.99% versus Build92 Build90) and mean deep total 86,808.5 ms (-26.50% versus the Build90 paired reference). Build93 is promoted; Build90 is previous.
 
-Build76 remains the current qualified smartphone baseline. Build80 changes only continuation4 FoldScore block sampling and is protected by bit-level block/FoldScore regressions, exact Build55 continuation equality and full Build80-vs-Build76 blind-bank equality.
+> **Current smartphone qualification baseline: Build93.** Promotion is supported by exactness/race PASS, a strongly positive public residue-reuse benchmark, and two independent full 9/9 semantic physical PASS runs. Build90 is the previous qualified baseline; its Build91 paired evidence remains the comparison reference.
+
+## Build92 post-promotion profiling gate
+
+Build92 is not a runtime qualification candidate. It keeps Build90 unchanged and separates retained timing from CPU profiling:
+
+```bash
+make clean
+make v4-build92-qualified-pipeline-test
+make v4-build92-qualified-pipeline-profile
+```
+
+The profile publishes under exactly `v4-phone private/build92-profile/`. The timing pass uses only existing Build90/Build84 timers; later B/mild and B/angle CPU profiles are diagnostic and their wall time is not promotion evidence. The semantic gate reuses the frozen Build91 deep expectations and reruns the Build90 qualification race regression.
+
+## Build91 paired physical decision profile
+
+Build91 is not a runtime qualification candidate. It hard-gates exact retained B/mild/B/angle semantics for both Build84 and Build90 and records contemporaneous AB/BA timing as decision evidence. That gate is complete and promoted Build90. The output directory remains exactly `v4-phone private/build91-paired-profile/`; archive that real directory name rather than inventing a run-suffixed directory.
+
+## Build90 qualification-parallel gate
+
+Build90 is now qualified. Its source gate proved exact candidate-by-candidate qualification equivalence and passed the targeted race detector; the public Go 1.26.0 benchmark measured 4.283x high-pass and 3.981x early-reject speedup; three independent full nine-photo physical gates were semantic PASS; Build91 contemporaneous paired AB/BA timing supplied the final repeatable performance evidence. Any future successor must meet the same semantic discipline and at least two independent physical PASS runs.
+
+> **Historical Build89 note:** Build89 profiled the then-qualified Build84 runtime and selected Build90 qualification scheduling. Build90 later became qualified and is now the previous baseline; Build93 is current.
+
+## Build89 profiling gate
+
+```bash
+make clean
+make v4-build89-full-pipeline-test
+make v4-build89-full-pipeline-profile
+```
+
+The profile publishes `build89-full-pipeline.tsv`, Markdown summary, metadata and per-case logs under `v4-phone private/build89-profile/`. The nine semantic checks guard against drift; they do not constitute a new qualification because Build89 changes no recovery algorithm.
+
+## Build88 benchmark-first gate
+
+```bash
+make v4-build88-direct-rgb-test
+make v4-build88-direct-rgb-benchmark
+```
+
+Do not run the private corpus unless the complete-reader comparison is stably useful (roughly 2% or better on front/mild/angle with no regression) and BCE/assembly evidence supports the change. If accepted, run two independent `v4-build88-phone-physical-test` gates before any promotion.
+
+## Build87 profiling gate
+
+```bash
+make clean
+make v4-build87-rgb-luma-bilinear-test
+make v4-build87-rgb-luma-bilinear-profile
+```
+
+The test proves the public prepared RGB/luminance/bilinear decomposition is bit-exact against the historical sampler and runs inherited regression/CLI/buildinfo/vet checks. The profile uses only public deterministic data and publishes pprof, BCE/inlining and assembly evidence. A later Build88 performance candidate would again require exact semantic gates and, only if benchmark-positive, two independent 9/9 physical runs before promotion.
+
+## Build85 profiling gate — completed
+
+```bash
+make clean
+make v4-build85-qualified-sampler-test
+make v4-build85-qualified-sampler-profile
+```
+
+Both gates completed successfully on the qualified host. Build85 remained observability-only and changed no runtime recovery behavior. The promoted Build84 reader measured 1384.6 / 1462.4 / 1441.2 ns/block mean on front/mild/angle; integrated pprof attributed about 18.6% of total CPU samples to the two DCT accumulation statements, while compiler BCE still reported four cosine-table bounds checks. This evidence selected Build86. No Build85 physical rerun was required.
+
+> **Historical Build84 checkpoint:** Build84 was qualified after a stable reader benchmark gain and two independent physical 9/9 semantic PASS runs; Build90 later superseded it after Build91 paired evidence.
+
+## Build84 qualification result
+
+Build84 preserves exact Build76 semantics and changes only continuation4 FoldScore RGB address/bounds-check shape. The qualified-host reader means were 1413.2 / 1408.0 / 1410.0 ns/block on front/mild/angle versus historical 1500.4 / 1514.0 / 1522.2 ns/block. Compiler `check_bce` still reports `IsSliceInBounds`; the gain is empirical, not a claim of complete BCE.
+
+Two independent Go 1.26.0 physical gates passed the complete 9-photo matrix at 748,902 / 746,902 ms, with exact deep counters. The 747,902 ms mean improved on Build76 758,102 ms; Build84 was promoted at that checkpoint and later became the previous qualified baseline when Build90 was promoted.
+
+Qualification artifacts remain private, but source-controlled public timing summaries are included in `docs/qualified-baselines/` in the source tree so future comparisons do not depend on mutable private diagnostic directories.
+
+## Build83 observability-only profiling gate
+
+Build83 is a closed observability checkpoint. It restored Build76 at the time, used only public deterministic benchmark/pprof workloads, and selected RGB/luminance fetch as the next isolated target. Its profiling result led to Build84; it was never itself promotable.
+
+## Build81 closed result
+
+Build81 passed the complete 9/9 semantic gate twice with exact Build76 deep counters, but it was **not promoted**. Full-matrix elapsed was 911,984 and 798,601 ms (855,293 ms mean), versus the Build76 mean 758,102 ms. The exact RGB-product LUT is retained as negative performance evidence, not as a qualification baseline.
+
+## Build80 historical performance gate
+
+Build80 changed only continuation4 FoldScore block sampling and was protected by bit-level block/FoldScore regressions, exact Build55 continuation equality and full Build80-vs-Build76 blind-bank equality. The hardened physical gate preserved semantics but regressed runtime, so Build80 is closed as rejected.
 
 ```bash
 make v4-build80-phone-luminance-cache-test
 make v4-build80-phone-physical-test
 ```
 
-The physical gate writes `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`, publishes diagnostics atomically only after 9/9 PASS, and compares elapsed/geometry time with retained Build76 diagnostics when available. A second independent physical run is required before promotion.
+The historical Build80 gate writes `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`, publishes diagnostics atomically only after 9/9 PASS, and compares elapsed/geometry time with retained Build76 diagnostics when available. Build76 remained the qualified baseline at that checkpoint; Build84 is current.
 
-## Current qualified smartphone baseline — Build76
+## Previous qualified smartphone baseline — Build76
 
-Build76 is qualified after two independent retained Go 1.26.0 physical runs passed the complete 9/9 matrix with exact historical semantic counters.
+Build76 was qualified after two independent retained Go 1.26.0 physical runs passed the complete 9/9 matrix with exact historical semantic counters. Its full-matrix elapsed results were 764,104 and 752,100 ms (758,102 ms mean). Build84 now supersedes Build76 while preserving those semantics.
 
-```bash
-make v4-build76-phone-gen2-parallel-test
-make v4-build76-phone-physical-test
-```
+## Research snapshots after Build84
 
-Authoritative retained invariants include `B/mild` 79,259 geometry evaluations / 937 bank / 935 qualified / 691 logical decode / 2,120,047 logical list frames, physical decode 696 with 5 speculative candidates, and HMAC/payload PASS; `B/angle` remains 334,857 / 6,198 / 0 with REJECT. All controls reject and historical positive paths remain unchanged.
-
-The two retained Build76 full-matrix elapsed results are 764,104 and 752,100 ms (758,102 ms mean), versus the qualified Build75 mean 836,722.5 ms.
-
-## Research snapshots after Build76
-
-Any later profiling/optimization snapshot must preserve Build76 as the authority until it independently passes the same semantic gate. Observability-only timing overhead is not itself a promotion criterion.
+Any later profiling/optimization snapshot must preserve Build84 as the current authority until it independently passes the same semantic gate and, for a performance candidate, demonstrates repeatable material improvement. Observability-only timing overhead is not itself a promotion criterion.
 
 ## Historical qualified milestones
 
@@ -49,7 +125,10 @@ Any later profiling/optimization snapshot must preserve Build76 as the authority
 - Build71: ordered generation-four scheduling
 - Build73: historical ordered generation-three + generation-four scheduling milestone
 - Build75: historical ordered-parallel Build47 basin milestone
-- Build76: **current** ordered generation-two parallel smartphone baseline
+- Build76: previous qualified ordered generation-two parallel smartphone baseline
+- Build84: earlier qualified exact RGB-fetch/bounds-check smartphone baseline
+- Build90: previous qualified ordered-parallel qualification smartphone baseline
+- Build93: **current** qualified exact protected-residue reuse smartphone baseline
 
 
 ## Build74 completed observability gate
@@ -62,7 +141,7 @@ make v4-build74-phone-freeze-profile-test
 make v4-build74-phone-physical-test
 ```
 
-Diagnostics are written to `v4-phone private/build74-diagnostics/build74-phone-freeze-profile.tsv` and `.md`. Fine-grained timing is diagnostic only; Build76 remains authoritative.
+Diagnostics are written to `v4-phone private/build74-diagnostics/build74-phone-freeze-profile.tsv` and `.md`. Fine-grained timing is diagnostic only; Build76 remained authoritative at that historical checkpoint.
 
 
 ## Build75 candidate gate
@@ -84,7 +163,7 @@ make v4-build76-phone-gen2-parallel-test
 make v4-build76-phone-physical-test
 ```
 
-The Build76 gate compares against the retained Build75 timing reference and requires the exact historical deep telemetry. Two independent Build76 runs have now passed; Build76 is the qualified baseline. The finalized gate publishes diagnostics atomically only after the full 9/9 PASS.
+The Build76 gate compares against the retained Build75 timing reference and requires the exact historical deep telemetry. Two independent Build76 runs passed and qualified Build76 at that checkpoint; Build84 later superseded it. The finalized gate publishes diagnostics atomically only after the full 9/9 PASS.
 
 
 ## Build77 profiling gate
@@ -94,7 +173,7 @@ make v4-build77-phone-gen4-profile-test
 make v4-build77-phone-physical-test
 ```
 
-The gate requires the exact qualified nine-photo semantics. It writes `build77-phone-gen4-profile.tsv` and `.md` atomically only after a full PASS. Fine-grained timing is diagnostic only; Build76 remains qualified.
+The gate requires the exact qualified nine-photo semantics. It writes `build77-phone-gen4-profile.tsv` and `.md` atomically only after a full PASS. Fine-grained timing is diagnostic only; Build76 remained qualified at that historical checkpoint.
 ## Build78 profiling gate
 
 ```bash
@@ -115,3 +194,8 @@ make v4-build79-phone-physical-test
 ```
 
 Build79 must preserve the exact qualified Build76 nine-photo semantics. It is observability-only and cannot be promoted from timing. Exact counters cover every continuation4 FoldScore call; a deterministic 1/64 public-index sample measures authoritative projective block-read time, and post-result replay separates `mapPoint`, bilinear luminance sampling and DCT accumulation. Diagnostics are staged and published atomically only after a complete 9/9 PASS.
+
+
+### Build93 qualification result
+
+Build93 exact protected-residue reuse passed the qualified Go 1.26.0 public benchmark (**4.341x** single candidate, **2.215x** batch8), targeted race gate and two independent retained 9/9 physical semantic gates. It is now the current qualified smartphone baseline. Normal `v4-extract-phone` uses Build93; the explicit Build93 command remains available for pinned requalification.

@@ -1,6 +1,6 @@
 # Build79 — FoldScore Kernel Profiling
 
-Build79 is **observability-only** over the qualified Build76 smartphone baseline. Build76 remains authoritative. Build79 preserves the exact Build75 freeze, Build76 prefix1/gen2 scheduling, Build73 generation-three pool, Build71 generation-four task order/commit, Build68 qualification-plane reuse and Build66 ordered protected-data decode. It instruments only the `experimentalV4PhoneBuild41FoldScore` kernel when invoked by generation-four continuation work.
+Build79 is **observability-only** over the qualified Build76 smartphone baseline. Build76 was authoritative at that profiling checkpoint; Build84 was the qualified baseline at that checkpoint; Build90 was later qualified and is now the previous baseline; Build93 is current. Build79 preserves the exact Build75 freeze, Build76 prefix1/gen2 scheduling, Build73 generation-three pool, Build71 generation-four task order/commit, Build68 qualification-plane reuse and Build66 ordered protected-data decode. It instruments only the `experimentalV4PhoneBuild41FoldScore` kernel when invoked by generation-four continuation work.
 
 ## Why Build79 exists
 
@@ -93,4 +93,4 @@ v4-phone private/build79-diagnostics/build79-phone-foldscore-profile.tsv
 v4-phone private/build79-diagnostics/build79-phone-foldscore-profile.md
 ```
 
-Build79 is not promotable from timing. Build76 remains the current qualified smartphone baseline. Build79 exists only to select a later implementation experiment from measured FoldScore kernel cost.
+Build79 is not promotable from timing. At the Build79 checkpoint, Build76 remained the qualified smartphone baseline; Build84 later superseded it. Build79 exists only to select a later implementation experiment from measured FoldScore kernel cost.
