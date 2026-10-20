@@ -1,5 +1,11 @@
 > **Current qualified smartphone baseline: Build93.** Build93 preserves Build90 geometry/ordered qualification and adds exact protected-residue reuse after qualification. Build90 is the previous qualified baseline; Build84 is an earlier qualified reference.
 
+## Completed research through Build97
+
+The latest documented research snapshot is `v0.3.0-build97`, closed without promotion; normal `v4-extract-phone` remains qualified Build93. Build93's normal-entry-point integration also completed a separate exact 9/9 PASS on 2026-10-16.
+
+[Build94](Build94-Qualified-Build93-Pipeline-Profiling) re-profiled the unchanged baseline and selected a luminance-plane experiment. [Build95](Build95-Exact-Gen4-Luminance-Plane) was exact but rejected on retained performance; [Build96](Build96-Gen4-Retained-Bottleneck-Profiling) confirmed the local gain did not transfer materially. [Build97](Build97-Gen4-Probe-Fetch-Extension) reused the exact reader in Gen4 probes, but two independent corrected comparisons failed the repeatable-performance rule, so it was not promoted.
+
 ## Build93 qualified exact protected-residue reuse
 
 Build93 is now the qualified smartphone runtime. It changes only post-qualification protected-data decode: each already-qualified homography samples the protected grid once, then Robust/Balanced/Capacity margins are derived from those exact local residue sums/counts in historical order. Geometry, Build90 ordered-parallel qualification, candidate order, list/HMAC behavior and wire/security semantics remain unchanged. Qualified Go 1.26.0 source/race/benchmark gates and two independent retained 9/9 physical semantic gates passed. See [[Build93 Exact Protected Residue Reuse|Build93-Exact-Protected-Residue-Reuse]].
@@ -33,7 +39,7 @@ Build72 preserved the complete Build71 semantic matrix and measured the third pr
 
 ## Build69 historical research status — geometry-generation profiling
 
-Build71 is the historical qualified ordered-generation-four milestone; Build75 is the historical ordered-basin milestone; Build76 is the historical generation-two baseline; Build84 is the previous qualified RGB-fetch baseline; Build90 is current. Build69/70 were observability-only wrappers that first exposed a runaway seed and then localized its genealogy. Build71 evaluates seed prefixes through `sibling3`, freezes all fourth-generation inputs in original order, runs independent `single4/pair4/continuation4` subtrees in one bounded pool, and commits results in original order before unchanged Build68 qualification and Build66 ordered decode. Two retained runs reproduced exact semantics and a ~34.4% mean full-matrix reduction versus the retained Build68 timing reference.
+Build71 is the historical qualified ordered-generation-four milestone; Build75 is the historical ordered-basin milestone; Build76 is the historical generation-two baseline; Build84 is an earlier qualified RGB-fetch baseline; Build90 is the previous qualified baseline and Build93 is current. Build69/70 were observability-only wrappers that first exposed a runaway seed and then localized its genealogy. Build71 evaluates seed prefixes through `sibling3`, freezes all fourth-generation inputs in original order, runs independent `single4/pair4/continuation4` subtrees in one bounded pool, and commits results in original order before unchanged Build68 qualification and Build66 ordered decode. Two retained runs reproduced exact semantics and a ~34.4% mean full-matrix reduction versus the retained Build68 timing reference.
 
 See [Build69 — Geometry Generation Profiling](Build69-Geometry-Generation-Profiling).
 

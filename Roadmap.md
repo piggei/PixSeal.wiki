@@ -1,16 +1,30 @@
+# Roadmap
+
 ## Current baseline: Build93 exact protected-residue reuse
 
 Build93 is the current qualified smartphone baseline. It preserves Build90 geometry and ordered-parallel qualification and changes only protected-data sampling after qualification. Qualified Go 1.26.0 exactness/race and public benchmark gates passed; two independent retained 9/9 physical semantic gates then passed. B/mild two-run mean deep total is 86,808.5 ms versus the Build90 paired 118,104 ms (**-26.50%**), and protected decode is 11,378.5 ms versus Build92 Build90 33,460 ms (**2.941x / -65.99%**).
 
-## Build94 next work — re-profile the qualified Build93 baseline
+## Completed research through Build97
 
 - [x] Build93 promotion complete; Build90 becomes previous qualified baseline.
-- [ ] Re-profile Build93 before selecting any Build94 optimization; Build92 stage shares predate the Build93 decode reduction.
-- [ ] Preserve Build90 ordered qualification, Build84 exact reader behavior and Build93 residue reuse unless fresh evidence justifies one isolated change.
-- [ ] Keep the exhausted Build80-88 reader micro-optimization line closed without new evidence.
-- [ ] Require exact semantics plus two independent retained Go 1.26.0 physical PASS runs for any runtime candidate that would supersede Build93.
+- [x] Close normal Build93 command integration with a separate Go 1.26.0 9/9 semantic PASS on 2026-10-16.
+- [x] Complete [Build94](Build94-Qualified-Build93-Pipeline-Profiling) source/profile gates and re-measure the qualified pipeline: B/angle geometry is 99.05% of deep wall time and Gen4 is 106,635 ms.
+- [x] Test the exact Build95 luminance-plane hypothesis; reject it after insufficient/order-sensitive retained gains with 121.57 MiB additional memory.
+- [x] Complete [Build96](Build96-Gen4-Retained-Bottleneck-Profiling) retained CPU/memory profiling; close the luminance-plane branch.
+- [x] Test [Build97](Build97-Gen4-Probe-Fetch-Extension) exact single4/pair4 reader reuse with no image-sized allocation: source/race and public Gen4 -6.66% PASS.
+- [x] Preserve historical continuation counters and separate Build97 probe counters after the first retained attempt exposed accounting contamination.
+- [x] Complete two corrected independent retained AB/BA semantic PASS runs; close Build97 without promotion because performance is not repeatable.
 
-See [[Build93 Exact Protected Residue Reuse|Build93-Exact-Protected-Residue-Reuse]] and [[Build92 Qualified Build90 Pipeline Profiling|Build92-Qualified-Build90-Pipeline-Profiling]].
+## Requirements for the next qualified successor
+
+- Use Build93 as the current semantic/performance baseline; Build92 stage shares predate the qualified decode improvement.
+- Select one bounded change from measured evidence. Preserve Build90 ordered qualification, Build84 exact reader behavior and Build93 residue reuse outside that change.
+- Keep the rejected Build95 plane and Build97 Gen4 probe-fetch branches closed unless new independent evidence justifies reopening them.
+- Preserve bit-exact outputs, bank/order and historical telemetry; append new counters in a separate namespace.
+- Review source/race, repeated public benchmarks and retained contemporaneous comparisons before opening a full promotion campaign.
+- Require two independent complete Go 1.26.0 nine-photo semantic PASS runs and repeatable material performance evidence before superseding Build93.
+
+See [Testing and Qualification](Testing-and-Qualification), [Build93](Build93-Exact-Protected-Residue-Reuse) and [Build97's final decision](Build97-Gen4-Probe-Fetch-Extension).
 
 ## Previous baselines
 
@@ -46,9 +60,9 @@ See [[Build76 Ordered Generation-Two Parallel|Build76-Ordered-Generation2-Parall
 
 ## Build84 — exact RGB fetch / bounds-check reduction — promoted
 
-Build84 is closed as a successful qualification: public Go 1.26.0 reader benchmark +5.81% / +7.00% / +7.37% on front/mild/angle, followed by two independent exact 9/9 physical runs at 748,902 / 746,902 ms. It supersedes Build76 as the current qualified smartphone baseline.
+Build84 is closed as a successful historical qualification: public Go 1.26.0 reader benchmark +5.81% / +7.00% / +7.37% on front/mild/angle, followed by two independent exact 9/9 physical runs at 748,902 / 746,902 ms. It superseded Build76 at that checkpoint; Build90 and then Build93 later superseded it.
 
 
 ### Build93 promotion complete
 
-Build93 passed source/exactness/race, public benchmark and two independent retained 9/9 physical semantic gates. It is the current qualified baseline; Build90 is previous. Build94 must start with a fresh qualified Build93 profile.
+Build93 passed source/exactness/race, public benchmark and two independent retained 9/9 physical semantic gates. It remains the current qualified baseline; Build90 is previous. The required fresh profile completed as Build94, and Build95–97 did not change the qualified runtime.

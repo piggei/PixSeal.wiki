@@ -81,6 +81,12 @@ make v4-build93-phone-physical-test
 
 The normal `v4-extract-phone` command now uses Build93. `v4-extract-phone-build93` is retained as an explicit Build93-pinned regression/requalification alias.
 
+## Post-promotion integration — completed 2026-10-16
+
+The normal command and explicit Build93 alias now delegate to the same retained qualified implementation. A separate qualified Go 1.26.0 source gate and nine-photo integration matrix passed through normal `v4-extract-phone`, preserving exact semantic telemetry and the B/mild `696/2,086` protected sampling/derivation invariants.
+
+Metadata records `entrypoint=v4-extract-phone`, `gate_purpose=production-entrypoint-integration`, nine cases and the executable hash. Non-sensitive evidence is frozen in source `docs/qualified-baselines/build93-production-integration.tsv`. The current physical target writes `v4-phone private/build93-production-integration/`; this is wiring confirmation, not a third promotion-performance sample.
+
 ## Decision
 
-**PROMOTED. Build93 is the current qualified smartphone baseline; Build90 is the previous qualified baseline.** Future Build94 work must start from Build93 and re-profile the new baseline before selecting another optimization.
+**PROMOTED. Build93 is the current qualified smartphone baseline; Build90 is the previous qualified baseline.** [Build94](Build94-Qualified-Build93-Pipeline-Profiling) completed the required fresh profile. Build95 and [Build97](Build97-Gen4-Probe-Fetch-Extension) were subsequently not promoted, leaving the qualified baseline unchanged.

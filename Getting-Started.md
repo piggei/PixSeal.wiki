@@ -4,7 +4,7 @@ PixSeal is a command-line robust-steganography tool written in Go. The stable us
 
 ## Build from source
 
-Build44 is qualified with **Go 1.26.0**. Use the repository Makefile:
+The current qualified smartphone baseline is **Build93**, on **Go 1.26.0**. Research is documented here through the closed, non-promoted Build97 experiment; normal `v4-extract-phone` continues to use Build93. Use the repository Makefile:
 
 ```sh
 make
@@ -21,7 +21,7 @@ make toolchain-check
 If you deliberately invoke Go directly, use:
 
 ```sh
-GOTOOLCHAIN=go1.25.1 go build -o pixseal ./cmd/pixseal
+GOTOOLCHAIN=go1.26.0 go build -o pixseal ./cmd/pixseal
 ```
 
 Go 1.26 replaced `image/jpeg`; this broke Build43 reproducibility when the standard library performed the decode. Build44 resolves that issue with deterministic project-controlled JPEG ingest and is physically qualified on Go 1.26.0. See [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility).

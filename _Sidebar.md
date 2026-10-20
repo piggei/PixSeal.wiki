@@ -1,11 +1,18 @@
 **Current qualified baseline**
+
 - [[Build93 Exact Protected Residue Reuse|Build93-Exact-Protected-Residue-Reuse]]
 
 **Previous qualified baseline**
+
 - [[Build90 Ordered Parallel Qualification|Build90-Ordered-Parallel-Qualification]]
 - Previous: [[Build84 Exact RGB Fetch / BCE|Build84-Exact-RGB-Fetch-Bounds-Check-Reduction]]
 
 **Recent research**
+
+- [Build97 — Gen4 Probe Fetch, Not Promoted](Build97-Gen4-Probe-Fetch-Extension)
+- [Build96 — Retained Bottleneck Profiling](Build96-Gen4-Retained-Bottleneck-Profiling)
+- [Build95 — Luminance Plane, Rejected](Build95-Exact-Gen4-Luminance-Plane)
+- [Build94 — Qualified Build93 Pipeline Profiling](Build94-Qualified-Build93-Pipeline-Profiling)
 - [[Build92 Qualified Build90 Pipeline Profiling|Build92-Qualified-Build90-Pipeline-Profiling]]
 - [[Build93 Exact Protected Residue Reuse|Build93-Exact-Protected-Residue-Reuse]]
 - [[Build91 Paired Build84/Build90 Physical AB|Build91-Paired-Build84-Build90-Physical-AB]]
@@ -24,6 +31,7 @@
 - [Command-Line Reference](Command-Line-Reference)
 
 ### How PixSeal works
+
 - [Architecture](Architecture)
 - [Format v3](Format-v3)
 - [Format v4](Format-v4)
@@ -31,6 +39,7 @@
 - [Security Model](Security-Model)
 
 ### Physical recovery
+
 - [Scanner Recovery](Scanner-Recovery)
 - [Smartphone Recovery](Smartphone-Recovery)
 - [Build45 Phone Failure Decomposition](Build45-Phone-Failure-Decomposition)
@@ -81,18 +90,23 @@
 - [Build90 — Ordered Parallel Qualification](Build90-Ordered-Parallel-Qualification)
 - [Build91 — Paired Build84/Build90 Physical AB](Build91-Paired-Build84-Build90-Physical-AB)
 - [Build92 — Qualified Build90 Pipeline Profiling](Build92-Qualified-Build90-Pipeline-Profiling)
+- [Build93 — Exact Protected Residue Reuse](Build93-Exact-Protected-Residue-Reuse)
+- [Build94 — Qualified Build93 Pipeline Profiling](Build94-Qualified-Build93-Pipeline-Profiling)
+- [Build95 — Exact Gen4 Luminance Plane](Build95-Exact-Gen4-Luminance-Plane)
+- [Build96 — Gen4 Retained Bottleneck Profiling](Build96-Gen4-Retained-Bottleneck-Profiling)
+- [Build97 — Gen4 Probe-Fetch Extension](Build97-Gen4-Probe-Fetch-Extension)
 
 ### Qualification
+
 - [Testing and Qualification](Testing-and-Qualification)
 - [Go Toolchain and JPEG Reproducibility](Go-Toolchain-and-JPEG-Reproducibility)
 - [Research Methodology](Research-Methodology)
 
 ### Project
+
 - [Portability and Future GUI](Portability-and-Future-GUI)
 - [Development History](Development-History)
 - [Roadmap](Roadmap)
 - [Licensing](Licensing)
 - [Private Corpus Policy](Private-Corpus-Policy)
 - [FAQ](FAQ)
-
-- [Build93 — Exact Protected Residue Reuse](Build93-Exact-Protected-Residue-Reuse)

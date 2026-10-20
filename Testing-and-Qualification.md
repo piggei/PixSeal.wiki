@@ -1,3 +1,27 @@
+# Testing and Qualification
+
+## Current evidence through Build97
+
+**Build93 remains qualified; Build97 is the latest documented completed experiment and was not promoted.** The available source checkout was reviewed on 2026-10-20. A source-test PASS, public benchmark or two-case paired profile does not establish a complete nine-photo physical PASS.
+
+| Build | Completed gates | Decision |
+|---|---|---|
+| [93](Build93-Exact-Protected-Residue-Reuse) | Two promotion matrices, each 9/9; later normal-entry-point integration 9/9 | Current qualified baseline; integration closed 2026-10-16 |
+| [94](Build94-Qualified-Build93-Pipeline-Profiling) | Go 1.26.0 source gate, retained timing and separate CPU profiles | Observability-only PASS |
+| [95](Build95-Exact-Gen4-Luminance-Plane) | Exactness/race, strong local benchmarks, retained AB/BA semantic equality | Rejected on retained performance; no nine-photo promotion run |
+| [96](Build96-Gen4-Retained-Bottleneck-Profiling) | Source gate and four B/angle CPU/memory comparison rows | Observability-only PASS; luminance-plane branch closed |
+| [97](Build97-Gen4-Probe-Fetch-Extension) | Source/race, public Gen4 -6.66%, two corrected independent AB/BA semantic PASS runs | Not promoted; no nine-photo promotion run |
+
+Build97's first paired attempt failed because new probe work entered historical continuation4 counters. The correction preserves historical `Fetch*` and adds separate `ProbeFetch*`; the failed attempt is not timing evidence.
+
+Independent corrected run2 regressed B/mild Gen4 by 0.76%; across four B/angle pairs, Gen4 was 0.98% slower by mean paired percentage and 1.27% slower by pooled means. These retained results overrule the positive public microbenchmark for the promotion decision. See [Build97](Build97-Gen4-Probe-Fetch-Extension).
+
+## Gate for a future qualified successor
+
+Any runtime successor must preserve bit-exact/telemetry-exact semantics, pass source/race and public benchmark gates, justify retained performance with contemporaneous comparisons, and complete two independent full Go 1.26.0 nine-photo semantic PASS runs before superseding Build93. Normal `v4-extract-phone` continues to use Build93.
+
+Non-sensitive experimental decisions are frozen in source `docs/qualified-baselines/build95-decision.tsv`, `build96-retained-profile.tsv`, `build97-benchmark-summary.tsv` and `build97-decision.tsv`. Despite the containing directory's name, these candidate/profiling tables are not qualified baselines. Raw logs, corpus images, keys and payloads are not copied to the Wiki.
+
 ## Build93 qualified exact protected-residue reuse gate
 
 Build93 is the current qualified runtime. Its retained source/exactness/race gate is:
@@ -14,6 +38,8 @@ make v4-build93-residue-reuse-benchmark
 ```
 
 Qualified-host review is complete: single-candidate speedup is 4.341x and batch8 2.215x with exactness/race PASS. Two independent retained 9/9 physical semantic gates also passed. B/mild executes exactly 696 protected sampling passes for 2,086 derivations in both runs; its mean decode is 11,378.5 ms (-65.99% versus Build92 Build90) and mean deep total 86,808.5 ms (-26.50% versus the Build90 paired reference). Build93 is promoted; Build90 is previous.
+
+Post-promotion consolidation also passed a separate normal-entry-point integration matrix on 2026-10-16: 9/9 exact semantics through `v4-extract-phone`, with `gate_purpose=production-entrypoint-integration`. The current `v4-build93-phone-physical-test` target exercises that normal command and writes `v4-phone private/build93-production-integration/`. This closes wiring/integration risk and is not a third promotion-performance sample. Non-sensitive evidence is frozen in `docs/qualified-baselines/build93-production-integration.tsv`.
 
 > **Current smartphone qualification baseline: Build93.** Promotion is supported by exactness/race PASS, a strongly positive public residue-reuse benchmark, and two independent full 9/9 semantic physical PASS runs. Build90 is the previous qualified baseline; its Build91 paired evidence remains the comparison reference.
 
@@ -105,15 +131,15 @@ make v4-build80-phone-luminance-cache-test
 make v4-build80-phone-physical-test
 ```
 
-The historical Build80 gate writes `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`, publishes diagnostics atomically only after 9/9 PASS, and compares elapsed/geometry time with retained Build76 diagnostics when available. Build76 remained the qualified baseline at that checkpoint; Build84 is current.
+The historical Build80 gate writes `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`, publishes diagnostics atomically only after 9/9 PASS, and compares elapsed/geometry time with retained Build76 diagnostics when available. Build76 remained qualified at that checkpoint; Build84 and Build90 were later qualified successors, and Build93 is current.
 
 ## Previous qualified smartphone baseline — Build76
 
-Build76 was qualified after two independent retained Go 1.26.0 physical runs passed the complete 9/9 matrix with exact historical semantic counters. Its full-matrix elapsed results were 764,104 and 752,100 ms (758,102 ms mean). Build84 now supersedes Build76 while preserving those semantics.
+Build76 was qualified after two independent retained Go 1.26.0 physical runs passed the complete 9/9 matrix with exact historical semantic counters. Its full-matrix elapsed results were 764,104 and 752,100 ms (758,102 ms mean). Build84 superseded Build76 at that checkpoint, followed by Build90 and the current qualified Build93.
 
 ## Research snapshots after Build84
 
-Any later profiling/optimization snapshot must preserve Build84 as the current authority until it independently passes the same semantic gate and, for a performance candidate, demonstrates repeatable material improvement. Observability-only timing overhead is not itself a promotion criterion.
+At the Build84 checkpoint, later profiling/optimization snapshots had to preserve Build84 until independently qualified; Build90 and then Build93 subsequently met that requirement. Future candidates must use current qualified Build93 as their authority. Observability-only timing overhead is not itself a promotion criterion.
 
 ## Historical qualified milestones
 

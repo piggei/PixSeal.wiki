@@ -1,3 +1,24 @@
+# Command-Line Reference
+
+## Completed Build94–97 research gates
+
+Normal `v4-extract-phone` uses qualified Build93. Build94/96 are observability-only; Build95/97 are closed, non-promoted experiments. These commands reproduce their evidence rather than select a new production baseline:
+
+```sh
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build94-qualified-pipeline-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build94-qualified-pipeline-profile
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build95-gen4-luminance-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build95-gen4-luminance-benchmark
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build95-paired-profile
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build96-gen4-retained-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build96-gen4-retained-profile
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build97-gen4-probe-fetch-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build97-gen4-probe-fetch-benchmark
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build97-gen4-probe-fetch-paired-profile
+```
+
+Outputs publish under the corresponding private `build94-profile/`, `build95-benchmark/`, `build95-paired-profile/`, `build96-profile/`, `build97-benchmark/` and `build97-paired-profile/` directories within `v4-phone private/`. Preserve independent runs in separate external archives; keep internal harness directory names unchanged. See the dedicated [Build94](Build94-Qualified-Build93-Pipeline-Profiling), [Build95](Build95-Exact-Gen4-Luminance-Plane), [Build96](Build96-Gen4-Retained-Bottleneck-Profiling) and [Build97](Build97-Gen4-Probe-Fetch-Extension) pages for final decisions. Neither Build95 nor Build97 advanced to complete nine-photo promotion tests.
+
 ## Build93 qualified commands
 
 Normal `v4-extract-phone` now executes the qualified Build93 runtime. `v4-extract-phone-build93` is retained as an explicit Build93-pinned alias for regression/requalification.
@@ -9,7 +30,9 @@ make v4-build93-residue-reuse-benchmark
 make v4-build93-phone-physical-test
 ```
 
-The public benchmark evidence is written under `v4-phone private/build93-benchmark/`; the retained requalification matrix is written under `v4-phone private/build93-diagnostics/`. Build93 has already passed two independent 9/9 physical semantic gates and is the current qualified smartphone baseline.
+`v4-build93-phone-physical-test` is a compatibility alias for `v4-build93-phone-production-integration-test` in the current source.
+
+The public benchmark evidence is written under `v4-phone private/build93-benchmark/`. The original promotion matrices were retained separately; the current physical target exercises normal `v4-extract-phone` and writes `v4-phone private/build93-production-integration/`. That integration gate completed 9/9 on 2026-10-16 and records `gate_purpose=production-entrypoint-integration`. Build93 has already passed its two independent promotion matrices and remains the current qualified smartphone baseline.
 
 ## Build92 profiling targets
 
@@ -168,7 +191,6 @@ Research-only Build59 command. Reproduces the Build58 blind bank, probes all 16 
 pixseal v4-diagnose-phone-third-pair-escape -in phone.jpg -key "..." -width 1632 -height 1632 -json
 ```
 
-# Command-Line Reference
 
 This page summarizes the main PixSeal commands. Exact option help is always available from the executable.
 
@@ -540,7 +562,7 @@ make v4-build80-phone-luminance-cache-test
 make v4-build80-phone-physical-test
 ```
 
-Diagnostics: `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`. Build80 preserved semantics but regressed physical performance and is closed as rejected; Build76 remained qualified then and Build84 is current.
+Diagnostics: `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`. Build80 preserved semantics but regressed physical performance and is closed as rejected; Build76 remained qualified then, followed by Build84, Build90 and current qualified Build93.
 
 ## Build81 exact luminance-LUT experiment
 

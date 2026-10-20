@@ -1,3 +1,25 @@
+# Development History
+
+## Build97 — exact Gen4 probe fetch, closed without promotion
+
+The qualified public complete-Gen4 benchmark improved 6.66%. The first retained attempt correctly failed on contaminated continuation telemetry; new probe work was separated into `ProbeFetch*` without relaxing the historical counter gate. Two corrected independent AB/BA runs then passed exact semantics, but the performance criterion failed: independent run2 B/mild Gen4 regressed 0.76%, while B/angle Gen4 across four pairs regressed 0.98% by mean paired percentage / 1.27% by pooled means. Build97 was not promoted and did not proceed to a nine-photo promotion gate. See [Build97](Build97-Gen4-Probe-Fetch-Extension).
+
+## Build96 — retained bottleneck profile, completed PASS
+
+Build96 profiled unchanged Build93 versus rejected Build95 in B/angle AB/BA order with per-run CPU, worker and memory/GC accounting. All four rows preserved exact rejection semantics. The luminance-plane reader's retained CPU gain was much smaller than its microbenchmark gain, and Gen4 wall regressed in one cycle. That closed the plane branch and exposed a separate generic-reader cost in single4/pair4, selecting Build97. See [Build96](Build96-Gen4-Retained-Bottleneck-Profiling).
+
+## Build95 — exact luminance plane, rejected
+
+Build95 prepared one exact immutable luminance plane for continuation4 only, with a 128 MiB public-dimension cap and historical-reader fallback. Exactness/race and local benchmarks passed, but retained AB/BA results were neutral on B/mild and order-sensitive on B/angle, while the retained plane required 127,475,200 extra bytes. The candidate was rejected without nine-photo promotion tests. See [Build95](Build95-Exact-Gen4-Luminance-Plane).
+
+## Build94 — qualified Build93 profile, completed 2026-10-16
+
+Build94 kept the qualified runtime unchanged and separated low-overhead stage timing from CPU profiles. B/mild measured 80,152 ms deep total / 57,175 geometry / 17,463 Gen4 / 10,251 decode; B/angle measured 178,627 ms deep / 176,938 geometry / 106,635 Gen4 with no decode. B/angle Gen4 consumed 66.48% sampled CPU and its continuation reader 32.95%, selecting Build95. Source/profile gates and frozen semantics passed. See [Build94](Build94-Qualified-Build93-Pipeline-Profiling).
+
+## Build93 — production-entry-point integration closed, 2026-10-16
+
+After promotion, the normal command and explicit Build93 alias were consolidated onto the retained qualified implementation. A separate Go 1.26.0 source gate and normal-command nine-photo matrix passed exact semantics. Metadata recorded `entrypoint=v4-extract-phone` and `gate_purpose=production-entrypoint-integration`; the result closes integration risk without adding another promotion-performance sample.
+
 ## Build93 — qualified exact protected-residue reuse
 
 Build92 identified repeated protected projective sampling as the dominant B/mild decode cost. Build93 samples residues once per already-qualified physical candidate and reuses them across Robust/Balanced/Capacity derivations without changing geometry, Build90 qualification, candidate/profile order, ECC/Hamming, whitening/HMAC or wire format. Qualified Go 1.26.0 exactness/race and benchmark gates passed (4.341x single, 2.215x batch8). Two independent retained 9/9 matrices then passed exact semantics. B/mild run1/run2 deep totals were 97,913 / 75,704 ms and decode 12,878 / 9,879 ms, with 696 sampling passes / 2,086 derivations in both runs. Build93 is promoted as current; Build90 becomes previous.
@@ -32,7 +54,6 @@ Build88 passed exactness but regressed the reader by ~8–11%, so the project re
 
 Build87 completed with profiling PASS on the qualified Go 1.26.0 host. Build84 reader means were about 1394.8 / 1374.8 / 1402.6 ns/block and compiler evidence retained eight `IsSliceInBounds` checks around the four RGB slices. Build88 tests one exact-portable rewrite only: an explicit `index+2` bounds proof followed by direct R/G/B loads. Build84 remained qualified at that checkpoint; Build88 was benchmark-first and later closed benchmark-negative without a physical gate. See [Build88 Exact Direct RGB / Dominating BCE](Build88-Exact-Direct-RGB-Dominating-BCE).
 
-# Development History
 
 ## Build87 — qualified RGB/luminance/bilinear profiling
 
@@ -141,7 +162,6 @@ Build58 closes B/mild as `second-pair-sibling-qualified-gain`: 275 frozen siblin
 
 Build57 closes B/mild as `second-pair-continuation-qualified-gain`: 154 target continuation states, 147 qualified, 0 HMAC, best qualified oracle error 26.968 px. Build58 reproduces that blind bank and evaluates all 16 independent +/-1 px siblings from every retained continuation state against the same parent before qualification/HMAC. At this research checkpoint, Build44 was the qualified production baseline. See [Build58 Second-Pair Sibling Stencil](Build58-Second-Pair-Sibling-Stencil).
 
-# Development History
 
 ## Build57 — continuation after the second pair escape
 

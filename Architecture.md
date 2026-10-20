@@ -2,6 +2,8 @@
 
 Build93 is the current qualified smartphone runtime. It changes only post-qualification protected-data decoding for an already-qualified homography: one exact protected-grid sample is retained locally as residue sums/counts and reused to derive Robust/Balanced/Capacity margins in historical order. Geometry, Build90 ordered-parallel qualification, candidate order, list-frame order and first-logical-HMAC behavior remain unchanged. Two independent retained 9/9 physical semantic gates qualified this boundary.
 
+The later normal-entry-point consolidation passed a separate 9/9 integration check on 2026-10-16. Research through Build97 leaves this production boundary unchanged: Build94/96 profile the runtime, while Build95's continuation luminance plane and Build97's single4/pair4 exact reader reuse were not promoted. Candidate-local counters remain separate from historical continuation telemetry; key, payload, ECC and HMAC never guide geometry or scheduling. See [Build94](Build94-Qualified-Build93-Pipeline-Profiling) and [Build97](Build97-Gen4-Probe-Fetch-Extension).
+
 ## Build92 measurement boundary
 
 Build92 is closed observability-only PASS and changed no production/runtime algorithm. Its retained timing and CPU profiles selected Build93; profiler output never participated in geometry, qualification, protected-data decode or authentication decisions.
