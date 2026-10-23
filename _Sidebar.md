@@ -1,5 +1,6 @@
-**Current research: observability only**
+**Latest completed experiment: not promoted**
 
+- [[Build100 Ordered Parallel Pair Scoring|Build100-Ordered-Parallel-Pair-Scoring]]
 - [[Build99 Qualified Build98 Pipeline Profiling|Build99-Qualified-Build98-Pipeline-Profiling]]
 
 **Current qualified baseline**

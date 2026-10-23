@@ -20,4 +20,4 @@ PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build99-qualified-pipeline-profile
 
 Private artifacts are retained under `v4-phone private/build99-profile/`, including a symbolizable test binary, source/corpus hashes, metadata, stage timings and focused CPU reports. Existing output is refused and failed stages are preserved. Only non-sensitive summaries will enter source documentation.
 
-The profile selects only the next scheduling hypothesis; Build100 is not implemented. Build95 and Build97 remain closed. This two-case profile is not a nine-photo promotion gate. See source `docs/V4_BUILD99_QUALIFIED_BUILD98_PIPELINE_PROFILE.md`, [Build98](Build98-Exact-Generation3-Fetch-Extension) and [Roadmap](Roadmap).
+At the Build99 checkpoint the profile selected only the next scheduling hypothesis. [Build100](Build100-Ordered-Parallel-Pair-Scoring) later implemented and evaluated it, then closed without promotion. Build95 and Build97 remain closed. This two-case profile is not a nine-photo promotion gate. See source `docs/V4_BUILD99_QUALIFIED_BUILD98_PIPELINE_PROFILE.md`, [Build98](Build98-Exact-Generation3-Fetch-Extension) and [Roadmap](Roadmap).

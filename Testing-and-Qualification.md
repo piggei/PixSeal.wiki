@@ -1,5 +1,9 @@
 # Testing and Qualification
 
+## Build100 experimental decision
+
+[Build100](Build100-Ordered-Parallel-Pair-Scoring) passed source/race/CLI/vet, public whole-freeze benchmark and two independent complete retained AB/BA semantic sessions (16 runs). Its positive deep means do not satisfy the separately predeclared unchanged-stage guard: B/angle Gen4 mean is slower in both sessions. It is closed / not promoted. No Build100 nine-photo physical or normal-entry integration PASS is claimed; the current qualified nine-photo evidence remains Build98.
+
 ## Current evidence — Build98 closed
 
 [Build98](Build98-Exact-Generation3-Fetch-Extension) is the current qualified smartphone baseline; Build93 is previous. Source/exactness/race, same-session complete-Generation3 benchmark, retained AB/BA and two independent complete nine-photo promotion matrices all passed. The later normal-command integration also passed 9/9; archived checksums and exact semantic equivalence with both promotion runs were verified on 2026-10-23. The source checkout freezes its non-sensitive rows in `docs/qualified-baselines/build98-production-integration.tsv`.

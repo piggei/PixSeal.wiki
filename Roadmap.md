@@ -4,16 +4,16 @@
 
 [Build98](Build98-Exact-Generation3-Fetch-Extension) is qualified; Build93 is previous. Promotion and the separate normal-command 9/9 integration are closed. Final documentation closure verified the existing integration evidence on 2026-10-23; it did not repeat promotion or change the algorithm.
 
-## Current research: Build99 observability only
+## Latest experiment: Build100 closed without promotion
 
-[Build99](Build99-Qualified-Build98-Pipeline-Profiling) completed source and retained timing/CPU-profile gates with exact telemetry. It measures unchanged Build98; no new algorithm is promoted.
+[Build100](Build100-Ordered-Parallel-Pair-Scoring) passed exactness/race, a -48.43% public whole-freeze benchmark and all 16 retained semantic runs across two independent AB/BA sessions. Both overall case means improved, but the predeclared unchanged-stage guard failed on B/angle Gen4 (+3.82% / +1.28%). No physical campaign or promotion followed; Build98 stays qualified.
 
 ## Next research step
 
-- Implement a separate Build100 candidate limited to ordered-parallel scoring of the six fixed public side pairs in freeze. The measured serial function costs 12.29 / 10.27 CPU-s; no speedup is assumed.
-- Preserve the geometry freeze, deterministic bank/order, historical counters and additive Build98 Gen3 counters before accepting evidence.
-- Preserve per-pair score arithmetic, original-index commit and stable tie order, then prove whole-bank/recovery equivalence. Build95 and Build97 remain rejected.
-- For a later runtime candidate require exactness, targeted race, repeated same-session benchmark, retained comparison and two independent full Go 1.26.0 9/9 physical gates before promotion.
+- Compare baseline/candidate Gen4 CPU/worker timing, heap/GC and scheduling effects in a contemporaneous observability study before revising runtime code; wall timing alone does not establish the cause.
+- Preserve Build100's positive whole-pipeline evidence and adverse stage values; do not silently change its predeclared acceptance guard.
+- Retain Build98 as the qualified starting point and preserve public-only search, ordered bank/commit and exact protected-data semantics.
+- Any later runtime candidate still needs exactness, race, repeated benchmark, retained comparison, two independent physical gates and separate normal-command integration.
 
 ## Previous baselines
 

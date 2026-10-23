@@ -1,5 +1,9 @@
 # Development History
 
+## Build100 — pair scoring, closed without promotion
+
+The public whole-freeze benchmark improved 48.43%; source/race and both complete retained AB/BA sessions passed exact semantics in 16 runs. Deep means improved on both cases, but the independent unchanged-stage guard failed: B/angle Gen4 remained slower by +3.82% / +1.28% on the two session means. Build100 is not promoted and no physical gate ran. Build98 remains qualified. See [Build100](Build100-Ordered-Parallel-Pair-Scoring).
+
 ## Build99 — observability only over qualified Build98
 
 After Build98 documentation closure, Build99 adds separate low-overhead timing and CPU-profile harnesses around unchanged Build98. Exact inherited telemetry and the additive Generation3 counters are gated on every private pass. The qualified-host source and all timing/CPU passes completed PASS on 2026-10-23. Deep totals are 83,618 / 187,601 ms. Review selected bounded ordered-parallel six-pair proposal scoring as the next candidate; no runtime implementation or promotion is included. See [Build99](Build99-Qualified-Build98-Pipeline-Profiling).

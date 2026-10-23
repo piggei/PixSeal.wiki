@@ -1,5 +1,17 @@
 # Command-Line Reference
 
+## Build100 closed experimental commands
+
+`v4-extract-phone-build100` pins the unqualified, non-promoted pair-scoring experiment. Normal production remains Build98. The following reproduce source/benchmark/retained evidence, not a new qualification:
+
+```sh
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build100-pair-scoring-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build100-pair-scoring-benchmark
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build100-pair-scoring-paired-profile
+```
+
+Existing output is preserved; choose a fresh `V4_BUILD100_BENCH_DIR` or `V4_PHONE_BUILD100_PROFILE_DIR` for another run. The physical target is prepared but deferred: no Build100 physical campaign was run. See [Build100](Build100-Ordered-Parallel-Pair-Scoring).
+
 ## Build99 observability commands
 
 ```sh

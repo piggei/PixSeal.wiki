@@ -24,9 +24,9 @@ Format v4 is an experimental branch designed for stronger blind physical geometr
 
 The current qualified Build98 path authenticates A/front, A/mild, A/angle, B/front and B/mild under Go 1.26.0; all three unmarked controls and B/angle reject. B/mild recovery was first qualified in Build64 and is preserved by Build98. B/angle remains an open blind-registration case. Build98 passed two independent complete nine-photo qualification matrices and a later separate 9/9 normal-command integration check.
 
-## Did the latest research replace Build93?
+## Did Build100 replace qualified Build98?
 
-Yes. [Build98](Build98-Exact-Generation3-Fetch-Extension) is the current qualified baseline, with Build93 previous. Build98 improved the complete Generation3 public benchmark by 9.40%, preserved retained AB/BA semantics and completed two independent 9/9 promotion matrices plus a separate normal-command integration PASS. Build95 and Build97 remain rejected. Build99 profiles unchanged Build98; it is observability-only and does not replace the qualified algorithm.
+No. [Build100](Build100-Ordered-Parallel-Pair-Scoring) passed exactness/race and showed positive whole-freeze and retained overall timing gains, but its predeclared independent unchanged-stage guard was not met. It is not promoted and no Build100 physical campaign ran. Normal `v4-extract-phone` remains qualified Build98; Build93 is previous.
 
 ## Why not simply increase embedding strength again?
 
