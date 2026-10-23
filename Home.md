@@ -1,15 +1,3 @@
-# PixSeal Wiki
-
-**Latest documented research snapshot:** `v0.3.0-build97`, exact Gen4 probe-fetch experiment, closed without promotion.
-
-**Current qualified smartphone baseline:** **Build93**; normal `v4-extract-phone` uses Build93.
-
-**Documentation checked against the local source evidence:** 2026-10-20.
-
-Build94 and Build96 completed profiling without changing the qualified runtime. Build95 and Build97 preserved exact semantics but were not promoted because their retained performance gains were insufficient or not repeatable. Build97 passed source/exactness/race, a five-sample public benchmark (-6.66% complete Generation4), and two independent corrected retained AB/BA semantic gates; the retained speedup was not stable enough to justify physical promotion tests. See [Build97](Build97-Gen4-Probe-Fetch-Extension) and [Testing and Qualification](Testing-and-Qualification).
-
-Build77-79 localized the deep continuation4 hot path to FoldScore/projective block reads. Build80 regressed and was rejected; Build81 and Build82 preserved semantics but failed the repeatable-speedup requirement. Build83 then measured the authoritative reader and found `samplePlaneLuminance` at 72.33% cumulative CPU. Build84 changed only RGB address/bounds-check shape, improved the public reader microbenchmark by 5.81–7.37%, then passed two independent physical 9/9 gates with exact workload and a 747,902 ms full-matrix mean versus 758,102 ms for Build76. Build84 was promoted at that checkpoint; Build90 later superseded it, and Build93 now supersedes Build90 as the current qualified reference. Build85 then re-profiled the promoted Build84 reader. Build86 tested the resulting DCT-hoist hypothesis but regressed the qualified-host benchmark and was closed without a physical gate. Build87 completed the remaining RGB/luminance/bilinear profile and exposed eight slice-bounds checks around the four RGB pixel slices. Build88 was benchmark-negative and closed; Build89 profiled the complete qualified Build84 pipeline and selected Build90 ordered-parallel qualification. Build91 later confirmed Build90 contemporaneously; Build93 has since superseded Build90, while Build84 is an earlier qualified baseline.
-
 # PixSeal
 
 ![PixSeal — Hide messages. Keep the picture.](images/pixseal-banner.png)
@@ -30,20 +18,22 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 ## Current project status
 
-- **Latest documented research snapshot:** `v0.3.0-build97` — exact Gen4 probe-fetch experiment, not promoted
+- **Latest documented research snapshot:** `v0.3.0-build99` — observability-only profile of unchanged qualified Build98
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
 - **Scanner path:** blind physical scanner recovery is qualified
-- **Smartphone path:** **Build93 is qualified on Go 1.26.0.** It preserves Build90 geometry/ordered qualification and reuses one exact protected-grid residue sample per physical decode candidate across Robust/Balanced/Capacity derivations. Public exactness/race/benchmark and two independent retained 9/9 physical gates support the promotion.
-- **Current qualified smartphone baseline:** **Build93**. B/mild two-run mean deep recovery is 86,808.5 ms (-26.50% versus Build90 paired 118,104 ms) and protected decode is 11,378.5 ms (-65.99% versus Build92 Build90 33,460 ms), with exact semantics and `696` sampling passes / `2,086` derivations in both runs. Build90 is the previous qualified baseline. See [[Build93 Exact Protected Residue Reuse|Build93-Exact-Protected-Residue-Reuse]], [[Build90 Ordered Parallel Qualification|Build90-Ordered-Parallel-Qualification]], [[Build91 Paired Build84/Build90 Physical AB|Build91-Paired-Build84-Build90-Physical-AB]], and [[Build92 Qualified Build90 Pipeline Profiling|Build92-Qualified-Build90-Pipeline-Profiling]].
+- **Smartphone path:** Build98 is qualified on Go 1.26.0; two independent promotion matrices and the separate normal-command integration each passed 9/9.
+- **Current qualified smartphone baseline:** [Build98](Build98-Exact-Generation3-Fetch-Extension); Build93 is previous. The Generation3 benchmark improved 9.40% with unchanged allocations; retained AB/BA preserved exact semantics and improved the changed phase in all four pairs.
 - **Build74 closed profiling checkpoint:** the retained Go 1.26.0 gate is 9/9 semantic-equivalence PASS. Deep-case freeze totals are 54.9–62.1 s; basin generation alone consumes 42.9–47.7 s (~77–79%) across exactly 16 tasks (4 production, 4 depth, 8 all-pairs), while pair scoring is the main remaining serial freeze cost. See [[Build74 Build47 Freeze Profiling|Build74-Build47-Freeze-Profiling]].
-- **Latest qualification decision:** Build93 passed public exactness/race/benchmark gates and two independent retained 9/9 physical semantic gates, then superseded Build90. See [[Build93 Exact Protected Residue Reuse|Build93-Exact-Protected-Residue-Reuse]].
+- **Latest qualification decision:** Build98 promotion and normal-command integration are complete. The archived integration evidence was verified and documented on 2026-10-23.
 
 ## Latest test and research results
 
 | Checkpoint | Result | Consequence |
 |---|---|---|
+| [Build99 pipeline profile](Build99-Qualified-Build98-Pipeline-Profiling) | Source and retained timing/CPU profiles PASS; exact telemetry | Select bounded six-pair scoring hypothesis; Build98 stays qualified |
+| [Build98 production integration](Build98-Exact-Generation3-Fetch-Extension) | 9/9 normal-command semantic PASS; archive verified 2026-10-23 | Current qualified entry point; integration closed |
 | [Build93 production integration](Build93-Exact-Protected-Residue-Reuse) | 9/9 semantic PASS through normal command, 2026-10-16 | Qualified entry-point integration closed |
 | [Build94 pipeline profile](Build94-Qualified-Build93-Pipeline-Profiling) | Source/profile PASS; B/angle Gen4 106,635 ms | Selected Build95; also exposed Generation3 reader cost |
 | [Build95 luminance plane](Build95-Exact-Gen4-Luminance-Plane) | Exact/race PASS; retained gain insufficient or order-sensitive | Rejected, no nine-photo promotion gate |
@@ -103,4 +93,4 @@ Build80 demonstrated that a block-local cache was counterproductive. Build81 clo
 
 ### Build93 qualified promotion
 
-Build93 exact protected-residue reuse passed qualified Go 1.26.0 source/exactness/race, public benchmark (**4.341x** single candidate, **2.215x** batch8), and two independent retained 9/9 physical semantic gates. B/mild preserved the exact historical workload with `696` protected sampling passes and `2,086` profile derivations; the two-run mean protected decode is **11,378.5 ms** versus Build90/Build92 33,460 ms (**2.941x, -65.99%**) and deep recovery is **86,808.5 ms** versus the Build90 paired reference 118,104 ms (**-26.50%**). Build93 is now the current qualified smartphone baseline; Build90 is previous. Normal `v4-extract-phone` uses Build93.
+Build93 exact protected-residue reuse passed qualified Go 1.26.0 source/exactness/race, public benchmark (**4.341x** single candidate, **2.215x** batch8), and two independent retained 9/9 physical semantic gates. B/mild preserved the exact historical workload with `696` protected sampling passes and `2,086` profile derivations; the two-run mean protected decode is **11,378.5 ms** versus Build90/Build92 33,460 ms (**2.941x, -65.99%**) and deep recovery is **86,808.5 ms** versus the Build90 paired reference 118,104 ms (**-26.50%**). Build93 became qualified at that checkpoint. It is now previous to Build98; normal `v4-extract-phone` uses Build98.

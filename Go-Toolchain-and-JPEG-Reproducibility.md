@@ -1,8 +1,10 @@
+> **Current status (2026-10-23): Build98 is the qualified smartphone baseline; Build93 is previous. Normal `v4-extract-phone` uses Build98 and its separate production integration passed 9/9.** Build98 changes only Generation3 scoring by reusing the qualified Build84 exact reader; Build90 qualification and Build93 protected-residue reuse remain intact. See [Build98](Build98-Exact-Generation3-Fetch-Extension). Earlier build-specific sections below describe historical checkpoints.
+
 # Go Toolchain and JPEG Reproducibility
 
 ## Current qualified boundary and latest documented tests
 
-Build93 remains the current qualified smartphone baseline on **Go 1.26.0**. Its two independent nine-photo promotion matrices and the separate 2026-10-16 production-entry-point integration matrix all passed exact semantics. The completed Build94–97 source, benchmark and retained-profile evidence also uses the qualified Go 1.26.0/i3-13100T host.
+Build93 was qualified on **Go 1.26.0**. Its two independent nine-photo promotion matrices and the separate 2026-10-16 production-entry-point integration matrix all passed exact semantics. The completed Build94–97 source, benchmark and retained-profile evidence also uses the qualified Go 1.26.0/i3-13100T host.
 
 Build94/96 changed observability only; Build95/97 were not promoted. These checkpoints do not change the deterministic JPEG decoder or the qualified compiler boundary established by Build44. Use `PIXSEAL_GO_TOOLCHAIN=go1.26.0` with the documented Makefile gates. See [Testing and Qualification](Testing-and-Qualification) and [Build97](Build97-Gen4-Probe-Fetch-Extension).
 

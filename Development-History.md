@@ -1,5 +1,13 @@
 # Development History
 
+## Build99 — observability only over qualified Build98
+
+After Build98 documentation closure, Build99 adds separate low-overhead timing and CPU-profile harnesses around unchanged Build98. Exact inherited telemetry and the additive Generation3 counters are gated on every private pass. The qualified-host source and all timing/CPU passes completed PASS on 2026-10-23. Deep totals are 83,618 / 187,601 ms. Review selected bounded ordered-parallel six-pair proposal scoring as the next candidate; no runtime implementation or promotion is included. See [Build99](Build99-Qualified-Build98-Pipeline-Profiling).
+
+## Build98 — qualified Generation3 fetch; integration closed
+
+Build98 reuses the qualified Build84 exact reader throughout Generation3 with zero image-sized memory. The qualified-host complete-Generation3 benchmark improved 9.40%; retained Build93/Build98 AB/BA preserved exact semantics and improved that phase in all four pairs. Two independent nine-photo promotion matrices passed 9/9. Build98 supersedes Build93; normal `v4-extract-phone` uses the retained Build98 implementation and its separate integration also passed 9/9. Archived integration checksums and semantic rows were verified for documentation closure on 2026-10-23. See [Build98](Build98-Exact-Generation3-Fetch-Extension).
+
 ## Build97 — exact Gen4 probe fetch, closed without promotion
 
 The qualified public complete-Gen4 benchmark improved 6.66%. The first retained attempt correctly failed on contaminated continuation telemetry; new probe work was separated into `ProbeFetch*` without relaxing the historical counter gate. Two corrected independent AB/BA runs then passed exact semantics, but the performance criterion failed: independent run2 B/mild Gen4 regressed 0.76%, while B/angle Gen4 across four pairs regressed 0.98% by mean paired percentage / 1.27% by pooled means. Build97 was not promoted and did not proceed to a nine-photo promotion gate. See [Build97](Build97-Gen4-Probe-Fetch-Extension).

@@ -4,7 +4,7 @@ PixSeal is a command-line robust-steganography tool written in Go. The stable us
 
 ## Build from source
 
-The current qualified smartphone baseline is **Build93**, on **Go 1.26.0**. Research is documented here through the closed, non-promoted Build97 experiment; normal `v4-extract-phone` continues to use Build93. Use the repository Makefile:
+The current qualified smartphone baseline is **Build98**, on **Go 1.26.0**; Build93 is previous. Normal `v4-extract-phone` and its pinned Build98 alias use the same qualified implementation. The normal-command nine-photo integration passed 9/9. Use the repository Makefile:
 
 ```sh
 make

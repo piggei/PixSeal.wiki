@@ -68,10 +68,7 @@ Held-out evidence may qualify or rank frozen candidates. It may not generate new
 
 ## Current physical status
 
-The scanner channel is qualified. The smartphone channel has reached its first staged milestone: all three unmarked controls reject and at least one A and one B capture authenticate completely blind.
-
-Build44 does **not** claim complete 6/6 marked-smartphone robustness. A/front, A/mild, A/angle and B/front authenticate with qualified Go 1.26.0; B/mild/B-angle remain open. See [Smartphone Recovery](Smartphone-Recovery).
-
+The scanner channel is qualified. The current qualified smartphone baseline is [Build98](Build98-Exact-Generation3-Fetch-Extension), with Build93 previous. A/front, A/mild, A/angle, B/front and B/mild authenticate; all three controls and B/angle reject. Two independent complete nine-photo promotion matrices and a separate normal-command integration passed 9/9 expected outcomes under Go 1.26.0. B/angle remains an open blind-registration case. See [Smartphone Recovery](Smartphone-Recovery).
 
 ## Build44 deterministic ingest
 

@@ -1,8 +1,16 @@
+**Current research: observability only**
+
+- [[Build99 Qualified Build98 Pipeline Profiling|Build99-Qualified-Build98-Pipeline-Profiling]]
+
 **Current qualified baseline**
+
+- [[Build98 Exact Generation3 Fetch Extension|Build98-Exact-Generation3-Fetch-Extension]]
+
+**Previous qualified baseline**
 
 - [[Build93 Exact Protected Residue Reuse|Build93-Exact-Protected-Residue-Reuse]]
 
-**Previous qualified baseline**
+**Earlier qualified references**
 
 - [[Build90 Ordered Parallel Qualification|Build90-Ordered-Parallel-Qualification]]
 - Previous: [[Build84 Exact RGB Fetch / BCE|Build84-Exact-RGB-Fetch-Bounds-Check-Reduction]]

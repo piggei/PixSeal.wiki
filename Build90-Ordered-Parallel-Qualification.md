@@ -1,6 +1,6 @@
 # Build90 — Ordered Parallel Qualification
 
-Build90 is the **current qualified smartphone baseline**. It is selected directly from the completed Build89 full-pipeline profile.
+Build90 is an **earlier qualified smartphone baseline**, superseded by Build93 and then [Build98](Build98-Exact-Generation3-Fetch-Extension). It is selected directly from the completed Build89 full-pipeline profile.
 
 ## Why Build90
 

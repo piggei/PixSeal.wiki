@@ -1,8 +1,27 @@
 # Command-Line Reference
 
+## Build99 observability commands
+
+```sh
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build99-qualified-pipeline-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build99-qualified-pipeline-profile
+```
+
+These measure unchanged qualified Build98; they do not select a new runtime. Use `V4_PHONE_BUILD99_PROFILE_DIR` for an additional retained run; existing output is refused.
+
+## Build98 qualified commands
+
+```sh
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build98-gen3-fetch-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build98-phone-physical-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build98-phone-production-integration-test
+```
+
+The pinned-alias physical target preserves the historical qualification path; the normal-command integration writes a separate artifact. Both are already qualified, and future runs are requalification. See [Build98](Build98-Exact-Generation3-Fetch-Extension).
+
 ## Completed Build94–97 research gates
 
-Normal `v4-extract-phone` uses qualified Build93. Build94/96 are observability-only; Build95/97 are closed, non-promoted experiments. These commands reproduce their evidence rather than select a new production baseline:
+Normal `v4-extract-phone` uses qualified Build98; `v4-extract-phone-build98` pins the same implementation and `v4-extract-phone-build93` pins the previous baseline. Build94/96 are observability-only; Build95/97 are closed, non-promoted experiments. These commands reproduce their evidence rather than select a new production baseline:
 
 ```sh
 PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build94-qualified-pipeline-test
@@ -19,9 +38,9 @@ PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build97-gen4-probe-fetch-paired-profile
 
 Outputs publish under the corresponding private `build94-profile/`, `build95-benchmark/`, `build95-paired-profile/`, `build96-profile/`, `build97-benchmark/` and `build97-paired-profile/` directories within `v4-phone private/`. Preserve independent runs in separate external archives; keep internal harness directory names unchanged. See the dedicated [Build94](Build94-Qualified-Build93-Pipeline-Profiling), [Build95](Build95-Exact-Gen4-Luminance-Plane), [Build96](Build96-Gen4-Retained-Bottleneck-Profiling) and [Build97](Build97-Gen4-Probe-Fetch-Extension) pages for final decisions. Neither Build95 nor Build97 advanced to complete nine-photo promotion tests.
 
-## Build93 qualified commands
+## Build93 previous-qualified commands
 
-Normal `v4-extract-phone` now executes the qualified Build93 runtime. `v4-extract-phone-build93` is retained as an explicit Build93-pinned alias for regression/requalification.
+Normal `v4-extract-phone` now executes qualified Build98. `v4-extract-phone-build93` is retained as an explicit Build93-pinned alias for regression/requalification.
 
 ```bash
 make clean
@@ -32,7 +51,7 @@ make v4-build93-phone-physical-test
 
 `v4-build93-phone-physical-test` is a compatibility alias for `v4-build93-phone-production-integration-test` in the current source.
 
-The public benchmark evidence is written under `v4-phone private/build93-benchmark/`. The original promotion matrices were retained separately; the current physical target exercises normal `v4-extract-phone` and writes `v4-phone private/build93-production-integration/`. That integration gate completed 9/9 on 2026-10-16 and records `gate_purpose=production-entrypoint-integration`. Build93 has already passed its two independent promotion matrices and remains the current qualified smartphone baseline.
+The public benchmark evidence is written under `v4-phone private/build93-benchmark/`. The original promotion matrices were retained separately; the historical Build93 integration target exercises normal `v4-extract-phone` and writes `v4-phone private/build93-production-integration/`. That integration gate completed 9/9 on 2026-10-16 and records `gate_purpose=production-entrypoint-integration`. Build93 passed its two independent promotion matrices and is now the previous qualified smartphone baseline.
 
 ## Build92 profiling targets
 
@@ -126,7 +145,7 @@ make v4-build73-phone-gen3-parallel-test
 make v4-build73-phone-physical-test
 ```
 
-Build73 is a historical qualified scheduling milestone; Build76 is the historical generation-two baseline, Build84 is an earlier qualified RGB-fetch baseline, Build90 is the previous qualified smartphone baseline, and Build93 is current. Build73 preserves Build71 semantics while moving one public-only scheduling barrier earlier. Deep-fallback diagnostics add `build73-gen3-parallel:` telemetry for prefix2/gen3/gen4 worker counts, task counts, phase wall/worker times and gen3 min/median/max work. The physical gate writes `v4-phone private/build73-diagnostics/build73-phone-gen3-parallel.tsv` and `.md`. Two independent retained Go 1.26.0 runs passed exact equivalence and reproduced the performance gain.
+Build73 is a historical qualified scheduling milestone; Build76 is the historical generation-two baseline, Build84 is an earlier qualified RGB-fetch baseline, Build90 is the previous qualified smartphone baseline, and Build93; Build98 is current. Build73 preserves Build71 semantics while moving one public-only scheduling barrier earlier. Deep-fallback diagnostics add `build73-gen3-parallel:` telemetry for prefix2/gen3/gen4 worker counts, task counts, phase wall/worker times and gen3 min/median/max work. The physical gate writes `v4-phone private/build73-diagnostics/build73-phone-gen3-parallel.tsv` and `.md`. Two independent retained Go 1.26.0 runs passed exact equivalence and reproduced the performance gain.
 
 ## Build72 prefix profiling gates
 
@@ -562,7 +581,7 @@ make v4-build80-phone-luminance-cache-test
 make v4-build80-phone-physical-test
 ```
 
-Diagnostics: `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`. Build80 preserved semantics but regressed physical performance and is closed as rejected; Build76 remained qualified then, followed by Build84, Build90 and current qualified Build93.
+Diagnostics: `v4-phone private/build80-diagnostics/build80-phone-luminance-cache.tsv` and `.md`. Build80 preserved semantics but regressed physical performance and is closed as rejected; Build76 remained qualified then, followed by Build84, Build90 and Build93, followed by current qualified Build98.
 
 ## Build81 exact luminance-LUT experiment
 
@@ -594,4 +613,4 @@ Diagnostics: `v4-phone private/build82-diagnostics/build82-phone-inline-sampler.
 
 ### Build93 qualified phone path
 
-Build93 exact protected-residue reuse is the current qualified smartphone baseline. Normal `v4-extract-phone` uses Build93. `v4-extract-phone-build93` accepts the same options and pins the Build93 path for regression/requalification. The retained physical gate remains `make v4-build93-phone-physical-test`.
+Build93 exact protected-residue reuse is the previous qualified smartphone baseline. Normal `v4-extract-phone` uses Build98. `v4-extract-phone-build93` accepts the same options and pins the Build93 path for regression/requalification. For current normal-command integration use `make v4-build98-phone-production-integration-test`; the old Build93 physical target exercises the normal command and is not a Build93-pinned requalification.

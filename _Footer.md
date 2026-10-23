@@ -1,3 +1,1 @@
-PixSeal · research documented through `v0.3.0-build97` (not promoted) · qualified smartphone baseline `v0.3.0-build93` · Build90 previous qualified baseline · stable release baseline `v0.2.0` · source-available for noncommercial use under PolyForm Noncommercial 1.0.0.
-
-Qualified baseline: [Build93](Build93-Exact-Protected-Residue-Reuse) · Previous baseline: [Build90](Build90-Ordered-Parallel-Qualification) · Latest completed experiment: [Build97](Build97-Gen4-Probe-Fetch-Extension) · Current baseline profile: [Build94](Build94-Qualified-Build93-Pipeline-Profiling) · [Testing and Qualification](Testing-and-Qualification)
+PixSeal · documented through `v0.3.0-build99` (observability only) · qualified smartphone baseline Build98 · previous Build93 · production integration closed · stable release `v0.2.0` · source-available for noncommercial use

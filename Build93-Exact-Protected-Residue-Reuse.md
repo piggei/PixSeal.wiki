@@ -1,6 +1,6 @@
 # Build93 — Exact Protected Residue Reuse
 
-Build93 is the **current qualified smartphone baseline**. It was selected from the completed Build92 profile and promoted after qualified Go 1.26.0 source/exactness/race gates, a strongly positive public benchmark, and two independent retained 9/9 physical semantic PASS runs. Build90 is now the previous qualified baseline.
+Build93 is the **previous qualified smartphone baseline**, superseded by [Build98](Build98-Exact-Generation3-Fetch-Extension). It was selected from the completed Build92 profile and promoted after qualified Go 1.26.0 source/exactness/race gates, a strongly positive public benchmark, and two independent retained 9/9 physical semantic PASS runs. Build90 is now the previous qualified baseline.
 
 ## Why Build93
 
