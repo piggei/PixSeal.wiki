@@ -1,5 +1,14 @@
 # Command-Line Reference
 
+## Build104 public candidate commands
+
+```sh
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build104-fixed-block-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build104-fixed-block-benchmark
+```
+
+The candidate is test-only, with no CLI extraction alias. Both benchmark sessions are complete; the performance/allocation criterion failed. These commands reproduce public decision evidence and do not qualify a runtime. Existing outputs are refused; `V4_BUILD104_BENCH_DIR` selects a new destination. See [Build104](Build104-Fixed-Block-Reader).
+
 ## Build103 fresh-process diagnostic commands
 
 ```sh

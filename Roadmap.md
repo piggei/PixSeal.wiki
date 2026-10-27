@@ -21,9 +21,13 @@
 
 [Build103](Build103-Preemption-Attribution-Control) completed the fresh-process default/diagnostic control: all 20 exact replays, four separate profiles and source/corpus/snapshot checks passed. Pool changes are -4.46% / -2.61% on mild/angle; the predeclared material-effect rule is MIXED/UNSUPPORTED. All pairs are retained and the infrastructure-interrupted preparation is excluded entirely. No production flag recommendation, historical guard revision or promotion follows.
 
+## Build104 fixed8 reader — closed exact / not promoted
+
+[Build104](Build104-Fixed-Block-Reader) passes source/exactness/race and all100 public balanced benchmark slots. A new public fixture proves the changed continuation reader executes and produces six ordered candidates. Reader means improve 3.68–8.87%, while complete Generation4 changes -2.08% / -1.93% and Pool8 -2.45% / -4.08%. The predeclared both-stage/both-session/every-pair/allocation gate fails; every sample, pair and control remains visible. Separate measured-binary assembly confirms four inner DCT bounds sites removed, without proving a unique timing cause. No retained/physical campaign or promotion follows. Qualified Build98, previous Build93 and historical Build100 non-promotion remain unchanged.
+
 ## Next bounded proposal
 
-- Select a new bounded kernel hypothesis from the retained reader profiles, with exact public tests/benchmarks first. The sampled asyncPreempt fraction alone does not justify changing runtime defaults.
+- Test the historical generic projective reader's own fixed8/table contract as a separate public candidate, preserving its sampling expressions. Build104's local reader gain does not override its failed stage gate or reopen Build95/97. No Build105 implementation is claimed.
 - Include contemporaneous identical-work controls in future candidate protocols; do not treat whole-session ranges as paired confidence bounds.
 - Preserve Build100's positive whole-pipeline evidence and adverse stage values; do not silently change its predeclared acceptance guard.
 - Retain Build98 as the qualified starting point and preserve public-only search, ordered bank/commit and exact protected-data semantics.

@@ -1,5 +1,9 @@
 # Development History
 
+## Build104 fixed8 reader — closed exact / not promoted
+
+[Build104](Build104-Fixed-Block-Reader) passes source/exactness/race and all100 public balanced benchmark slots. A new public fixture proves the changed continuation reader executes and produces six ordered candidates. Reader means improve 3.68–8.87%, while complete Generation4 changes -2.08% / -1.93% and Pool8 -2.45% / -4.08%. The predeclared both-stage/both-session/every-pair/allocation gate fails; every sample, pair and control remains visible. Separate measured-binary assembly confirms four inner DCT bounds sites removed, without proving a unique timing cause. No retained/physical campaign or promotion follows. Qualified Build98, previous Build93 and historical Build100 non-promotion remain unchanged.
+
 ## Build103 fresh-process preemption control — observability PASS
 
 [Build103](Build103-Preemption-Attribution-Control) preserves pinned runtime sources and replays identical private lossless snapshots through twenty fresh processes in balanced default/diagnostic order. Source/exactness/race/CLI/vet, structural, frozen-core/pilot, serialization/mutation and actual two-condition subprocess tests passed. Both qualified references, all 20 ordered banks and source/corpus/snapshot checks are exact; four separate profiles are retained. Pool changes are -4.46% / -2.61% on mild/angle; all eight pairs and CPU values remain visible. The prospective >=5% both-case/every-pair material-effect criterion is **MIXED/UNSUPPORTED**. An infrastructure-interrupted preparation is preserved separately and excluded entirely. Build98 remains qualified, Build93 previous and Build100 not promoted; no production debug flag or physical/HMAC qualification follows.

@@ -72,3 +72,7 @@ No. [Build102](Build102-Frozen-Gen4-Replay) times identical code and shared froz
 ## Does Build103 justify disabling asynchronous preemption in production?
 
 No. [Build103](Build103-Preemption-Attribution-Control) is a completed diagnostic control with all 20 exact fresh-process replays, not a production configuration change. The predeclared material-effect rule is MIXED/UNSUPPORTED; all timing pairs, means and separate CPU profiles are retained. The flag also changes GC/stack behavior, and sample share alone does not quantify removable cost. Qualified Build98 remains the normal path.
+
+## Does Build104's faster reader qualify a new decoder?
+
+No. [Build104](Build104-Fixed-Block-Reader) preserves exact results and improves isolated reader means, but the prospectively fixed complete-stage/both-session/every-pair/allocation gate fails. All100 slots, 40 pairs and ten identical-code controls are retained. The candidate stays test-only; normal extraction remains qualified Build98, with Build93 previous. No private physical campaign or promotion follows.
