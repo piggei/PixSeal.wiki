@@ -1,1 +1,1 @@
-PixSeal · documented through `v0.3.0-build102` (observability PASS) · qualified smartphone baseline Build98 · previous Build93 · production integration closed · stable release `v0.2.0` · source-available for noncommercial use
+PixSeal · documented through `v0.3.0-build103` (observability PASS) · qualified smartphone baseline Build98 · previous Build93 · production integration closed · stable release `v0.2.0` · source-available for noncommercial use

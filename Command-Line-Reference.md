@@ -1,5 +1,14 @@
 # Command-Line Reference
 
+## Build103 fresh-process diagnostic commands
+
+```sh
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build103-preemption-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build103-preemption-profile
+```
+
+The source gate includes a public lossless-snapshot/mutation test and real fresh-process smoke tests in both runtime conditions. The private study uses unchanged retained inputs and a single binary; existing outputs are refused. All profiles, snapshots and logs remain private. `V4_PHONE_BUILD103_PROFILE_DIR` selects another output. The diagnostic flag is confined to study children; it is not a production setting. See [Build103](Build103-Preemption-Attribution-Control).
+
 ## Build100 closed experimental commands
 
 `v4-extract-phone-build100` pins the unqualified, non-promoted pair-scoring experiment. Normal production remains Build98. The following reproduce source/benchmark/retained evidence, not a new qualification:

@@ -68,3 +68,7 @@ No. [Build101](Build101-Runtime-Effects-Observability) completes an observabilit
 ## Does Build102's A/A variation qualify an optimization?
 
 No. [Build102](Build102-Frozen-Gen4-Replay) times identical code and shared frozen data. Its 20 exact bank replays and 3.41% / 7.14% session range/mean document measurement variation; A/B labels are not runtime variants. Those ranges are not historical confidence bounds and do not reopen Build100's decision. No HMAC/physical campaign ran, and qualified Build98 stays current.
+
+## Does Build103 justify disabling asynchronous preemption in production?
+
+No. [Build103](Build103-Preemption-Attribution-Control) is a completed diagnostic control with all 20 exact fresh-process replays, not a production configuration change. The predeclared material-effect rule is MIXED/UNSUPPORTED; all timing pairs, means and separate CPU profiles are retained. The flag also changes GC/stack behavior, and sample share alone does not quantify removable cost. Qualified Build98 remains the normal path.

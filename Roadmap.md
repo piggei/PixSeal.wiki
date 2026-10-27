@@ -17,9 +17,13 @@
 
 [Build102](Build102-Frozen-Gen4-Replay) implements the frozen Gen4 A/A replay control. Its source gates, both qualified bank references, all four matching captures and all 20 exact replays passed. Identical-code pool range/mean is 3.41% / 7.14% on mild/angle; pair differences and four CPU profiles are reported separately. No historical causal attribution or runtime candidate follows.
 
+## Completed: Build103
+
+[Build103](Build103-Preemption-Attribution-Control) completed the fresh-process default/diagnostic control: all 20 exact replays, four separate profiles and source/corpus/snapshot checks passed. Pool changes are -4.46% / -2.61% on mild/angle; the predeclared material-effect rule is MIXED/UNSUPPORTED. All pairs are retained and the infrastructure-interrupted preparation is excluded entirely. No production flag recommendation, historical guard revision or promotion follows.
+
 ## Next bounded proposal
 
-- Investigate the 5.39–7.66% sampled asyncPreempt attribution with separately launched default/research-only diagnostic replay processes. Fix runtime environment, balanced orders, hard timeouts, exact bank/raster gates and live CPU before seeing results; keep CPU sampling separate. No production debug setting or guaranteed overhead removal is proposed. Build103 is not implemented.
+- Select a new bounded kernel hypothesis from the retained reader profiles, with exact public tests/benchmarks first. The sampled asyncPreempt fraction alone does not justify changing runtime defaults.
 - Include contemporaneous identical-work controls in future candidate protocols; do not treat whole-session ranges as paired confidence bounds.
 - Preserve Build100's positive whole-pipeline evidence and adverse stage values; do not silently change its predeclared acceptance guard.
 - Retain Build98 as the qualified starting point and preserve public-only search, ordered bank/commit and exact protected-data semantics.

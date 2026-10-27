@@ -1,5 +1,9 @@
 # Testing and Qualification
 
+## Build103 fresh-process preemption control — observability PASS
+
+[Build103](Build103-Preemption-Attribution-Control) preserves pinned runtime sources and replays identical private lossless snapshots through twenty fresh processes in balanced default/diagnostic order. Source/exactness/race/CLI/vet, structural, frozen-core/pilot, serialization/mutation and actual two-condition subprocess tests passed. Both qualified references, all 20 ordered banks and source/corpus/snapshot checks are exact; four separate profiles are retained. Pool changes are -4.46% / -2.61% on mild/angle; all eight pairs and CPU values remain visible. The prospective >=5% both-case/every-pair material-effect criterion is **MIXED/UNSUPPORTED**. An infrastructure-interrupted preparation is preserved separately and excluded entirely. Build98 remains qualified, Build93 previous and Build100 not promoted; no production debug flag or physical/HMAC qualification follows.
+
 ## Build102 frozen Gen4 replay — closed observability PASS
 
 [Build102](Build102-Frozen-Gen4-Replay) preserves pinned runtime sources. Both qualified full-bank references, four matching prefix captures and all 20 complete-bank replays passed; source/corpus hashes are stable. Sixteen identical-code timing slots show pool range/mean 3.41% / 7.14%, with apparent A/B signs varying despite identical data. All paired values and four separate CPU profiles are retained, with live process CPU and explicit limits. This establishes measured within-code variation, not a historical cause or new speedup. A research-only preemption-attribution control is proposed from sampled asyncPreempt values; no production flag, Build100 guard revision or promotion follows. Build98 stays qualified.
