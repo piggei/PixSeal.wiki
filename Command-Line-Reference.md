@@ -626,3 +626,14 @@ Diagnostics: `v4-phone private/build82-diagnostics/build82-phone-inline-sampler.
 ### Build93 qualified phone path
 
 Build93 exact protected-residue reuse is the previous qualified smartphone baseline. Normal `v4-extract-phone` uses Build98. `v4-extract-phone-build93` accepts the same options and pins the Build93 path for regression/requalification. For current normal-command integration use `make v4-build98-phone-production-integration-test`; the old Build93 physical target exercises the normal command and is not a Build93-pinned requalification.
+
+## Build101 runtime-effects observability
+
+Build101 adds Make targets, not a new extraction command. Normal `v4-extract-phone` still uses qualified Build98; `v4-extract-phone-build100` stays explicitly unpromoted.
+
+```sh
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build101-runtime-effects-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build101-runtime-effects-profile
+```
+
+The default private output is `v4-phone private/build101-runtime-effects`; existing output is refused and failed staged evidence is preserved. See [Build101](Build101-Runtime-Effects-Observability) for separate timing/attribution methods and completed results.

@@ -1,5 +1,9 @@
 # Testing and Qualification
 
+## Build101 runtime-effects observability — closed PASS
+
+[Build101](Build101-Runtime-Effects-Observability) preserves qualified Build98 and unpromoted Build100 runtime sources. Source/exactness/race/CLI/vet and structural checks passed; all 12 retained executions preserve exact semantics and source/corpus hashes. Eight untouched AB/BA timing runs give Build100 deep means -11.92% / -5.41%, with favorable Gen4 in all four pairs. Four separate instrumented profiles have the opposite Gen4 sign; no unique GC/scheduler cause is established. CPU-class snapshot limits are documented, and no runtime candidate, physical campaign or promotion follows. Build98 stays qualified; the next proposal isolates a frozen Gen4 task replay from upstream context.
+
 ## Build100 experimental decision
 
 [Build100](Build100-Ordered-Parallel-Pair-Scoring) passed source/race/CLI/vet, public whole-freeze benchmark and two independent complete retained AB/BA semantic sessions (16 runs). Its positive deep means do not satisfy the separately predeclared unchanged-stage guard: B/angle Gen4 mean is slower in both sessions. It is closed / not promoted. No Build100 nine-photo physical or normal-entry integration PASS is claimed; the current qualified nine-photo evidence remains Build98.

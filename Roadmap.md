@@ -4,13 +4,16 @@
 
 [Build98](Build98-Exact-Generation3-Fetch-Extension) is qualified; Build93 is previous. Promotion and the separate normal-command 9/9 integration are closed. Final documentation closure verified the existing integration evidence on 2026-10-23; it did not repeat promotion or change the algorithm.
 
-## Latest experiment: Build100 closed without promotion
+## Last runtime experiment: Build100 closed without promotion
 
 [Build100](Build100-Ordered-Parallel-Pair-Scoring) passed exactness/race, a -48.43% public whole-freeze benchmark and all 16 retained semantic runs across two independent AB/BA sessions. Both overall case means improved, but the predeclared unchanged-stage guard failed on B/angle Gen4 (+3.82% / +1.28%). No physical campaign or promotion followed; Build98 stays qualified.
 
-## Next research step
+## Current research step: Build101
 
-- Compare baseline/candidate Gen4 CPU/worker timing, heap/GC and scheduling effects in a contemporaneous observability study before revising runtime code; wall timing alone does not establish the cause.
+[Build101](Build101-Runtime-Effects-Observability) implements an observability-only study of the unchanged Build98/Build100 paths. Its source and all 12 retained semantic executions passed. Untouched timing gives favorable Gen4 means, but the separate instrumented pass has the opposite sign; the cause remains unproven. Timing and diagnostic passes remain separate; no new runtime candidate or promotion is introduced.
+
+
+- Replay an identical frozen Gen4 task vector with unchanged kernels in repeated balanced orders to isolate upstream prefix/freeze context. Freeze vector count/order/score hashes and separate speed from instrumentation. This is a proposed next study, not implemented.
 - Preserve Build100's positive whole-pipeline evidence and adverse stage values; do not silently change its predeclared acceptance guard.
 - Retain Build98 as the qualified starting point and preserve public-only search, ordered bank/commit and exact protected-data semantics.
 - Any later runtime candidate still needs exactness, race, repeated benchmark, retained comparison, two independent physical gates and separate normal-command integration.

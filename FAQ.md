@@ -60,3 +60,7 @@ Not yet. A future graphical frontend is planned, with particular attention to sm
 ## Can I use PixSeal commercially?
 
 Not under the current PolyForm Noncommercial public license. Commercial use requires a separate commercial license.
+
+## Does Build101 promote Build100?
+
+No. [Build101](Build101-Runtime-Effects-Observability) completes an observability-only study with 12 exact-semantic runs. Its untouched timing pass has favorable Gen4 means, while its separate instrumented pass has the opposite sign. No unique cause is established and Build100's historical decision is unchanged. Production remains qualified Build98. The proposed next study isolates an identical frozen Gen4 task replay; no Build102 runtime is implemented.
