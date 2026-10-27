@@ -1,5 +1,6 @@
-**Latest completed experiment: not promoted**
+**Current application / research snapshots**
 
+- [[Build105 Native Android GUI|Build105-Native-Android-GUI]]
 - [[Build104 Fixed Block Reader|Build104-Fixed-Block-Reader]]
 - [[Build103 Preemption Attribution Control|Build103-Preemption-Attribution-Control]]
 - [[Build102 Frozen Gen4 Replay|Build102-Frozen-Gen4-Replay]]

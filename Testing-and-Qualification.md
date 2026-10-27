@@ -1,5 +1,9 @@
 # Testing and Qualification
 
+## Build105 — native Android app
+
+[Build105](Build105-Native-Android-GUI) delivers standalone on-device Go/Fyne create/read workflows, native document pickers, authentication-only output, progress and private-key-free reports. Service/UI/race and inherited source gates pass; the locally signed ARM64 test APK is built and verified. Actual-device and physical Android qualification remain pending. The decoder is unchanged Build98; B/angle remains the next functional recovery target.
+
 ## Build104 fixed8 reader — closed exact / not promoted
 
 [Build104](Build104-Fixed-Block-Reader) passes source/exactness/race and all100 public balanced benchmark slots. A new public fixture proves the changed continuation reader executes and produces six ordered candidates. Reader means improve 3.68–8.87%, while complete Generation4 changes -2.08% / -1.93% and Pool8 -2.45% / -4.08%. The predeclared both-stage/both-session/every-pair/allocation gate fails; every sample, pair and control remains visible. Separate measured-binary assembly confirms four inner DCT bounds sites removed, without proving a unique timing cause. No retained/physical campaign or promotion follows. Qualified Build98, previous Build93 and historical Build100 non-promotion remain unchanged.

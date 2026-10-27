@@ -25,13 +25,15 @@
 
 [Build104](Build104-Fixed-Block-Reader) passes source/exactness/race and all100 public balanced benchmark slots. A new public fixture proves the changed continuation reader executes and produces six ordered candidates. Reader means improve 3.68–8.87%, while complete Generation4 changes -2.08% / -1.93% and Pool8 -2.45% / -4.08%. The predeclared both-stage/both-session/every-pair/allocation gate fails; every sample, pair and control remains visible. Separate measured-binary assembly confirms four inner DCT bounds sites removed, without proving a unique timing cause. No retained/physical campaign or promotion follows. Qualified Build98, previous Build93 and historical Build100 non-promotion remain unchanged.
 
-## Next bounded proposal
+## Build105 — native Android app
 
-- Test the historical generic projective reader's own fixed8/table contract as a separate public candidate, preserving its sampling expressions. Build104's local reader gain does not override its failed stage gate or reopen Build95/97. No Build105 implementation is claimed.
-- Include contemporaneous identical-work controls in future candidate protocols; do not treat whole-session ranges as paired confidence bounds.
-- Preserve Build100's positive whole-pipeline evidence and adverse stage values; do not silently change its predeclared acceptance guard.
-- Retain Build98 as the qualified starting point and preserve public-only search, ordered bank/commit and exact protected-data semantics.
-- Any later runtime candidate still needs exactness, race, repeated benchmark, retained comparison, two independent physical gates and separate normal-command integration.
+[Build105](Build105-Native-Android-GUI) delivers standalone on-device Go/Fyne create/read workflows, native document pickers, authentication-only output, progress and private-key-free reports. Service/UI/race and inherited source gates pass; the locally signed ARM64 test APK is built and verified. Actual-device and physical Android qualification remain pending. The decoder is unchanged Build98; B/angle remains the next functional recovery target.
+
+## Current user priorities
+
+1. Install and exercise the standalone Android GUI: file selection/save, local create/read round trip, then the known photo/control matrix.
+2. Recover B/angle while preserving the five existing successful photos and three negative controls. The app itself introduces no new geometric recovery method.
+3. Resume speed work only when needed for a concrete functional/device problem; the previous generic-reader microbenchmark proposal is superseded.
 
 ## Previous baselines
 

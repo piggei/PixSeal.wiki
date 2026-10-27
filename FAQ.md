@@ -76,3 +76,11 @@ No. [Build103](Build103-Preemption-Attribution-Control) is a completed diagnosti
 ## Does Build104's faster reader qualify a new decoder?
 
 No. [Build104](Build104-Fixed-Block-Reader) preserves exact results and improves isolated reader means, but the prospectively fixed complete-stage/both-session/every-pair/allocation gate fails. All100 slots, 40 pairs and ten identical-code controls are retained. The candidate stays test-only; normal extraction remains qualified Build98, with Build93 previous. No private physical campaign or promotion follows.
+
+## Does the Android app need a PC or browser?
+
+No. Build105 is a native Go/Fyne ARM64 app; the phone performs the calculation. A computer is used to build/transfer the initial test APK, not during normal app use. The first version selects already captured JPEG/PNG photos using Android's file picker.
+
+## Does Build105 fix B/angle or qualify Android recovery?
+
+No. The app reuses unchanged Build98. It enables practical phone trials; actual-device/physical Android qualification and B/angle recovery remain separate pending milestones.

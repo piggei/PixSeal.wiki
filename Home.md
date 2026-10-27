@@ -18,7 +18,7 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 ## Current project status
 
-- **Latest documented research snapshot:** `v0.3.0-build104` — exact fixed8 benchmark candidate closed / not promoted; qualified Build98 unchanged
+- **Latest documented research snapshot:** `v0.3.0-build105` — first native Android GUI; actual-device qualification pending; decoder Build98 unchanged
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
@@ -32,6 +32,7 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 | Checkpoint | Result | Consequence |
 |---|---|---|
+| [Build105 Android GUI](Build105-Native-Android-GUI) | Native ARM64 APK and service/UI/race checks complete | Real-device trials and B/angle recovery next |
 | [Build104 fixed8 reader](Build104-Fixed-Block-Reader) | Source/race and all100 public benchmark slots complete; full-stage gate fails | Not promoted; qualified Build98 remains |
 | [Build103 preemption control](Build103-Preemption-Attribution-Control) | Source/race and all 20 exact fresh-process replays PASS | Material-effect rule MIXED/UNSUPPORTED; no promotion |
 | [Build102 frozen Gen4 replay](Build102-Frozen-Gen4-Replay) | Source/race and all 20 ordered-bank replays PASS; A/A variation measured | Observability only; no guard change or promotion |

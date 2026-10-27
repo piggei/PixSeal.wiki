@@ -1,5 +1,15 @@
 # Command-Line Reference
 
+## Native Android GUI
+
+```sh
+make gui-test
+make gui-run
+make gui-android
+```
+
+The Fyne module is isolated under `gui/`; Android packaging needs SDK/NDK/JDK and pinned Fyne tools. Local test APK: `dist/PixSeal-build105-android-arm64.apk`. It runs standalone on Android ARM64 and has no server or Internet permission. Real-device tests remain pending. See [Build105](Build105-Native-Android-GUI).
+
 ## Build104 public candidate commands
 
 ```sh
