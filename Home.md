@@ -18,7 +18,7 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 ## Current project status
 
-- **Latest documented research snapshot:** `v0.3.0-build101` — completed runtime-effects observability; qualified Build98 unchanged
+- **Latest documented research snapshot:** `v0.3.0-build102` — completed frozen Gen4 A/A control; qualified Build98 unchanged
 - **Stable release baseline:** `v0.2.0`
 - **Format v3:** implemented, interoperable, and frozen as the compatibility baseline
 - **Format v4:** experimental branch focused on blind physical recovery
@@ -32,6 +32,7 @@ PixSeal is a hidden-data channel, not an ownership-marking product. Digital wate
 
 | Checkpoint | Result | Consequence |
 |---|---|---|
+| [Build102 frozen Gen4 replay](Build102-Frozen-Gen4-Replay) | Source/race and all 20 ordered-bank replays PASS; A/A variation measured | Observability only; no guard change or promotion |
 | [Build101 runtime effects](Build101-Runtime-Effects-Observability) | Source/race and all 12 retained semantic runs PASS; timing/attribution signs differ | Observability only; Build98 stays qualified |
 | [Build100 pair scoring](Build100-Ordered-Parallel-Pair-Scoring) | Exactness/race/benchmark and 16 retained semantic runs PASS; unchanged-stage guard fails | Not promoted; no physical campaign |
 | [Build99 pipeline profile](Build99-Qualified-Build98-Pipeline-Profiling) | Source and retained timing/CPU profiles PASS; exact telemetry | Select bounded six-pair scoring hypothesis; Build98 stays qualified |

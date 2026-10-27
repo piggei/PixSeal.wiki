@@ -8,12 +8,19 @@
 
 [Build100](Build100-Ordered-Parallel-Pair-Scoring) passed exactness/race, a -48.43% public whole-freeze benchmark and all 16 retained semantic runs across two independent AB/BA sessions. Both overall case means improved, but the predeclared unchanged-stage guard failed on B/angle Gen4 (+3.82% / +1.28%). No physical campaign or promotion followed; Build98 stays qualified.
 
-## Current research step: Build101
+## Completed: Build101
 
 [Build101](Build101-Runtime-Effects-Observability) implements an observability-only study of the unchanged Build98/Build100 paths. Its source and all 12 retained semantic executions passed. Untouched timing gives favorable Gen4 means, but the separate instrumented pass has the opposite sign; the cause remains unproven. Timing and diagnostic passes remain separate; no new runtime candidate or promotion is introduced.
 
 
-- Replay an identical frozen Gen4 task vector with unchanged kernels in repeated balanced orders to isolate upstream prefix/freeze context. Freeze vector count/order/score hashes and separate speed from instrumentation. This is a proposed next study, not implemented.
+## Completed: Build102
+
+[Build102](Build102-Frozen-Gen4-Replay) implements the frozen Gen4 A/A replay control. Its source gates, both qualified bank references, all four matching captures and all 20 exact replays passed. Identical-code pool range/mean is 3.41% / 7.14% on mild/angle; pair differences and four CPU profiles are reported separately. No historical causal attribution or runtime candidate follows.
+
+## Next bounded proposal
+
+- Investigate the 5.39–7.66% sampled asyncPreempt attribution with separately launched default/research-only diagnostic replay processes. Fix runtime environment, balanced orders, hard timeouts, exact bank/raster gates and live CPU before seeing results; keep CPU sampling separate. No production debug setting or guaranteed overhead removal is proposed. Build103 is not implemented.
+- Include contemporaneous identical-work controls in future candidate protocols; do not treat whole-session ranges as paired confidence bounds.
 - Preserve Build100's positive whole-pipeline evidence and adverse stage values; do not silently change its predeclared acceptance guard.
 - Retain Build98 as the qualified starting point and preserve public-only search, ordered bank/commit and exact protected-data semantics.
 - Any later runtime candidate still needs exactness, race, repeated benchmark, retained comparison, two independent physical gates and separate normal-command integration.

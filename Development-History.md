@@ -1,5 +1,9 @@
 # Development History
 
+## Build102 frozen Gen4 replay — closed observability PASS
+
+[Build102](Build102-Frozen-Gen4-Replay) preserves pinned runtime sources. Both qualified full-bank references, four matching prefix captures and all 20 complete-bank replays passed; source/corpus hashes are stable. Sixteen identical-code timing slots show pool range/mean 3.41% / 7.14%, with apparent A/B signs varying despite identical data. All paired values and four separate CPU profiles are retained, with live process CPU and explicit limits. This establishes measured within-code variation, not a historical cause or new speedup. A research-only preemption-attribution control is proposed from sampled asyncPreempt values; no production flag, Build100 guard revision or promotion follows. Build98 stays qualified.
+
 ## Build101 runtime-effects observability — closed PASS
 
 [Build101](Build101-Runtime-Effects-Observability) preserves qualified Build98 and unpromoted Build100 runtime sources. Source/exactness/race/CLI/vet and structural checks passed; all 12 retained executions preserve exact semantics and source/corpus hashes. Eight untouched AB/BA timing runs give Build100 deep means -11.92% / -5.41%, with favorable Gen4 in all four pairs. Four separate instrumented profiles have the opposite Gen4 sign; no unique GC/scheduler cause is established. CPU-class snapshot limits are documented, and no runtime candidate, physical campaign or promotion follows. Build98 stays qualified; the next proposal isolates a frozen Gen4 task replay from upstream context.

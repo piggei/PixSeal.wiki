@@ -64,3 +64,7 @@ Not under the current PolyForm Noncommercial public license. Commercial use requ
 ## Does Build101 promote Build100?
 
 No. [Build101](Build101-Runtime-Effects-Observability) completes an observability-only study with 12 exact-semantic runs. Its untouched timing pass has favorable Gen4 means, while its separate instrumented pass has the opposite sign. No unique cause is established and Build100's historical decision is unchanged. Production remains qualified Build98. The proposed next study isolates an identical frozen Gen4 task replay; no Build102 runtime is implemented.
+
+## Does Build102's A/A variation qualify an optimization?
+
+No. [Build102](Build102-Frozen-Gen4-Replay) times identical code and shared frozen data. Its 20 exact bank replays and 3.41% / 7.14% session range/mean document measurement variation; A/B labels are not runtime variants. Those ranges are not historical confidence bounds and do not reopen Build100's decision. No HMAC/physical campaign ran, and qualified Build98 stays current.

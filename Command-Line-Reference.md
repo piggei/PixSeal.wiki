@@ -637,3 +637,14 @@ PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build101-runtime-effects-profile
 ```
 
 The default private output is `v4-phone private/build101-runtime-effects`; existing output is refused and failed staged evidence is preserved. See [Build101](Build101-Runtime-Effects-Observability) for separate timing/attribution methods and completed results.
+
+## Build102 frozen Gen4 replay
+
+Build102 adds research Make targets and no new extraction command. Normal `v4-extract-phone` remains qualified Build98.
+
+```sh
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build102-frozen-gen4-test
+PIXSEAL_GO_TOOLCHAIN=go1.26.0 make v4-build102-frozen-gen4-profile
+```
+
+The private default output is `v4-phone private/build102-frozen-gen4-replay`; existing evidence is refused and failed runs are preserved uniquely. The Linux-only retained study uses live process CPU, qualified bank references, two prefix origins and one shared vector/raster per case. Timing/profile rows remain separate; no key or protected decode is needed. See [Build102](Build102-Frozen-Gen4-Replay) for complete results and limits.
