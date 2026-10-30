@@ -1,4 +1,4 @@
-# Portability and Future GUI
+# Portability and Native GUI
 
 Go is an intentional architectural choice for PixSeal, not just an implementation convenience.
 
@@ -24,22 +24,12 @@ Source portability and physical JPEG reproducibility remain separate concerns. B
 
 ## Desktop CLI
 
-The current user interface is command-line based. Desktop build helpers can produce CLI binaries for the supported desktop targets.
+The CLI remains available independently of the native Android app. Desktop build helpers produce CLI binaries for the supported desktop targets.
 
-## Planned graphical frontend
+## Native Android frontend
 
-The long-term product goal is a graphical interface, especially for smartphones and tablets. The intended workflow is closer to:
+Build105 introduced the standalone Go/Fyne Android ARM64 app; [Build106](Build106-Maintenance-and-Build-Consistency) maintains packaging and version consistency. Its `gui/` module imports an existing JPEG/PNG, creates and verifies a v4 PNG, reads original carriers or photographs, and exports images and secret-free reports. It works on the device without a PC, browser or Internet permission. See [the app guide](https://github.com/piggei/PixSeal/blob/main/gui/README.md).
 
-```text
-choose or capture image
-       ↓
-embed or extract message
-       ↓
-present result and diagnostics
-```
+The GUI calls the existing Build98 engine through a pure-Go service adapter. Its graphical dependencies stay outside the CLI module. The locally signed test APK is packaged and verified; real-device file selection/save, keyboard, lifecycle, memory and Android photographic qualification remain pending. Core cross-compilation does not establish those device results.
 
-rather than exposing shell commands to normal mobile users.
-
-The GUI is intentionally kept outside the algorithmic core so CLI tools, future Android/iOS applications, and other frontends can share the same qualified Go implementation.
-
-Mobile packaging, permissions, camera/gallery integration, and final UI technology remain future work. Current Android/iOS qualification proves **core portability**, not the existence of a finished mobile application.
+Integrated camera capture and an iOS application remain future work. The current Android app imports photographs already taken with the phone camera.

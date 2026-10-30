@@ -55,7 +55,7 @@ Go 1.26 replaced the standard-library JPEG decoder. The same canonical smartphon
 
 ## Is there a GUI?
 
-Not yet. A future graphical frontend is planned, with particular attention to smartphone/tablet workflows.
+Yes. Build105 introduced a standalone native Go/Fyne Android ARM64 test app, maintained in [Build106](Build106-Maintenance-and-Build-Consistency). It imports JPEG/PNG, creates and reads v4 images, and exports reports locally. Actual-device and Android photographic qualification remain pending. See [the app guide](https://github.com/piggei/PixSeal/blob/main/gui/README.md).
 
 ## Can I use PixSeal commercially?
 

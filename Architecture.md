@@ -91,7 +91,7 @@ The v4 branch has progressed from pilot design to authenticated framing, project
 
 ## Portability boundary
 
-The steganography/watermarking engine is kept in a reusable Go package. CLI tools are one frontend; future desktop/mobile graphical interfaces are intended to share the same qualified core.
+The steganography/watermarking engine is kept in a reusable Go package. The CLI and the separate native Android Go/Fyne `gui/` module share that implementation through a pure-Go service adapter. Android APK verification and source tests are complete; actual-device and Android physical qualification remain pending.
 
 See [Portability and Future GUI](Portability-and-Future-GUI).
 

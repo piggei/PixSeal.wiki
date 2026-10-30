@@ -1,1 +1,1 @@
-PixSeal · documented through `v0.3.0-build105` (native Android GUI / device qualification pending) · qualified smartphone baseline Build98 · previous Build93 · production integration closed · stable release `v0.2.0` · source-available for noncommercial use
+PixSeal · documented through `v0.3.0-build106` (Android packaging maintenance / device qualification pending) · qualified smartphone baseline Build98 · previous Build93 · production integration closed · stable release `v0.2.0` · source-available for noncommercial use

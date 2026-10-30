@@ -1,5 +1,9 @@
 # Development History
 
+## Build106 — maintenance audit and rebuilt artifacts
+
+[Build106](Build106-Maintenance-and-Build-Consistency) aligns Android metadata, isolates Fyne packaging, validates final APK identity and corrects obsolete GUI descriptions. GUI/service/race and release gates pass; ARM64 test APK and desktop CLIs are rebuilt. Source/package mismatch and interrupted-build checks pass. Qualified Build98 / previous Build93 remain; real-device Android qualification and B/angle recovery are still open.
+
 ## Build105 — native Android app
 
 [Build105](Build105-Native-Android-GUI) delivers standalone on-device Go/Fyne create/read workflows, native document pickers, authentication-only output, progress and private-key-free reports. Service/UI/race and inherited source gates pass; the locally signed ARM64 test APK is built and verified. Actual-device and physical Android qualification remain pending. The decoder is unchanged Build98; B/angle remains the next functional recovery target.

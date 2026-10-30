@@ -1,6 +1,10 @@
 # Getting Started
 
-PixSeal is a command-line robust-steganography tool written in Go. The stable user-facing path is **Format v3**; Format v4 commands are explicitly experimental and are used for the current physical-channel research.
+PixSeal is a robust-steganography tool written in Go, with an independent CLI and a native Android test app. The stable user-facing path is **Format v3**; Format v4 commands are explicitly experimental and are used for the current physical-channel research.
+
+## Android app
+
+For on-device trials, use the native Android ARM64 app introduced in [Build105](Build105-Native-Android-GUI) and maintained in [Build106](Build106-Maintenance-and-Build-Consistency). Build with `make gui-android`; local output is `dist/PixSeal-build106-android-arm64.apk` plus SHA256. The app imports existing JPEG/PNG, creates verified v4 PNGs and reads carriers/photos without a PC at runtime. Follow [the Italian app guide](https://github.com/piggei/PixSeal/blob/main/gui/README.md). Installation and physical qualification on a real Android device remain pending.
 
 ## Build from source
 

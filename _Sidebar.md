@@ -1,5 +1,6 @@
 **Current application / research snapshots**
 
+- [[Build106 Maintenance and Build Consistency|Build106-Maintenance-and-Build-Consistency]]
 - [[Build105 Native Android GUI|Build105-Native-Android-GUI]]
 - [[Build104 Fixed Block Reader|Build104-Fixed-Block-Reader]]
 - [[Build103 Preemption Attribution Control|Build103-Preemption-Attribution-Control]]
@@ -118,7 +119,7 @@
 
 ### Project
 
-- [Portability and Future GUI](Portability-and-Future-GUI)
+- [Portability and Native GUI](Portability-and-Future-GUI)
 - [Development History](Development-History)
 - [Roadmap](Roadmap)
 - [Licensing](Licensing)
